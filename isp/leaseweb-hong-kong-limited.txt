@@ -1,1 +1,0 @@
-vless://e15d36a7-18eb-4760-a62c-396e6c85286d@45.9.88.249:443?security=reality&encryption=none&pbk=PEaIN8cPwqeNAPRI1tR0t-0AD4JJwhxHSoAh0SoVDB8&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=s3.yandex.net&sid=fde291#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20-%20St%20Petersburg%20%7C%2045.9.88.249%3A443%203
