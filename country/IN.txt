@@ -1,1 +1,3 @@
 vless://03fcc618-b93d-6796-6aed-8a38c975d581@185.67.126.88:443?security=tls&encryption=none&insecure=0&host=kuruish.org&headerType=none&type=tcp&allowInsecure=0&sni=kuruish.org#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20886373
+vmess://eyJhZGQiOiIxNTIuNjcuOC4yMDUiLCJhaWQiOiIwIiwiaG9zdCI6IjE1Mi42Ny44LjIwNSIsImlkIjoiOWRiNGM3MDgtYWVmOC00MzU5LTgyMWItMzhlNDc5OTBiZTBkIiwibmV0Ijoid3MiLCJwYXRoIjoiLyIsInBvcnQiOjgwLCJwcyI6IklOIPCfh67wn4ezIHwgQFJheWRpa2FseCB8IDZFMDI1RSIsInNjeSI6ImF1dG8iLCJ0bHMiOiJub25lIiwidHlwZSI6IiIsInYiOiIyIiwibmFtZSI6IklOIPCfh67wn4ezIHwgQFJheWRpa2FseCB8IDZFMDI1RSJ9
+ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@172.105.39.124:7002#%F0%9F%87%AE%F0%9F%87%B3234026%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
