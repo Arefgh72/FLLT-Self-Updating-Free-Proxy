@@ -1,1 +1,1 @@
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096/?type=ws&encryption=none&flow=&host=st3b6e5.rumedia-cdn.com&path=/cdn/v3/live&security=tls&sni=st3b6e5.rumedia-cdn.com#🔥Join+Telegram:@Farah_VPN🟣
+vless://9015f0bc-2053-4ca1-9b9b-a018b97b32d2@144.31.125.60:443?security=reality&encryption=none&pbk=SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.intel.com&sid=85c86a9863#v2go%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20DE%20%7C%20VLESS%20%7C%20375

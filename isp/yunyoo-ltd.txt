@@ -1,0 +1,1 @@
+vless://f2aeda2b-7da7-4a90-ad29-54c0e1d5ff7f@64.177.47.10:8443?fp=firefox&security=tls&sni=diyichongdi.us.ci&type=tcp#US

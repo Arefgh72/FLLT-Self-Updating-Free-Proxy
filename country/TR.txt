@@ -1,0 +1,2 @@
+vless://32161ae2-1a2d-4016-b765-0057247b366c@45.92.143.5:443?security=reality&fp=firefox&pbk=Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE&sid=246659a22149b0bf&sni=b2f3fet.tr2.h1clayd.click#%F0%9F%87%A8%F0%9F%87%BE%20https://t.me/ConfigsDuke%20VLESS-CY
+vless://32161ae2-1a2d-4016-b765-0057247b366c@38.17.64.6:443?encryption=none&fp=firefox&pbk=Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE&security=reality&sid=246659a22149b0bf&sni=b2f3fet.tr2.h1clayd.click&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20T%C3%BCrkiye%20-%20Istanbul%20%7C%2038.17.64.6%3A443
