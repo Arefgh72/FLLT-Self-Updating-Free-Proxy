@@ -1,6 +1,0 @@
-vless://cef83486-03f3-439c-b7d1-41342ca56045@107.181.155.27:2020?type=tcp&headerType=none&security=reality&encryption=none&sni=app.stiga.com&fp=firefox&pbk=Yi-gnPXSPlKZ1CJMHjYweHtosyU_ZlW2d6iWjVmieC8&sid=8ccab9d5e561c34d#%5BOpenRay%5D%20%F0%9F%87%AC%F0%9F%87%A7GB-3
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUMTk5TUNub2daQktpMFFKZGNTZ1Vub0wzVTl3bDd0MQ==@107.181.155.27:2089#%F0%9F%87%B9%F0%9F%87%B7%20https://t.me/ConfigsDuke%20SS-TR
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnRS14S3lKQmplbGdIejItdmpleHNoT2hUdXhHLTBoNw@107.181.155.27:2089#%F0%9F%87%B9%F0%9F%87%B7%20https://t.me/ConfigsDuke%20SS-TR
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnRS14S3lKQmplbGdIejItdmpleHNoT2hUdXhHLTBoNw==@tr.subscriptionservice.ir:2089#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20SS-XX
-vless://32161ae2-1a2d-4016-b765-0057247b366c@45.92.143.5:443?security=reality&fp=firefox&pbk=Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE&sid=246659a22149b0bf&sni=b2f3fet.tr2.h1clayd.click#%F0%9F%87%A8%F0%9F%87%BE%20https://t.me/ConfigsDuke%20VLESS-CY
-vless://32161ae2-1a2d-4016-b765-0057247b366c@b2f3fet.tr2.h1clayd.click:443?type=tcp&security=reality&fp=firefox&sni=b2f3fet.tr2.h1clayd.click&pbk=Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE&sid=246659a22149b0bf&spx=%2F#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX
