@@ -1,1 +1,2 @@
 vless://c9b4fb55-1634-436f-beb7-3b1db5b0131d@141.193.213.21:8443/?type=ws&encryption=none&flow=&host=free-server.techsonic.dev&path=/free-server.techsonic.dev&security=tls&sni=free-server.techsonic.dev&fp=chrome#v2go%20%7C%20%F0%9F%87%B3%F0%9F%87%B1%20NL%20%7C%20VLESS%20%7C%20391
+vless://c9b4fb55-1634-436f-beb7-3b1db5b0131d@ev.zoom.us:8443?security=tls&type=ws&path=%2Ffree-server.techsonic.dev&host=free-server.techsonic.dev&packetEncoding=xudp&sni=free-server.techsonic.dev&fp=chrome#🇺🇸

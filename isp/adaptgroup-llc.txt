@@ -1,1 +1,3 @@
 vless://e5544327-834c-455a-9db5-2454c788fa17@217.60.55.103:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=m904i3ti1GCWnFAkmb67LqEktV0dOZtkkmaG3I14djU&sid=c2b6208fdd8c783d&sni=mk1.static-s3.org#%F0%9F%87%B2%F0%9F%87%B0%20https://t.me/ConfigsDuke%20VLESS-MK
+vless://e55bffe8-4ffb-43e5-8e65-807c6010dc70@31.59.83.73:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=BSPkA0yUFBZ7JS7rD69rLaTn_5QSAaPQZtO7HV_et30&security=reality&sid=b868b87c347a451e&sni=mk.global-cdn.org&type=tcp#@npv_vpn11
+vless://e55bffe8-4ffb-43e5-8e65-807c6010dc70@204.115.18.143:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=l2LZUHHMVVbZwaIhBlMr-Vdpfo7I6_oFyOQdgZywOjI&security=reality&sid=2fa9b0474b689aff&sni=hk01.static-s3.org&type=tcp#@npv_vpn11
