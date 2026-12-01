@@ -1,1 +1,0 @@
-vless://09cf3270-bf1a-42fd-b70b-4b41a6ca25a3@193.38.233.104:443?security=reality&sni=ru3.jetservaki.fit&fp=firefox&pbk=nCK1qJAKqZ9B6Rw_Sc-MXjTi4eL0xFj-oJydCPWA2jY&sid=35029f8f54e0a537&type=grpc&serviceName=grpc#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20-%20Unknown%20%7C%20193.38.233.104%3A443

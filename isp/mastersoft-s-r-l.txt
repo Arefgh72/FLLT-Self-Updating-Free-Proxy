@@ -1,1 +1,0 @@
-vless://366d045b-511c-416f-8083-f469fcd58d1a@130.78.25.129:34812?encryption=none&pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&security=reality&serviceName=7acacc2cc9d3&sid=8643513c64b7f35e&sni=cz2.jetstoreapp.ru&type=grpc&fp=edge#%F0%9F%87%A7%F0%9F%87%B8%20%F0%9F%9A%80%20%D0%AD%D1%89%D0%BA%D0%B5%D1%80%D0%B8%D1%8F%20%5B%F0%9F%8F%B4BL%2FSNI%5D%20%7C%20%F0%9F%A5%AD%F0%9F%94%A5

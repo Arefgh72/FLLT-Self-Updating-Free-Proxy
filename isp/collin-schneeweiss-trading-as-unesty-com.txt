@@ -1,1 +1,0 @@
-vless://4748fc40-2026-4d6a-a64d-5dba4f7f6ef8@181.214.99.35:6789?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=45XSrBkQt7S1y2XaD51M3dmF4MjBfIrg5vF-56EeeEw&security=reality&sni=orvexe.app&type=tcp#Channel%20id%3A%20%40ShadowProxy66-538%20%F0%9F%87%A9%F0%9F%87%AA

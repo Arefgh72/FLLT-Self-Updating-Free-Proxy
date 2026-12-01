@@ -1,3 +1,0 @@
-vless://a3174fd7-cc06-4134-80ee-ebd585ca4739@195.137.226.41:2053?type=xhttp&security=tls&fp=firefox&sni=neo.netvia.ir&host=neo.netvia.ir&mode=auto#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Unknown%20%7C%20195.137.226.41%3A2053
-vless://a3174fd7-cc06-4134-80ee-ebd585ca4739@elsa.netvia.ir:2053?encryption=none&type=xhttp&security=tls&sni=neo.netvia.ir&fp=chrome&alpn=h3%2Ch2%2Chttp%2F1.1#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX
-trojan://QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ@gta.xelviro.ir:2087?alpn=http/1.1&fp=chrome&host=gtavi.xelviro.ir&path=/wss&security=tls&sni=gtavi.xelviro.ir&type=ws#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D

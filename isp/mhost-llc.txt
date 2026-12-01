@@ -1,2 +1,0 @@
-trojan://_z63r_pP8D8H6fE95S5_u-n1fbB1cuCz@5.104.73.182:443?alpn=h2&path=%2Ftrws&security=tls&sni=w93.way-net.ru&type=ws#%F0%9F%87%A7%F0%9F%87%B8%20%F0%9F%9A%80%20%D0%AD%D1%89%D0%BA%D0%B5%D1%80%D0%B8%D1%8F%20%5B%F0%9F%8F%B4BL%2FSNI%5D%20%7C%20%F0%9F%A5%AD%F0%9F%94%A5
-trojan://_z63r_pP8D8H6fE95S5_u-n1fbB1cuCz@w93.way-net.ru:443?alpn=h2&path=%2Ftrws&security=tls&sni=w93.way-net.ru&type=ws#%F0%9F%87%A7%F0%9F%87%B8%20%F0%9F%9A%80%20%D0%AD%D1%89%D0%BA%D0%B5%D1%80%D0%B8%D1%8F%20%5B%F0%9F%8F%B4BL%2FSNI%5D%20%7C%20%F0%9F%A5%AD%F0%9F%94%A5

@@ -1,3 +1,2 @@
 vless://0bd8c571-79e9-413a-8d82-e59ee8654834@77.90.161.15:443?fp=chrome&security=tls&serviceName=mobile.api.Event&sni=help-b8i3.saffronheath.org&type=grpc#DE
 vless://a7c34591-cc3c-49fb-a270-6f4ef8e12de3@144.31.119.115:4443?encryption=none&security=reality&sni=bobaibiba.site&fp=chrome&pbk=s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg&sid=b6e0c5d0f2d5f45d&flow=xtls-rprx-vision#@npv_vpn11
-vless://8af1ac56-283b-4fc5-bb33-6892498a0592@177.1.187.225:8443?encryption=none&flow=xtls-rprx-vision&pbk=fF67iKHu3Lji8KHktHOZvd6Rr45Fl0m3vay7y8Atlxg&security=reality&sni=da.biz.mail.ru&type=tcp&fp=edge#%F0%9F%87%A7%F0%9F%87%B8%20%F0%9F%9A%80%20%D0%AD%D1%89%D0%BA%D0%B5%D1%80%D0%B8%D1%8F%20%5B%F0%9F%8F%B4BL%2FSNI%5D%20%7C%20%F0%9F%A5%AD%F0%9F%94%A5
