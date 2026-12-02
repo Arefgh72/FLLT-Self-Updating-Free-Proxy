@@ -1,0 +1,1 @@
+vless://81c91c05-179f-4b87-95ca-3306677fb310@46.247.41.18:443?type=grpc&security=tls&fp=firefox&sni=g-it-3.newdomainreska.beer&mode=multi&serviceName=g3x#%F0%9F%87%B0%F0%9F%87%BF%20https://t.me/ConfigsDuke%20VLESS-KZ

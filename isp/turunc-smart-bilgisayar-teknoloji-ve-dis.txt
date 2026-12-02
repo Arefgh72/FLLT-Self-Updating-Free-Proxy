@@ -1,0 +1,3 @@
+vless://5d789f88-ee53-4af0-8007-6753ee76dee2@196.240.5.20:443?security=tls&sni=5d789f88.ferrin.uk&alpn=h2&fp=firefox&type=xhttp&path=%2F&mode=auto#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Halfweg%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://d681bcb3-19d0-42f1-abd2-e5fbbffe5839@196.240.5.21:443?type=xhttp&security=tls&fp=firefox&sni=d681bcb3.ferrin.uk#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-SC
+vless://0155684b-86be-47cd-a90a-74d8d04b2eb8@196.240.5.21:443?type=xhttp&security=tls&fp=firefox&sni=0155684b.ferrin.uk&mode=auto#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-SC

@@ -1,1 +1,2 @@
 vless://d08eed94-df2e-0001-832b-e917b4b4dc5d@94.228.213.105:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=diffoscope.com&fp=chrome&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&sid=1c3e8241a8743df9#4Mohsen-914ad44531
+vless://12a399f2-4f3c-0001-a61e-979745f1277d@178.254.168.90:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&security=reality&sid=1c3e8241a8743df9&sni=brointelengence.com&type=tcp#🆔soskeynet%20🔒%20VL-TCP-%20🇷🇸%20RS%20142ms
