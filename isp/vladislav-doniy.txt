@@ -1,0 +1,1 @@
+vless://4564392c-eab4-41d5-9c6f-7761103ac920@45.81.33.91:31444?type=grpc&security=tls&fp=ios&sni=balancer.fast1984.io&serviceName=reserve-grpc#%F0%9F%87%B7%F0%9F%87%BA%20https://t.me/ConfigsDuke%20VLESS-RU

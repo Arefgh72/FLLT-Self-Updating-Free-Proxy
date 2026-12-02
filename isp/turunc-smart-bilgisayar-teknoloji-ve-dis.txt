@@ -1,5 +1,0 @@
-vless://90cb13ce-b7c3-459a-bc97-72de31af6006@168.113.142.223:443?security=tls&sni=90cb13ce.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
-vless://d681bcb3-19d0-42f1-abd2-e5fbbffe5839@168.113.142.223:443?security=tls&sni=d681bcb3.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=android#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
-vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@168.113.142.223:443?security=tls&sni=f961f022.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&fp=chrome#v2go%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20VLESS%20%7C%20494
-vless://30b206c7-d2b5-4ba7-acf6-5e09b67fc602@168.113.141.115:443?security=tls&sni=30b206c7.ferrin.uk&alpn=h2&fp=firefox&type=xhttp&path=%2F&mode=auto#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-vless://5d789f88-ee53-4af0-8007-6753ee76dee2@196.240.5.20:443?security=tls&sni=5d789f88.ferrin.uk&alpn=h2&fp=firefox&type=xhttp&path=%2F&mode=auto#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Halfweg%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D

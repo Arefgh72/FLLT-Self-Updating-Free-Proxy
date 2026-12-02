@@ -1,2 +1,1 @@
 vless://f7fa5a16-1279-46ba-ac18-001b41884080@46.250.240.80:2053?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE&sid=3611e663b53177f2&type=tcp#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20London%20%7C%2046.250.240.80%3A2053%2011
-vless://03fcc618-b93d-6796-6aed-8a38c975d581@82.117.225.12:443?allowInsecure=0&encryption=none&headerType=none&host=kuruish.org&insecure=0&security=tls&sni=kuruish.org&type=tcp#Channel%20id%3A%20%40ShadowProxy66-785%20%F0%9F%87%A6%F0%9F%87%BA
