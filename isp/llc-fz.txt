@@ -1,1 +1,0 @@
-vless://a92573b2-9d32-4e0a-9c60-98a7232b7694@37.139.42.179:443?encryption=none&fp=firefox&path=%2Fe8ws&security=tls&sni=vivozim.vyvoz-musora.cc&type=ws#%F0%9F%87%B7%F0%9F%87%BA%20https://t.me/ConfigsDuke%20VLESS-RU

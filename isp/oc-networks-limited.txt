@@ -1,1 +1,4 @@
 vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?encryption=none&security=tls&sni=pl2.omgcloud.ru&type=grpc&fp=edge#%F0%9F%87%A7%F0%9F%87%B8%20%F0%9F%9A%80%20%D0%AD%D1%89%D0%BA%D0%B5%D1%80%D0%B8%D1%8F%20%5B%F0%9F%8F%B4BL%2FSNI%5D%20%7C%20%F0%9F%A5%AD%F0%9F%94%A5
+vless://d2aa9ed9-f830-4288-ae89-2919973fa503@31.59.216.196:2083?encryption=none&type=grpc&security=reality&sni=login.vk.com&pbk=Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU&sid=58c5b3ee013bdc8f&fp=chrome&serviceName=grpc-health-check#🇷🇺
+vless://b9c76528-df6c-48d9-9f10-db13038d12b4@83.141.94.59:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=l8r5MDJO630EYRxFjOLG8DpYS9mKScmMFowjj-WcLjY&security=reality&sni=ne001d.yandexdisc.xyz&type=tcp#%F0%9F%87%AE%F0%9F%87%AA%20https://t.me/ConfigsDuke%20VLESS-IE
+vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?fp=firefox&security=tls&sni=pl2.omgcloud.ru&type=grpc#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
