@@ -1,1 +1,0 @@
-vless://0155684b-86be-47cd-a90a-74d8d04b2eb8@196.240.5.21:443?type=xhttp&security=tls&fp=firefox&sni=0155684b.ferrin.uk&mode=auto#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-SC

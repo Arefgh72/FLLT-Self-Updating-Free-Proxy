@@ -1,0 +1,2 @@
+vless://e5827b6d-aa77-4ab8-a670-24193cfd1ec5@45.131.65.242:443?type=raw&security=reality&fp=firefox&pbk=K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ&sni=playza-app.com#%F0%9F%87%A9%F0%9F%87%AA%20https://t.me/ConfigsDuke%20VLESS-DE
+vless://e5827b6d-aa77-4ab8-a670-24193cfd1ec5@46.247.108.108:443?encryption=none&fp=firefox&pbk=K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ&security=reality&sni=graff.cosmograff.com&type=tcp#Channel%20id%3A%20%40ShadowProxy66-197%20%F0%9F%87%A9%F0%9F%87%AA

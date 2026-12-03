@@ -1,2 +1,0 @@
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@13.143.239.224:443?security=reality&encryption=none&pbk=IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA&headerType=none&fp=firefox&type=tcp&sni=b555a3t.de17.h1clayd.click&sid=d27691e9594ce748#🆔ar14n24b%20🔒%20VL-TCP-%20❔%20XX%20322ms
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@b555a3t.de17.h1clayd.click:443?encryption=none&security=reality&sni=b555a3t.de17.h1clayd.click&fp=firefox&pbk=IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA&sid=d27691e9594ce748&type=tcp&headerType=none#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX

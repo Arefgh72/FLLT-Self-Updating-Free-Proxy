@@ -1,0 +1,2 @@
+vless://33275620-4a54-4c21-b7e2-4297f07ee92d@oooo.000-3.kdns.fr:443?type=grpc&security=tls&fp=chrome&sni=oooo.000-3.kdns.fr&serviceName=WOFNSzCcoVH9g5t0EwoIXDVs&authority=oooo.000-3.kdns.fr#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX
+vless://33275620-4a54-4c21-b7e2-4297f07ee92d@oo.000-3.kdns.fr:443?type=grpc&security=tls&fp=chrome&sni=oo.000-3.kdns.fr&serviceName=WOFNSzCcoVH9g5t0EwoIXDVs&authority=oo.000-3.kdns.fr#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX
