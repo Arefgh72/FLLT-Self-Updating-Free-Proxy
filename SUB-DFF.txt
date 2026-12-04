@@ -159,7 +159,6 @@ https://raw.githubusercontent.com/wlunlocker/vpn-configs/main/whitelist_cidr3_eu
 https://raw.githubusercontent.com/RKPchannel/RKP_bypass_configs/refs/heads/main/whitelist.txt
 https://raw.githubusercontent.com/RKPchannel/RKP_bypass_configs/refs/heads/main/blacklist.txt
 https://raw.githubusercontent.com/M450ud/PrList/main/config.json
-https://raw.githubusercontent.com/Idolvpn/Automate-V2ray-Config-Collector/main/configs/country_CA.txt
 https://raw.githubusercontent.com/M450ud/PrList/main/desktop.json
 https://raw.githubusercontent.com/mehrdadmb2/V2ray_Sub/main/External-raw.txt
 https://raw.githubusercontent.com/M450ud/PrList/main/dsl.txt
@@ -186,7 +185,6 @@ https://raw.githubusercontent.com/pog7x/vpn-configs/refs/heads/master/githubmirr
 https://raw.githubusercontent.com/pog7x/vpn-configs/refs/heads/master/githubmirror/5.txt
 https://raw.githubusercontent.com/pog7x/vpn-configs/refs/heads/master/githubmirror/6.txt
 https://raw.githubusercontent.com/freenodess/freenodess/main/nodes/clash.yaml
-https://raw.githubusercontent.com/HotDrify/drifyconfigs/master/subscribes/subs.txt
 https://raw.githubusercontent.com/freenodess/freenodess/main/nodes/singbox.json
 https://raw.githubusercontent.com/freenodess/freenodess/main/nodes/v2ray-base64.txt
 https://raw.githubusercontent.com/freenodess/freenodess/main/output/clash.yaml
@@ -227,6 +225,13 @@ https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-
 https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0004.yaml
 https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/top_discovery.txt
 https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/top_ipv6_discovery.txt
-https://raw.githubusercontent.com/Maskkost93/kizyak-vpn-4.0/main/kizyakbeta6BL.txt
 https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/extra_nodes.txt
 https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/extra-health-report.json
+https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-SNI-RU-all.txt
+https://raw.githubusercontent.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy/main/combine/v2ray.config.txt
+https://raw.githubusercontent.com/freenodess/freenodess/main/output/nodes.txt
+https://raw.githubusercontent.com/freenodess/freenodess/main/output/v2ray-base64.txt
+https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml
+https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml
+https://raw.githubusercontent.com/vxiaov/free_proxies/main/clash/clash.provider.yaml
+https://raw.githubusercontent.com/free18/v2ray/main/c.yaml
