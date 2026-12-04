@@ -1,3 +1,1 @@
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@136.148.77.250:8388#
-vless://b56a7590-d6fc-461f-8bbf-bbaa02e33747@198.105.123.53:2083?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU&security=reality&sid=8f1672adae6b9a11&sni=tajomk.co.uk&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20https://t.me/ConfigsDuke%20VLESS-TR
-vless://148f88dc-dcba-d224-6d5f-475f50f9294d@demsn.welnax.ir:9443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=demsn.welnax.ir#@npv_vpn11
+vless://My-chanel-Telegram-ATOVPN%20@152.89.253.167:22413?security=reality&encryption=none&pbk=ZmypNzB5eDiTrqkQUKmOVa_Ctvc6TQXumygE8G0AOjI&headerType=none&fp=chrome&spx=%2F50195ada8f221da&type=tcp&sni=cdn.samsung.com&sid=69dca8ad#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Aubervilliers%20%7C%20%5BBL%5D

@@ -1,5 +1,2 @@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpaamxtTg==@146.19.196.142:8388#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20-%20Unknown%20%7C%20146.19.196.142%3A8388%202
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpaamxtTg@sg1.ssobfs.site:8388#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%7C%20%5BBL%5D
-vless://45e72885-29f1-4c0c-9438-25bf94be843f@153.51.181.39:8456?security=tls&sni=upload.plumstatic.com&type=ws&path=%2Fws#%F0%9F%87%AB%F0%9F%87%B7%20France%20%5B%2ACIDR%5D
-vless://45e72885-29f1-4c0c-9438-25bf94be843f@153.51.181.39:8459?security=tls&sni=blob.plumstatic.com&type=ws&path=%2Fws#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20%5B%2ACIDR%5D
-vless://45e72885-29f1-4c0c-9438-25bf94be843f@153.51.181.39:8565?encryption=none&headerType=&insecure=0&pbk=zYInNWfdberQjmXg79-wQj4xy58QA-7d3bglSNq0nE0&security=reality&sid=82721ffd&sni=www.mozilla.org&type=tcp&fp=safari#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
