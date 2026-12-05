@@ -1,0 +1,1 @@
+vless://a449d403-11e5-4378-a215-b9b3c1c4e21d@85.31.151.213:443?flow=xtls-rprx-vision&security=reality&sni=psps.jetstoreapp.ru&fp=firefox&pbk=IuElg4yMzP7F5avuyucDV2ZCTmkSyZzb3OA0lI8D8EU&sid=25cd23df7c1eeeca&encryption=none&type=tcp#ProxyRift%20904

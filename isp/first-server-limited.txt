@@ -1,0 +1,1 @@
+vless://a449d403-11e5-4378-a215-b9b3c1c4e21d@135.126.63.88:33812?type=grpc&security=reality&fp=firefox&pbk=rOxWgsFwWoacLYnbcetINZwHBWbsQmRNj-swMUaDY2c&sid=6fb688b3edeccf54&sni=fr.jetstoreapp.ru&serviceName=2cc6475aba20#%F0%9F%87%B5%F0%9F%87%B1%20https://t.me/ConfigsDuke%20VLESS-PL

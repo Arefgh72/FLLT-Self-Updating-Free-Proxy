@@ -1,0 +1,1 @@
+vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@31.59.155.39:10446?security=reality&sni=www.microsoft.com&fp=firefox&pbk=IN8KfC6wN3Mxi842pVSMSURahYpfYT4wdF8nvyx280k&sid=d66f9ea5&type=grpc&serviceName=81a3e2c9f0#%5BOpenRay%5D%20%F0%9F%87%A6%F0%9F%87%AAAE-10

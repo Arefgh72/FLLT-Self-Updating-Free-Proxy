@@ -1,0 +1,1 @@
+vless://355c2d4c-5fc8-4a12-b8b7-a08dc787e87a@192.248.180.203:8443?type=ws&security=tls&fp=firefox&sni=rfiwnhkq.easyiran.org&host=rfiwnhkq.easyiran.org&encryption=none#ProxyRift%20134

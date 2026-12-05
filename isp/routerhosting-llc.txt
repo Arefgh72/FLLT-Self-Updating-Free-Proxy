@@ -1,1 +1,2 @@
 vless://3efb8794-e226-4e87-a3df-0eddf5f5b17d@cloudzy.tvbs747.eu.cc:443?&security=tls&fp=chrome&sni=cloudzy.tvbs747.eu.cc&type=ws&headerType=none&host=cloudzy.tvbs747.eu.cc&path=%2Fvless#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX
+vless://3efb8794-e226-4e87-a3df-0eddf5f5b17d@144.172.85.49:443?flow=xtls-rprx-vision&fp=chrome&pbk=WIKmOcu_tNikVLZV7JEId9MpXr3bu94s38C_1pUbZz8&security=reality&sid=c76239986946076a&sni=www.detik.com&type=tcp#SG
