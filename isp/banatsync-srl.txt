@@ -1,0 +1,2 @@
+vless://f2af602e-d3e5-4dfe-9821-f779cb704130@77.239.124.122:8443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=ziF0djglBZ6RzGPBHgbujVSpR8KHm2KtDW04cU9qwlU&security=reality&sid=2068ff83d754dc49&sni=www.samsung.com&type=tcp#🆔ar14n24b%20🔒%20VL-TCP-%20❔%20XX%20178ms
+vless://f2af602e-d3e5-4dfe-9821-f779cb704130@77.239.124.122:443?type=tcp&security=reality&pbk=ziF0djglBZ6RzGPBHgbujVSpR8KHm2KtDW04cU9qwlU&fp=chrome&sni=www.samsung.com&sid=2068ff83d754dc49&spx=%2F&flow=xtls-rprx-vision#%F0%9F%87%BA%F0%9F%87%B8%20https://t.me/ConfigsDuke%20VLESS-US

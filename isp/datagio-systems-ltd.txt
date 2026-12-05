@@ -1,1 +1,2 @@
 vless://8c0676ea-ac9f-4de5-9c6f-b0de31e38704@191.44.118.152:443?fp=chrome&security=reality&flow=xtls-rprx-vision&pbk=9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc&type=tcp&headerType=none&sni=node-de.webstealing.cc&encryption=none&sid=b07db271aacb7c23#AutoAiVPN3739447
+vless://e57b874a-f3d4-40be-8aa8-5b8b0b493e05@222.167.248.96:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=Z-v1tBIQpFBfedRUOeHovEVL6Y22KmrBrDWY23cgtAI&security=reality&sid=4bd5aa582ceabfdd&sni=dipper-and-mabel.mult-fandom.ru&type=tcp#%F0%9F%87%B5%F0%9F%87%B1%20https://t.me/ConfigsDuke%20VLESS-PL
