@@ -1,2 +1,1 @@
 vless://d97fa448-3c3c-4da5-b9e5-8f62f35f68a0@104.253.134.201:2095?encryption=none&fp=chrome&pbk=0gNxhlYDwIWcnPVDpL9iXbcw310jGKMfqn_nbGrTl3I&security=reality&sid=3889975c&sni=www.samsung.com&spx=%2Fa450d768ff5dca9&type=tcp#4Nika-9998b1adf9
-vless://d97fa448-3c3c-4da5-b9e5-8f62f35f68a0@104.253.134.201:443?encryption=none&fp=chrome&pbk=3FsljNqYa9DlOJV-VdUEhiZvBawC9kPYiCJ8YTFybnM&security=reality&sid=429bf91a&sni=www.tesla.com&spx=%2Fa450d768ff5dca9&type=tcp#4Nika-651b616da2

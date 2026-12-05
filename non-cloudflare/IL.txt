@@ -1,1 +1,2 @@
 vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.12.18:8443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=6KaiI5it7aCo_e2Be495vchptwRKXsRy9FnNr8uRlAg&sid=583da7ff2ec7efa9&sni=betmenvpn.store#🇺🇸
+vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@196.242.10.64:443?type=grpc&security=reality&fp=firefox&pbk=9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI&sid=93dc5bd3c245edc3&sni=00a70eg.il1.safetunn.shop&serviceName=6b8f273de0a8#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-SC

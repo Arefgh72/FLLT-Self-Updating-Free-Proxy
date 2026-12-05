@@ -1,1 +1,0 @@
-vless://b59f2a1e-e9a0-4faf-b04f-196a3ddabff3@45.93.32.107:443?encryption=none&type=grpc&mode=gun&security=reality&sni=cdn.shopify.com&fp=firefox&pbk=BdP6J16lFLZtQKwujGOU-EF0sDsKPxM6GREJTxo3mlE&sid=e4&spx=%2F#4Kian-0a621ed021
