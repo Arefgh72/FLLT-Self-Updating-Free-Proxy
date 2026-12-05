@@ -1,1 +1,1 @@
-ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@172.105.39.124:7002#%40orangevpns_bot%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86
+vless://c9c0a897-3a9a-461d-9185-50654ed88180@cdn2.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=cdn2.plumstatic.com&fp=chrome&encryption=none#US

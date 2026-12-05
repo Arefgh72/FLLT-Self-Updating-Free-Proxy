@@ -1,1 +1,0 @@
-vless://ea240abb-cbff-4250-a7e2-81fead273be4@166.0.25.92:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.amazon.com&fp=chrome&pbk=sM_GJx22-fLTXSSyhHKWZGwUUlRajZLXgg7JXo8l0gs&sid=f616956add605348&type=tcp&headerType=none&host=www.amazon.com#%F0%9F%87%BA%F0%9F%87%B8%20SkyBit-66_2026-12-04_08-55

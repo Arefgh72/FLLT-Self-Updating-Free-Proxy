@@ -1,1 +1,4 @@
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8551?security=reality&sni=www.nvidia.com&fp=firefox&pbk=NUPs5xx7bM6lOvOG7eCPySmpUnuHTD9w8xzcq6Nqa1A&sid=b584f888#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%20%5B%2ACIDR%5D%20YA
+vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8553?security=reality&encryption=none&pbk=puA6wr7eUr7UW86-jB1tmHznY1D9t-utAQ9nOi9QzSI&fp=firefox&type=tcp&sni=www.samsung.com&sid=0c519095#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20%5B%2ACIDR%5D%20YA
+vless://c9c0a897-3a9a-461d-9185-50654ed88180@cdn.plumstatic.com:443?&security=tls&fp=chrome&sni=cdn.plumstatic.com&type=ws&headerType=none&host=cdn.plumstatic.com&path=%2Fws#%F0%9F%87%B8%F0%9F%87%AC%20%E6%96%B0%E5%8A%A0%E5%9D%A1%20%7C%20SGP
+vless://c9c0a897-3a9a-461d-9185-50654ed88180@pub.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=pub.plumstatic.com&fp=chrome&encryption=none#US
+vless://c9c0a897-3a9a-461d-9185-50654ed88180@cdn2.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=cdn2.plumstatic.com&fp=chrome&encryption=none#US
