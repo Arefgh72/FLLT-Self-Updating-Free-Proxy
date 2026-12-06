@@ -1,1 +1,2 @@
 vless://59548d2d-5d7c-4328-aa81-0d5614da0c1b@198.247.127.131:443?security=reality&type=tcp&packetEncoding=xudp&sni=addons.mozilla.org&fp=chrome&flow=xtls-rprx-vision&pbk=vmHHRwA9ER6c8dfgtL-gh2HBMCvjySy1xLimqYpLiCI#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-24
+vless://0ef50eb6-5115-4809-8092-ae42e254aa83@216.167.97.183:40410?encryption=none&security=reality&sni=explore.amd.com&fp=firefox&pbk=wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw&sid=d24288ca&flow=xtls-rprx-vision&type=tcp#ProxyRift%201662

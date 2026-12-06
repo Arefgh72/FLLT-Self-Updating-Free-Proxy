@@ -1,0 +1,1 @@
+vless://f0f97f84-0317-411c-855d-9590ddfc0423@89.223.6.106:24445?flow=xtls-rprx-vision&security=reality&sni=storage.yandexcloud.net&fp=firefox&pbk=5ynvJNBVMO6X86JtXfa1eelKE9dQh9q9693X1rA23wo&sid=026cb5f83f28c41b#ProxyRift%201805

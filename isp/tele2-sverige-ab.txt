@@ -1,1 +1,4 @@
-trojan://86b37665aed94eb0e1673363e9ea4b6b@77.216.141.104:2083?sni=v2.bitfabric.cam&type=tcp&alpn=h2%2Chttp%2F1.1&fp=firefox#SE
+vless://cbe3fc2b-e734-4ff1-a817-5a6b2a6a30d2@net-v.bitfabric.cam:443?encryption=none&host=net-v.bitfabric.cam&path=%2Fc97ad0fae176&security=tls&type=ws&sni=net-v.bitfabric.cam&fp=chrome&alpn=http%2F1.1#v2go%20%7C%20%F0%9F%87%AB%F0%9F%87%B7%20FR%20%7C%20VLESS%20%7C%20755
+trojan://7b3109586b86483e3cfbe7acf298df37@77.216.138.73:2083?sni=v.bitfabric.cam&type=tcp&alpn=h2%2Chttp%2F1.1&fp=firefox#SE
+vless://cbe3fc2b-e734-4ff1-a817-5a6b2a6a30d2@77.216.138.73:443?flow=xtls-rprx-vision&security=reality&sni=www.samsung.com&fp=firefox&pbk=t3_lYwAzOxawbJchuplGhZ0rrVHWdZ7WL9I6rtdrj2Q&sid=eec1b070#%F0%9F%87%AB%F0%9F%87%B7%20https://t.me/ConfigsDuke%20VLESS-FR
+trojan://7b3109586b86483e3cfbe7acf298df37@v.bitfabric.cam:2083?type=tcp&security=tls&fp=chrome&sni=v.bitfabric.cam&alpn=h2,http/1.1#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20TROJAN-XX

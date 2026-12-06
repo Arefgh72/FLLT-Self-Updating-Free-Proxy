@@ -1,3 +1,3 @@
 vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@5.199.171.198:443?security=reality&encryption=none&sni=lt.glassgrove.cloud&fp=firefox&pbk=QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ&sid=a1ab5a56bcca15&flow=xtls-rprx-vision#@npv_vpn11
 vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@178.107.54.36:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=oL6Lhe9gy1kVs8l62niPjY68Fhn2K5fL-hF3v5FdIEQ&security=reality&sid=be15ef12ff45&sni=api.guidalence.org&type=tcp#🆔ar14n24b%20🔒%20VL-TCP-%20❔%20XX%20114ms
-vless://bb91dcce-035d-4759-b2d5-bd5bd63a283c@172.96.164.66:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=3XDozLVIfNqaBb7viWiGxeraYaD7N0ejmmOpjPIV100&security=reality&sid=a1ab5a56bcca12&sni=usanode.velox-network.org&type=tcp#🆔ar14n24b%20🔒%20VL-TCP-%20❔%20XX%2042ms
+trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?type=tcp&security=tls&fp=firefox&sni=fr.pipewer.com&alpn=http/1.1#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20TROJAN-XX

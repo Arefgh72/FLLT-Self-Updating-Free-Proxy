@@ -1,1 +1,0 @@
-vless://dfcaf0b8-9391-4707-bc39-27f9f0ddc93b@ger1.nihaoschool.space:443?type=tcp&security=reality&sni=cavestory.one&fp=chrome&flow=xtls-rprx-vision&pbk=0ssZDsKMewnItIntcbR0UAMhNlLWevalGX9t8QlLiic&sid=813ff385cdf4#US

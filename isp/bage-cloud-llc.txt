@@ -1,2 +1,3 @@
 vless://37c7d34e-5a84-42e5-bd1f-88c5452c21af@209.33.170.108:443?security=reality&sni=212.192.156.15&fp=firefox&pbk=6gCLWyWwNs9gH4yR9uJgiH9-4B-8eqjNBEupcKYWS10&sid=509c69140e63847c&encryption=none&type=tcp#Channel%20id%3A%20%40ShadowProxy66-999%20%F0%9F%87%AF%F0%9F%87%B5
 vless://37c7d34e-5a84-42e5-bd1f-88c5452c21af@209.33.170.108:8444?security=reality&sni=ya.ru&fp=firefox&pbk=V-BZWAlTakICVLt6AyVFmFyipXV0mKaUQHsZkiBDJEY&sid=a1b2c3d4e5f6a7b8&type=grpc&serviceName=k7f3qx9api&mode=gun&encryption=none#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-902
+vless://49a0f107-fb57-4df8-ab7f-d69e24bf6840@209.33.173.237:443?flow=xtls-rprx-vision&fp=firefox&pbk=sE5nPyThFKgO_Qzi3K6n4a8ilqOpXuzzzyPruPLUXCM&security=reality&sid=5d8e7fbd&sni=yahoo.com&type=tcp#JP

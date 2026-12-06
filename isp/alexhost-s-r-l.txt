@@ -1,0 +1,1 @@
+vless://d0ef538a-10fd-4e01-a60b-ae10a2f38ad1@193.27.90.244:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=nl7b.yndx-game.com&type=tcp#ProxyRift%201308

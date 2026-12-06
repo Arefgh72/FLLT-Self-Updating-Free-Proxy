@@ -1,3 +1,1 @@
-ss://aes-256-gcm:DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg%2FcUUY%3D@213.176.92.148:40647#%F0%9F%87%AB%F0%9F%87%AE211679%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
-vless://31e34c54-4980-49ac-bc5d-c765fe8d5d68@138.124.26.116:8880?security=reality&sni=stage.partners.nvbugs.nvidia.com&fp=firefox&pbk=DjfogSJGYLFcYrXArooP3QAApuHNJERdTSGVP-8m9V4&sid=3d97b991&encryption=none&type=tcp#%5BOpenRay%5D%20%F0%9F%87%B8%F0%9F%87%AASE-44
 vless://5eaf9315-d9ea-4507-bbea-4582c78949a2@2.56.126.133:777?encryption=none&security=reality&sni=amd.com&fp=chrome&pbk=oripTyqqpTXZWIoD8_adOzLNL0FFzhw7sB7NDGfH8k0&sid=791e&spx=%2Fd806ab79b4e6cff&type=grpc&mode=gun#ProxyRift%20945
