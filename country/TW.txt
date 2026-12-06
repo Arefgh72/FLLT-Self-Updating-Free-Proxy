@@ -1,3 +1,6 @@
 vless://2c366360-0333-4738-9423-6d5b378e3594@tww.cf.877774.xyz:443?host=tw1.bbusxxxh.top&path=%2Fimages&security=tls&sni=tw1.bbusxxxh.top&type=ws#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX
 trojan://2c366360-0333-4738-9423-6d5b378e3594@zephyr-tw2.bpca2026.top:443?security=tls&type=ws&sni=zephyr-tw2.bpca2026.top&path=/images&host=zephyr-tw2.bpca2026.top#ProxyRift%201333
-trojan://2c366360-0333-4738-9423-6d5b378e3594@1.165.23.237:443?security=tls&type=ws&sni=zephyr-tw2.bpca2026.top&path=%2Fimages&host=zephyr-tw2.bpca2026.top#ProxyRift%201332
+trojan://2c366360-0333-4738-9423-6d5b378e3594@zhilegelian2.bpca2026.top:443?sni=zhilegelian2.bpca2026.top&type=ws&path=%2Fimages&fp=chrome#TW
+trojan://2c366360-0333-4738-9423-6d5b378e3594@61.224.113.142:443?security=tls&type=ws&sni=zhilegelian2.bpca2026.top&path=%2Fimages&host=zhilegelian2.bpca2026.top#ProxyRift%201412
+trojan://2c366360-0333-4738-9423-6d5b378e3594@36.235.138.51:443?security=tls&type=ws&sni=zhilegelian3.bpca2026.top&path=%2Fimages&host=zhilegelian3.bpca2026.top#ProxyRift%201411
+trojan://2c366360-0333-4738-9423-6d5b378e3594@122.118.140.2:443?security=tls&type=ws&sni=zhilegelian444.bpca2026.top&path=%2Fimages&host=zhilegelian444.bpca2026.top#ProxyRift%201410

@@ -1,0 +1,2 @@
+vless://524d7779-867a-426a-af78-cb282ef48573@login.woodjoint.wiki:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo&security=reality&sni=login.woodjoint.wiki&type=tcp#ProxyRift%201490
+vless://31a203ae-5c71-4a79-b0c4-f83da418c464@trup4k2u.bunt4rsk1.homes:2053?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=hL-MJGxNbcuIrJ3-Jw_-RbVA_8-494zlO5hLYC1sfAE&security=reality&sid=c66e91d7c4704138&sni=trup4k2u.bunt4rsk1.homes&spx=%2F&type=tcp#ProxyRift%20872

@@ -1,1 +1,1 @@
-vless://fe77a8e5-93bc-4465-8352-97c5d0631244@217.60.18.176:443?flow=xtls-rprx-vision&security=reality&sni=ultrafi2.scalenot.com&fp=firefox&pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&sid=48900d5e744ad448&encryption=none&type=tcp#ProxyRift%201392
+vless://896ff149-c3cf-4cb7-96ab-eab4f5559650@edge-57ed87.cdn-edge-cache.art:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=tIL8mgcG0IWFA538K_cVma848BqVw-XOlNvXeDwDQ30&security=reality&sid=6cdef1e8aaca616f&sni=edge-57ed87.cdn-edge-cache.art&spx=%2F&type=tcp#@npv_vpn11

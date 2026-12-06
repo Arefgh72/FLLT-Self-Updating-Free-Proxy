@@ -1,2 +1,1 @@
 vless://e307f400-d65e-4afd-bfe2-9a54deca5678@2.27.122.255:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=Uig-31Ux76EreEvx8Ntb0BwS1TkUGbu0LcsQsiAH6wg&security=reality&sid=d52d3ecf49447c2a&sni=sun9-37.userapi.com&type=tcp#%F0%9F%87%AB%F0%9F%87%AE%20https://t.me/ConfigsDuke%20VLESS-FI
-vless://8bc569d4-ecad-4e0a-adda-4aabf731e1b0@147.45.210.139:443?security=reality&sni=dl-cdn.alpinelinux.org&fp=firefox&pbk=wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28&encryption=none&type=tcp#%F0%9F%87%A9%F0%9F%87%AA%20https://t.me/ConfigsDuke%20VLESS-DE

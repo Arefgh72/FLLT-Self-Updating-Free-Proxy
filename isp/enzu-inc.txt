@@ -1,2 +1,1 @@
 vless://07a4351f-f5c8-4739-b70a-f76c08c9c9a0@38.145.220.193:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY&security=reality&sid=446efed1ff571486&sni=www.cloudflare.com&type=tcp#@Alirewa-491
-vless://74821d64-581c-4461-b92d-d61827ab7452@37.221.76.117:2088?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo&security=reality&sid=66d62ef550107695&sni=www.apple.com&type=tcp#Channel%20id%3A%20%40ShadowProxy66-408%20%F0%9F%87%B9%F0%9F%87%B7

@@ -1,1 +1,1 @@
-vless://f0f97f84-0317-411c-855d-9590ddfc0423@89.223.6.106:24445?flow=xtls-rprx-vision&security=reality&sni=storage.yandexcloud.net&fp=firefox&pbk=5ynvJNBVMO6X86JtXfa1eelKE9dQh9q9693X1rA23wo&sid=026cb5f83f28c41b#ProxyRift%201805
+vless://466f1e48-4591-4827-85f6-2e3f3719ebaa@96.62.224.59:12391?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=X7yrQMlwGPtAz3-tp5ZYNl4TsK7-eZhEZT_UXnIYYEc&fp=firefox&type=tcp&sni=authgerm.travel-train.cc&sid=0ae49955ad8a90c4#ProxyRift%201079

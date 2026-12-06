@@ -1,0 +1,2 @@
+vless://1a4ffbbd-3665-4f86-b042-ceabda851829@94.183.181.71:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=quartzpine.hobbybroken.com&pbk=0MOg9pueCEfWFtWyApFIes43xBZSqrc1L3kbEQYOllY&sid=5bc0f9a0d5fd2c7c&fp=firefox#@npv_vpn11
+vless://1a4ffbbd-3665-4f86-b042-ceabda851829@quartzpine.hobbybroken.com:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0MOg9pueCEfWFtWyApFIes43xBZSqrc1L3kbEQYOllY&security=reality&sid=5bc0f9a0d5fd2c7c&sni=quartzpine.hobbybroken.com&type=tcp#@npv_vpn11
