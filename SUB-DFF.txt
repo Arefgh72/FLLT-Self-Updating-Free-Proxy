@@ -51,8 +51,6 @@ https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions
 https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Subscriptions/Sub10.txt
 https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Best-Results/proxies.txt
 https://raw.githubusercontent.com/penhandev/AutoAiVPN/main/iran.txt
-https://raw.githubusercontent.com/Maskkost93/kizyak-vpn-4.0/main/kizyakbeta7.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub10.txt
 https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/sub2.txt
 https://raw.githubusercontent.com/ninjastrikers/nexus-nodes/main/configs/shadowsocks.txt
 https://raw.githubusercontent.com/yafeisun/v2raynode/main/result/v2rayse.txt
@@ -107,11 +105,6 @@ https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/trojan.tx
 https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/vless
 https://raw.githubusercontent.com/Maskkost93/kizyak-vpn-4.0/main/kizyakbeta8.txt
 https://raw.githubusercontent.com/Maskkost93/kizyak-vpn-4.0/main/kizyaktestru.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub11.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub12.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub13.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub14.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub15.txt
 https://raw.githubusercontent.com/ninjastrikers/nexus-nodes/main/configs/trojan.txt
 https://raw.githubusercontent.com/ninjastrikers/nexus-nodes/main/configs/vless.txt
 https://raw.githubusercontent.com/ninjastrikers/nexus-nodes/main/configs/vmess.txt
@@ -177,7 +170,6 @@ https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/
 https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/trojan_servers.txt
 https://raw.githubusercontent.com/DukeMehdi/FreeList-V2ray-Configs/refs/heads/main/Configs/All-DukeMehdi-Configs.txt
 https://raw.githubusercontent.com/DukeMehdi/FreeList-V2ray-Configs/refs/heads/main/Configs/Lite-DukeMehdi-Configs.txt
-https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub16.txt
 https://raw.githubusercontent.com/pog7x/vpn-configs/refs/heads/master/githubmirror/1.txt
 https://raw.githubusercontent.com/pog7x/vpn-configs/refs/heads/master/githubmirror/2.txt
 https://raw.githubusercontent.com/pog7x/vpn-configs/refs/heads/master/githubmirror/3.txt
@@ -228,8 +220,6 @@ https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/extra_nodes.txt
 https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/extra-health-report.json
 https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-SNI-RU-all.txt
 https://raw.githubusercontent.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy/main/combine/v2ray.config.txt
-https://raw.githubusercontent.com/freenodess/freenodess/main/output/nodes.txt
-https://raw.githubusercontent.com/freenodess/freenodess/main/output/v2ray-base64.txt
 https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml
 https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml
 https://raw.githubusercontent.com/vxiaov/free_proxies/main/clash/clash.provider.yaml
@@ -241,7 +231,6 @@ https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/src/singbox.rs
 https://raw.githubusercontent.com/AmazingCoderA/PypsCFG/main/output/merged_all.txt
 https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all-base64.txt
 https://raw.githubusercontent.com/AmazingCoderA/PypsCFG/main/output/merged_all_Checked.b64
-https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/hysteria2.txt
 https://raw.githubusercontent.com/Hoxiee/RainClash/dev/core/share_link.go
 https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all-clash.yaml
 https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all-singbox.json
@@ -251,5 +240,19 @@ https://raw.githubusercontent.com/AmazingCoderA/PypsCFG/main/output/merged_all_C
 https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/shadowsocks.txt
 https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/vless.txt
 https://raw.githubusercontent.com/Maskkost93/kizyak-vpn-4.0/refs/heads/main/kizyakbeta8.txt
-https://raw.githubusercontent.com/Maskkost93/kizyak-vpn-4.0/refs/heads/main/kizyakbeta7.txt
 https://raw.githubusercontent.com/Maskkost93/kizyak-vpn-4.0/refs/heads/main/kizyakbeta6.txt
+https://raw.githubusercontent.com/mani-moh/pattn/master/subs/all.txt
+https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/internal/singbox_transformer_test.go
+https://raw.githubusercontent.com/mani-moh/pattn/master/subs/all_base64.txt
+https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub2.txt
+https://raw.githubusercontent.com/mani-moh/pattn/master/subs/lite500.txt
+https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub3.txt
+https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub4.txt
+https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Countrys/Algeria.txt
+https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Countrys/Canada.txt
+https://raw.githubusercontent.com/mani-moh/pattn/master/subs/lite500_base64.txt
+https://raw.githubusercontent.com/mani-moh/pattn/master/subs/top100.txt
+https://raw.githubusercontent.com/mani-moh/pattn/master/subs/top100_base64.txt
+https://raw.githubusercontent.com/mani-moh/pattn/master/subs/verified.txt
+https://raw.githubusercontent.com/mani-moh/pattn/master/subs/verified_base64.txt
+https://raw.githubusercontent.com/wiki/gfpcom/free-proxy-list/lists/anytls.txt
