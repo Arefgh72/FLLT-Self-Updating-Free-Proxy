@@ -1,4 +1,4 @@
 vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?mode=gun&security=tls&encryption=none&fp=firefox&type=grpc&sni=pl2.omgcloud.ru#🇵🇱
-vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?&security=tls&fp=chrome&sni=pl2.omgcloud.ru&type=grpc&serviceName=&mode=gun#🇷🇺
 vless://aa3a0bcb-41e9-42cf-b083-b1fce7fc950f@144.31.171.1:443?security=tls&sni=pl2.omgcloud.ru&alpn=http/1.1&fp=chrome&type=grpc&serviceName=#PL
+vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?&security=tls&fp=chrome&sni=pl2.omgcloud.ru&type=grpc&serviceName=&mode=gun#🇷🇺
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@144.31.171.1:443?security=tls&sni=pl2.omgcloud.ru&alpn=http/1.1&fp=chrome&type=grpc&serviceName=#🔥Join+Telegram:@Farah_VPN🟣

@@ -1,2 +1,0 @@
-vless://5c7583af-5e90-4da5-aab4-62798c0bdd1a@84.245.18.199:26630?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=nl2g.klen.team#%F0%9F%87%B3%F0%9F%87%B1%20https://t.me/ConfigsDuke%20VLESS-NL
-vless://eed573ce-57b7-46b4-8749-c2d5ed4e248b@84.245.18.199:26630?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=nl2g.klen.team#%F0%9F%87%B3%F0%9F%87%B1%20https://t.me/ConfigsDuke%20VLESS-NL

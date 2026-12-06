@@ -1,3 +1,2 @@
 vless://2268adb8-613b-42ec-85d4-abc53051517b@103.246.248.3:443?fp=firefox&security=tls&sni=pl.slopworks.co.uk&type=tcp#🆔ar14n24b%20🔒%20VL-TCP-N/A%20❔%20XX%20141ms
 vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31001?flow=xtls-rprx-vision&security=reality&sni=a7e9803d2255.j.cloudfront.hls.ttvnw.net&fp=firefox&pbk=2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc&sid=5bc6cbb663c9561d#v2go%20%7C%20%F0%9F%87%AA%F0%9F%87%B8%20ES%20%7C%20VLESS%20%7C%20501
-vless://400a220c-4092-4a6c-96e5-55d63d88eb67@201.34.159.9:31001?type=tcp&headerType=none&security=reality&encryption=none&sni=a7e9803d2255.j.cloudfront.hls.ttvnw.net&fp=firefox&pbk=2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc&sid=5bc6cbb663c9561d&flow=xtls-rprx-vision#ProxyRift%20144

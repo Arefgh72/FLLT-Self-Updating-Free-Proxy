@@ -1,1 +1,0 @@
-vless://33f55480-faf0-4b48-b8b9-e1c04efd4f17@194.55.239.34:9443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=angler.outdoor-fishing.org&encryption=none&type=tcp#ProxyRift%20850

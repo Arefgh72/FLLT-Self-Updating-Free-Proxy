@@ -1,5 +1,1 @@
-vless://9c26c094-b48e-4be7-9c91-f960daace09a@45.145.56.134:443?encryption=none&security=tls&sni=de5.omgcloud.ru&type=grpc&fp=edge#%F0%9F%87%A7%F0%9F%87%B8%20%F0%9F%9A%80%20%D0%AD%D1%89%D0%BA%D0%B5%D1%80%D0%B8%D1%8F%20%5B%F0%9F%8F%B4BL%2FSNI%5D%20%7C%20%F0%9F%A5%AD%F0%9F%94%A5
-vless://881ae950-6a86-491e-aa90-7087d243637c@45.145.56.134:443?encryption=none&security=tls&sni=de5.omgcloud.ru&type=grpc&fp=edge#%F0%9F%87%A7%F0%9F%87%B8%20%F0%9F%9A%80%20%D0%AD%D1%89%D0%BA%D0%B5%D1%80%D0%B8%D1%8F%20%5B%F0%9F%8F%B4BL%2FSNI%5D%20%7C%20%F0%9F%A5%AD%F0%9F%94%A5
-vless://58c0d8ca-e32a-4601-be90-793378349d1e@45.145.56.134:443?encryption=none&fp=firefox&security=tls&sni=de5.omgcloud.ru&type=grpc#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-SC
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=edge&type=grpc&allowInsecure=0&sni=45.145.56.78#🆔ar14n24b%20🔒%20VL-GRPC-N/A%20❔%20XX%2096ms
-vless://6ff8a124-831e-457f-b63b-1a87f82fe2cf@45.145.56.87:443?security=tls&sni=de.omgcloud.ru&alpn=http%2F1.1&fp=edge&type=grpc&serviceName=#🆔ar14n24b%20🔒%20VL-GRPC-N/A%20❔%20XX%20133ms

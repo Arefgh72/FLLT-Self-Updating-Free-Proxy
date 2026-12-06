@@ -4,3 +4,4 @@ vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcywgVHVrd2lsYSB8IPCfjJAg
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4NmQxM2ExYzllMzM0ZjZiOWUwMzczZGU3MGM1MTg0Nw==@172.237.13.73:1080#Япония
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3NzBiYTdmOWNlZTk0ODUxOGNiN2QxN2I2ODdlMDU0Mg==@172.237.73.233:1080#Сингапур
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpyNzExQUxzWFRJUWdtUFR2VUNxVmt3@jp.sth-outline.giize.com:1081#JP
+vless://d97fa448-3c3c-4da5-b9e5-8f62f35f68a0@104.253.134.201:8443?type=tcp&security=reality&fp=chrome&pbk=Wp_rSGbjOkMN2cBdSfDoBEPJKow7uWCvHqeghwDDcww&sid=7aa845d5&sni=www.datadoghq.com#%F0%9F%87%AB%F0%9F%87%B7%20https://t.me/ConfigsDuke%20VLESS-FR
