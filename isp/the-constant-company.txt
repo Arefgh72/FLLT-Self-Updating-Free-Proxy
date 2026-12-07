@@ -1,2 +1,0 @@
-vless://96288035-2526-4bc6-83f2-efbe3814d6c3@45.32.126.249:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk&security=reality&sid=aac3e885ab704d81&sni=www.microsoft.com&type=tcp#v2go%20%7C%20%F0%9F%87%B8%F0%9F%87%AC%20SG%20%7C%20VLESS%20%7C%20560
-vless://758a3b08-dbf2-4ab6-9f32-92cceafe6d6d@149.248.55.175:8443?type=ws&security=tls&fp=firefox&sni=e6pk0ecg.easyiran.org&host=e6pk0ecg.easyiran.org&encryption=none#ProxyRift%20048

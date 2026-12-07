@@ -1,1 +1,0 @@
-vless://1a5906da-d10b-45d1-a74b-c01716e6a899@157.228.182.174:443?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=rUVMdgpr8jwM4R_SEVraLl7daVpqaXy8LuhCYyhWrng&fp=safari&type=tcp&sni=gateway.icloud.com&sid=16a2b3c4d5e6f708#ProxyRift%201488

@@ -1,2 +1,2 @@
 vless://1e938e70-de83-4ab3-94dd-7413e5341366@151.241.173.112:443?security=reality&flow=xtls-rprx-vision&fp=safari&pbk=v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk&sid=8a8fb1485bee7c6b&sni=www.apple.com#%F0%9F%87%A9%F0%9F%87%AA%20https://t.me/ConfigsDuke%20VLESS-DE
-vless://ebdfaf99-41d8-4e48-8196-d54510ffb556@45.129.242.56:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY&sid=abcdef&type=tcp&headerType=none#AutoAiVPN2157389
+vless://61e05716-d2dd-47e0-914e-8d1eb6e7f952@151.241.173.122:443?flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=safari&pbk=IkfL34MRRnevuuUTIL21FaLNPO5YycYiMlSykwu6_FA&sid=4fc5cca298754087&encryption=none&type=tcp#ProxyRift%201459

@@ -1,1 +1,0 @@
-vless://fe77a8e5-93bc-4465-8352-97c5d0631244@2.27.171.120:443?flow=xtls-rprx-vision&security=reality&sni=ultrapl10.scalenot.com&fp=firefox&pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&sid=48900d5e744ad448#ProxyRift%201636

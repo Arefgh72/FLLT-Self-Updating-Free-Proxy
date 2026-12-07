@@ -1,1 +1,0 @@
-vless://1b156d72-7fdf-0050-94fa-a1c89624d845@empanel.injlab.org:443?type=tcp&headerType=none&security=reality&encryption=none&sni=empanel.injlab.org&fp=edge&pbk=1WWCm1gHVrghowSVLWlBq_ofcJThgEYUclB1oR22bBg&sid=a870ef67d6260fa7&flow=xtls-rprx-vision#ProxyRift%20960

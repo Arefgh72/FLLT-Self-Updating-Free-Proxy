@@ -1,3 +1,0 @@
-vless://0ef50eb6-5115-4809-8092-ae42e254aa83@216.167.97.183:40410?encryption=none&security=reality&sni=explore.amd.com&fp=firefox&pbk=wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw&sid=d24288ca&flow=xtls-rprx-vision&type=tcp#ProxyRift%201662
-vless://0ef50eb6-5115-4809-8092-ae42e254aa83@216.167.119.75:40410?flow=xtls-rprx-vision&security=reality&sni=explore.amd.com&fp=firefox&pbk=wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw&sid=d24288ca#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20New%20York%20%7C%20%5BBL%5D
-vless://0ef50eb6-5115-4809-8092-ae42e254aa83@216.167.96.231:40410?encryption=none&flow=xtls-rprx-vision&security=reality&sni=explore.amd.com&pbk=wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw&sid=d24288ca&fp=firefox&type=tcp#4Jadi-7b186cb73a

@@ -1,1 +1,2 @@
 vless://4c687ae5-3a56-4269-950c-ea7306db566d@miva.netvia.ir:443?allowInsecure=1&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&fp=chrome&mode=auto&security=tls&sni=nevra.netvia.ir&type=xhttp#ProxyRift%20820
+vless://4c687ae5-3a56-4269-950c-ea7306db566d@195.137.226.32:443?mode=auto&security=tls&encryption=none&insecure=0&host=nevra.netvia.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=nevra.netvia.ir#🔥Join+Telegram:@Farah_VPN🟣

@@ -1,1 +1,0 @@
-vless://90a7ce1b-39bc-4297-b427-456aca5fad01@31.76.29.167:443?alpn=http%2F1.1&encryption=none&host=lvi-sub.xyz&path=%2Fvpn-relay%3Ftoken%3D9cb7dbef26995bb5b80ce3328765994c%26pool%3Dwhitelist&security=tls&sni=lvi-sub.xyz&type=ws&fp=firefox#%5BOpenRay%5D%20%F0%9F%87%AC%F0%9F%87%A7GB-240
