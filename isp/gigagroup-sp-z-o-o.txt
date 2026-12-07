@@ -1,2 +1,0 @@
-vless://d4c62396-4c5c-4c0f-9864-535c9acf6729@64.188.97.87:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=Vubvp6rCc4TCm_vzdjNSenPFZ2VK1rIxat61wQifx3g&sid=7a4e91c2b805d3f6&sni=de2.edge-sync.one#%F0%9F%87%B3%F0%9F%87%B1%20https://t.me/ConfigsDuke%20VLESS-NL
-vless://cc6a085f-1ed1-4dd9-97b8-1703f08227f6@191.44.54.236:9043?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=mobile.semnkkqtimfo.top&pbk=uFNE7-xlakY1vZhHpoD9G52htvIR_p-_34N-S04_v2Y&sid=351713047864b9b9&fp=firefox#@npv_vpn11

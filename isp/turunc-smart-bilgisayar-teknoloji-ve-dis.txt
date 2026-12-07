@@ -1,1 +1,1 @@
-vless://2268adb8-613b-42ec-85d4-abc53051517b@103.215.239.195:443?security=tls&encryption=none&fp=firefox&type=tcp&sni=nl.reddotcorp.org&alpn=h2%2Chttp%2F1.1#ProxyRift%20929
+vless://7c22b419-0b90-4cde-a197-88fc6a7aaeef@89.208.211.44:443?alpn=h2&encryption=none&extra=null&fp=firefox&mode=auto&path=%2F&security=tls&sni=7c22b419.ferrin.uk&type=xhttp#[🇳🇱

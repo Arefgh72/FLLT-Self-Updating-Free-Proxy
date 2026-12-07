@@ -1,2 +1,1 @@
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=edge&type=grpc&allowInsecure=0&sni=45.145.56.78#🆔ar14n24b%20🔒%20VL-GRPC-N/A%20❔%20XX%2096ms
-vless://71d9d01c-840c-4d15-bc49-cb892118a62f@45.145.56.109:443?flow=xtls-rprx-vision&security=reality&sni=gr-akenai.xenovpn.top&fp=firefox&pbk=d2nNQU-hJWYlO4u4wDySIJrOpv3U1j7hRFV9UeNyDzQ&encryption=none&type=tcp#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-SC

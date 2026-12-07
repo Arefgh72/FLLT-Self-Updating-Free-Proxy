@@ -1,2 +1,1 @@
-vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=31tawwo0.virtual-network.lol&type=tcp#%F0%9F%87%B5%F0%9F%87%B1%20https://t.me/ConfigsDuke%20VLESS-PL
 vless://ef425596-cebf-4b9a-a717-e8723a9af17c@135.126.12.63:443?flow=xtls-rprx-vision&fp=qq&pbk=RKk0ZI_HLCIcKazpSNmHMj8ZSAS9zMbkJyEEOSgGFDs&security=reality&sid=06160f2c28b98314&sni=nl11.haar.lol&type=tcp#NL
