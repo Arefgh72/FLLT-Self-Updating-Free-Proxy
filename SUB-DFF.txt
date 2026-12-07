@@ -218,7 +218,6 @@ https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/top_discovery.txt
 https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/top_ipv6_discovery.txt
 https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/extra_nodes.txt
 https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/extra-health-report.json
-https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-SNI-RU-all.txt
 https://raw.githubusercontent.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy/main/combine/v2ray.config.txt
 https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml
 https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml
@@ -256,3 +255,11 @@ https://raw.githubusercontent.com/mani-moh/pattn/master/subs/top100_base64.txt
 https://raw.githubusercontent.com/mani-moh/pattn/master/subs/verified.txt
 https://raw.githubusercontent.com/mani-moh/pattn/master/subs/verified_base64.txt
 https://raw.githubusercontent.com/wiki/gfpcom/free-proxy-list/lists/anytls.txt
+https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/main/subscriptions/ai.txt
+https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/main/subscriptions/only_vless.txt
+https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/main/subscriptions/ru.txt
+https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/hysteria2_servers.txt
+https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub5.txt
+https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/main/subscriptions/ru_youtube.txt
+https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/main/subscriptions/vless.txt
+https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/main/subscriptions/whitelist.txt
