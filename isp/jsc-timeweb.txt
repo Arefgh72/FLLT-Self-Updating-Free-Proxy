@@ -1,0 +1,1 @@
+vless://ea3aea03-9b34-4e4f-b65a-c6845db78b46@45.8.98.30:443?flow=xtls-rprx-vision&security=reality&sni=stats.vk-portal.net&fp=firefox&pbk=6eN2NciEaZis5J4muRRqpfLQ1OglI3A8lNSTmAGo6Do&sid=3c6fc84d&encryption=none&type=tcp#ProxyRift%20456

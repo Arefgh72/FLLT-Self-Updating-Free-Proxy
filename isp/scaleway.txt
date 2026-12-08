@@ -1,4 +1,5 @@
 vless://2e7c6265-6933-4a91-bd43-b4fd2e9566c8@51.15.16.68:2053?fp=safari&pbk=nyBUWOwOLHOrVSomGfHaPjt-lgbSGk-XSv89voR6T3o&security=reality&sid=e9272cf492b43a48&sni=www.apple.com&type=tcp#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Haarlem%20%7C%20%5BBL%5D
-trojan://Jbg-RebNAdmgs5hQdbFcAmuwFkDyQs6v@151.115.101.137:443?type=tcp&security=tls&alpn=h2%2Chttp%2F1.1&fp=firefox&sni=static.24ip.me#%5BOpenRay%5D%20%F0%9F%87%B5%F0%9F%87%B1PL-16
 trojan://y7crJUuoHQHxwuAbhPwAEcM8J_A4VG0s@151.115.101.137:443?sni=static.24ip.me&type=tcp#%5BOpenRay%5D%20%F0%9F%87%B5%F0%9F%87%B1PL-9
+trojan://Jbg-RebNAdmgs5hQdbFcAmuwFkDyQs6v@151.115.101.137:443?type=tcp&security=tls&alpn=h2%2Chttp%2F1.1&fp=firefox&sni=static.24ip.me#%5BOpenRay%5D%20%F0%9F%87%B5%F0%9F%87%B1PL-16
 trojan://LWu8e6StnEM9z40X5PeBNpX6nGr97ZD3@151.115.101.137:443?security=tls&type=tcp&sni=static.24ip.me#ProxyRift%201390
+trojan://2t19P7BWJYGjA-e6JWJre37YC4REvxuS@151.115.101.137:443?sni=static.24ip.me&type=tcp#%F0%9F%87%B5%F0%9F%87%B1%20https://t.me/ConfigsDuke%20TROJAN-PL

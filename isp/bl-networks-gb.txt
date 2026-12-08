@@ -1,0 +1,1 @@
+vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@45.61.138.145:443?security=tls&sni=lond-1.turbo-tunnel.com&fp=firefox&type=grpc&serviceName=assets0949de8b9829#v2go%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20GB%20%7C%20VLESS%20%7C%20454

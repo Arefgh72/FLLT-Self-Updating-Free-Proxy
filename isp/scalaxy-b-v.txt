@@ -1,1 +1,4 @@
+vless://740b9c33-3f1a-4269-bd09-a9fa7e4a80c1@201.24.125.191:25570?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&security=reality&sid=43dcff53849b81e6&sni=kookas.fi&type=tcp#🇫🇮
 vless://4411b617-20d4-4cae-a7d9-15012bfa847b@201.24.125.191:25570?flow=xtls-rprx-vision&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&security=reality&sid=43dcff53849b81e6&sni=kookas.fi&type=tcp&fp=edge#🇫🇮
+vless://a7970b8b-800b-45b6-8533-0ba6c37bd18b@193.233.223.232:443?flow=xtls-rprx-vision&security=reality&sni=tr.staticedge.cloud&fp=firefox&pbk=JM8Yc80VaRtp7xBiNEsaJJeG4R_rR0o2SE6fHt36sW4&sid=3019a6f3ed332ef1#%F0%9F%87%B7%F0%9F%87%BA%20https://t.me/ConfigsDuke%20VLESS-RU
+vless://75417c09-ed27-49d4-9197-bd7e05e53f95@45.92.161.166:25570?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&sid=43dcff53849b81e6&sni=kookas.fi#Channel%20id%3A%20%40ShadowProxy66-356%20%F0%9F%87%AB%F0%9F%87%AE

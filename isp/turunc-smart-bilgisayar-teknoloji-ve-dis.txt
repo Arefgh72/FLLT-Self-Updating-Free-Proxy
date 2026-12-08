@@ -1,8 +1,0 @@
-vless://7c22b419-0b90-4cde-a197-88fc6a7aaeef@196.240.5.23:443?type=xhttp&security=tls&fp=firefox&sni=7c22b419.ferrin.uk&mode=auto#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-SC
-vless://4c922a45-0f84-449e-8bc9-99d9e2b7cf06@196.240.4.22:443?type=xhttp&security=tls&fp=firefox&sni=4c922a45.ferrin.uk&mode=auto#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-SC
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.24:443?security=tls&sni=96c7d0b7.ferrin.uk&alpn=h2&fp=firefox&type=xhttp&path=%2F&mode=auto#ProxyRift%20618
-vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?security=tls&encryption=none&fp=firefox&type=xhttp&sni=0a6d793d.ferrin.uk&path=%2F&mode=auto&alpn=h2#ProxyRift%20260
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.4.23:443?security=tls&sni=96c7d0b7.ferrin.uk&alpn=h2&fp=firefox&type=xhttp&path=%2Ffr&mode=stream-one#v2go%20%7C%20%F0%9F%87%AB%F0%9F%87%B7%20FR%20%7C%20VLESS%20%7C%20322
-vless://842932c4-0abc-49b0-8110-9a0f5340f6dd@196.240.4.23:443?type=xhttp&security=tls&fp=firefox&sni=842932c4.ferrin.uk&mode=auto#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Halfweg%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-vless://7c22b419-0b90-4cde-a197-88fc6a7aaeef@196.240.4.23:443?security=tls&sni=7c22b419.ferrin.uk&alpn=h2&fp=firefox&type=xhttp&path=%2F&mode=auto#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Halfweg%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-vless://cbe70612-893d-4cfb-b002-39068ea0d991@196.240.4.23:443?security=tls&sni=cbe70612.ferrin.uk&alpn=h2&fp=firefox&type=xhttp&path=%2F&mode=auto#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Halfweg%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
