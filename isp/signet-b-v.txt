@@ -1,1 +1,0 @@
-vless://159f66ab-622a-4760-9b41-3e4b6be8736f@85.10.147.85:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA&sid=7c41e6ab7c162a95&sni=vk.ru#%F0%9F%87%B3%F0%9F%87%B1%20https://t.me/ConfigsDuke%20VLESS-NL

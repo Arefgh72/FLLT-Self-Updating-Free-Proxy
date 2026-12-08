@@ -1,1 +1,0 @@
-vless://996e64f3-33f4-4cf1-8c0b-34221c2660a2@186.244.245.117:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0&security=reality&sid=c5265be9bcd5c30c&sni=gateway.icloud.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20https://t.me/ConfigsDuke%20VLESS-US

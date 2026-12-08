@@ -1,11 +1,11 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMjAyLjUwLjI1My43MjoxOTk5OQ==#%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.27:19999#%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.54:19999#%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.27:19999#%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMjAyLjUwLjI1My43MjoxOTk5OQ==#%E6%96%B0%E8%A5%BF%E5%85%B0+V2CROSS.COM
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#v2go%20%7C%20%F0%9F%87%AA%F0%9F%87%B8%20ES%20%7C%20SS%20%7C%20250
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999#v2go%20%7C%20%F0%9F%87%AA%F0%9F%87%B8%20ES%20%7C%20SS%20%7C%20280
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.81:19999#v2go%20%7C%20%F0%9F%87%AA%F0%9F%87%B8%20ES%20%7C%20SS%20%7C%20285
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.18:19999#v2go%20%7C%20%F0%9F%87%AA%F0%9F%87%B8%20ES%20%7C%20SS%20%7C%20282
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.36:19999#v2go%20%7C%20%F0%9F%87%AA%F0%9F%87%B8%20ES%20%7C%20SS%20%7C%20274
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.18:19999#v2go%20%7C%20%F0%9F%87%AA%F0%9F%87%B8%20ES%20%7C%20SS%20%7C%20282
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.81:19999#v2go%20%7C%20%F0%9F%87%AA%F0%9F%87%B8%20ES%20%7C%20SS%20%7C%20285
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.164.175.81:19999#v2go%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20DE%20%7C%20SS%20%7C%20492
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.99:19999#%F0%9F%87%AE%F0%9F%87%B9%20Italy%20-%20Milan%20%7C%20202.50.253.99%3A19999
 vless://29f178f7-f96f-46ba-8fc0-bbcd690ba788@82.118.16.189:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4&security=reality&sid=1e9a49dd374c1191&sni=www.cloudflare.com&type=tcp#v2go%20%7C%20%F0%9F%87%AE%F0%9F%87%B9%20IT%20%7C%20VLESS%20%7C%20150
@@ -13,7 +13,3 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 vless://06184d34-c8c0-403b-9df7-f5cbd865650f@57.131.38.163:2053?security=reality&encryption=none&pbk=r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI&headerType=none&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=26add55edd7d1e11#🆔ar14n24b%20🔒%20VL-TCP-%20❔%20XX%20down
 vless://dc2259c4-388e-4285-ba18-df619b6672b6@82.118.16.187:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU&sid=cd6065902eea7a02&sni=www.cloudflare.com&host=www.cloudflare.com#v2go%20%7C%20%F0%9F%87%AE%F0%9F%87%B9%20IT%20%7C%20VLESS%20%7C%20491
 vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@13.143.185.101:443?flow=xtls-rprx-vision&security=tls&sni=img.recipedaily.site&alpn=http%2F1.1&fp=firefox&encryption=none&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20https://t.me/ConfigsDuke%20VLESS-US
-vless://2c11e026-9a44-47f4-9232-712c7a5288ce@13.143.185.74:8443?type=grpc&security=reality&encryption=none&sni=files-huiaq.googleapis.sbs&fp=firefox&pbk=wF_zEX2YxDdykzuuFNdSnz29d7Tr6ofeiKhyBRks3RU&sid=aac29f65&serviceName=telemetry.v1.IngestService%2FStreamEvents&mode=gun#BIN%20%E2%9C%93%20verified%2008.12%2004%3A09%20UTC%20%C2%B7%20VLESS%2031
-vless://524d7779-867a-426a-af78-cb282ef48573@5.231.80.70:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=img.zorropizza.top&fp=firefox&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo&spx=%2Fv%2F7zpgaxfzqzed6#BIN%20%E2%9C%93%20verified%2008.12%2003%3A37%20UTC%20%C2%B7%20VLESS%20128
-vless://5616efe6-28e9-445c-be5b-51c7e78d7d17@179.255.190.12:443?security=reality&sni=download.cloud-accel.uk&fp=firefox&pbk=c9JSXiOyZ9zQMk1kwMaol7PST9BmfJn_wxm01TKZCCU&type=grpc&serviceName=grpc-tunnel&mode=gun#ProxyRift%201822
-vless://656823aa-f266-4698-b462-1c7d68076d14@13.226.247.203:443?type=ws&security=tls&fp=chrome&sni=d1u3sn9xmbr8lo.cloudfront.net&host=d1u3sn9xmbr8lo.cloudfront.net&encryption=none#ProxyRift%201907

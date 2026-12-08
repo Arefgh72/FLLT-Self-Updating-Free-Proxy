@@ -1,1 +1,0 @@
-vless://624a583a-0d4a-41ce-aceb-47be4cfbd7d8@84.23.52.100:14443?flow=xtls-rprx-vision&security=reality&sni=84.23.52.100&fp=firefox&pbk=G5cT5eTWB3XGD_oeV_dG8L5EK8TByckAVAvw4LpLSwA&sid=1b90bb2fac726370&allowInsecure=0#ProxyRift%201804
