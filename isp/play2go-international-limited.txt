@@ -1,0 +1,2 @@
+vless://31bb50c4-06cf-43f0-a599-71cc3e76dc10@31.77.131.6:443?type=ws&security=tls&encryption=none&sni=nl6.mmgse.dynv6.net&fp=firefox&alpn=http%2F1.1&path=%2Fe7b3f2a1&host=nl6.mmgse.dynv6.net#ProxyRift%201164
+vless://bf4a73fb-a07f-4e76-9d60-254347aebea1@177.3.209.210:8443?encryption=none&fp=firefox&mode=gun&pbk=w8xnSHZTihvOmGP3NAuIKY1iRPHNpQeLs6RZJeXcBxg&security=reality&serviceName=api&sni=chatgpt.com&type=grpc#ProxyRift%201337

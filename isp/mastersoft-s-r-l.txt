@@ -1,0 +1,1 @@
+vless://7a46821a-fbd6-36e8-6a92-31b25d114920@46.8.112.223:9443?security=tls&flow=xtls-rprx-vision&sni=demsn.welnax.ir&type=tcp&fp=chrome&alpn=h2%2Chttp%2F1.1#ProxyRift%201371

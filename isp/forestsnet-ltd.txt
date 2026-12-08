@@ -1,1 +1,0 @@
-vless://9f0831c9-913f-42b4-aa6b-fe0cd728a152@153.79.171.40:443?flow=xtls-rprx-vision&security=reality&sni=de2.hys.braidx.tech&fp=firefox&pbk=gMkxxxFo7F0gLBe93tRyfDKFSH0YlfTFPd7X-fHfJ1s&sid=abcded1950c35dcc&encryption=none&type=tcp#ProxyRift%201471

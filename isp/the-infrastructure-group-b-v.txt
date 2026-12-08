@@ -1,1 +1,0 @@
-vless://845f5627-0cbb-4bd1-b1ce-f50836a18ee9@78.46.226.111:3393?security=reality&sni=www.hetzner.com&alpn=h2&fp=firefox&pbk=UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE&sid=9791feaccc1ca4d8&encryption=none&type=tcp#ProxyRift%20948
