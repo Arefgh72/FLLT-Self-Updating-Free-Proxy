@@ -1,1 +1,1 @@
-vless://949d0dd0-76a1-03f1-98e7-ae4cdbf20477@222.167.237.236:443?flow=xtls-rprx-vision&security=reality&sni=sable-moor.cdn.cachefleet.com&fp=firefox&pbk=JJQwSuL_7aAE-FOv2IhdgJDeOhaov6mGy0creHuakTU&sid=dc3dbf03#Channel%20id%3A%20%40ShadowProxy66-208%20%F0%9F%87%B5%F0%9F%87%B1
+vless://13cf35dd-1ba3-413e-b131-000a8f63a3e0@147.45.245.7:25565?security=reality&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&fp=firefox&flow=xtls-rprx-vision&sni=kookas.fi&sid=43dcff53849b81e6#VLESS-871ms-409

@@ -1,1 +1,2 @@
 vless://7a46821a-fbd6-36e8-6a92-31b25d114920@46.8.112.223:9443?security=tls&flow=xtls-rprx-vision&sni=demsn.welnax.ir&type=tcp&fp=chrome&alpn=h2%2Chttp%2F1.1#ProxyRift%201371
+vless://e95d91df-44c1-5a4f-a48c-6c9dfd50bb55@vps-ins.maga-vps.shop:15231?security=reality&encryption=none&pbk=Dfk-4PMG0v8Dusqlk-A75OBM7Nb65J-2Qvdwy0hyDUU&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=vps-ins.maga-vps.shop&sid=7339504c71c1c2b3#ProxyRift%201762

@@ -1,1 +1,1 @@
-vless://b34a52cb-cd52-49a8-9362-b8e97c151d49@212.102.38.25:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=23cb4W9THzBKsrECsLh-A_FcKZfkAtUONoDze8-GnQE&security=reality&sid=e90360ec7cc61b20&sni=udemy.com&type=tcp#AutoAiVPN1410982
+vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@13.143.234.26:443?flow=xtls-rprx-vision&security=reality&sni=cdnjs.com&fp=qq&pbk=Q42RRmSmyw9-VktqWUZnXCPZIPwKTsc1pa3--AhxVA8#Channel%20id%3A%20%40ShadowProxy66-150%20%F0%9F%87%A8%F0%9F%87%BF

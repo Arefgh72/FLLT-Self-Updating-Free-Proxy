@@ -1,0 +1,1 @@
+vless://322bad3b-2907-4d10-afb8-6c239d6d7ff8@179.236.128.85:3421?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ch1-6k5.wcloud.su&fp=firefox&pbk=ggmv5hp1odVTtTzJtS1KvVYfYif7YvGlAD00RihZIwM&sid=012306dcf6ccc4c8#ProxyRift%201397

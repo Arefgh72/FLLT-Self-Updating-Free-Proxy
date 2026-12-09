@@ -1,1 +1,2 @@
 ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ==@136.148.77.250:8388#%5BOpenRay%5D%20%F0%9F%87%AC%F0%9F%87%A7GB-8
+vless://2cb139ad-5201-4d6a-80a3-a5a0a37cc437@de-dr.zupqav.ir:443?security=reality&flow=xtls-rprx-vision&sni=tgju.org&fp=firefox&pbk=hgMPe9z7y17XEm8AfAsNXzNcuvCM6OnkQeQwaUZGTQM&sid=9c4e7f2a1b8d5036#ProxyRift%201416
