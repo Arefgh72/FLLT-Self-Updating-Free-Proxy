@@ -1,1 +1,0 @@
-vless://13cf35dd-1ba3-413e-b131-000a8f63a3e0@147.45.245.7:25565?security=reality&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&fp=firefox&flow=xtls-rprx-vision&sni=kookas.fi&sid=43dcff53849b81e6#VLESS-871ms-409

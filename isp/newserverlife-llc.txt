@@ -1,2 +1,2 @@
-vless://97f8deb1-9bb2-5e81-b069-81ca809f7c24@82.40.62.137:2053?security=reality&sni=pl.illusion-vpn.ru&fp=firefox&pbk=aWdMNx6OAzjKMWVEdxrxD-0U9i-NzXyuRRIiVdJHZE8&sid=a43428ed58099200&type=xhttp&path=%2F&mode=auto#Channel%20id%3A%20%40ShadowProxy66-407%20%F0%9F%87%B5%F0%9F%87%B1
+vless://9f8eb995-e392-41e8-94c4-ba8d84c96030@185.224.210.89:443?encryption=none&type=tcp&security=reality&sni=google.com&pbk=UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg&sid=31&fp=chrome#%F0%9F%87%B0%F0%9F%87%BF%20Kazakhstan%20-%20Almaty%20%7C%20185.224.210.89%3A443
 vless://d7111544-b755-5ee9-9e1e-97faf99bc6a0@82.40.62.137:8443?security=reality&type=tcp&sni=pl.illusion-vpn.ru&fp=firefox&flow=xtls-rprx-vision&sid=52c92aac1925af3b&pbk=CrczD7yTgleZrusuQSxwWtW9UB6xdwLbz-36XUsIf3A#🇷🇺
