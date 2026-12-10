@@ -1,3 +1,4 @@
 vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=31tawwo0.virtual-network.lol&type=tcp#%F0%9F%87%B5%F0%9F%87%B1%20https://t.me/ConfigsDuke%20VLESS-PL
 vless://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@ogbudcl.physics.rest:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ogbudcl.physics.rest&fp=firefox&pbk=CeFYjQBVOcTpdQDQJagTY55Vdei_XP0BqSNvmXo6RlE&sid=bbfacb80d49c72ba#ProxyRift%20379
 vless://829550b4-590f-4394-a72e-18028629a1fb@135.126.12.79:443?fp=firefox&path=/ws&security=tls&sni=netherlands.please-ne-bante.site&type=ws#4Jadi-ebfe39ff10
+vless://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@135.126.12.213:443?flow=xtls-rprx-vision&security=reality&sni=ogbudcl.physics.rest&fp=firefox&pbk=CeFYjQBVOcTpdQDQJagTY55Vdei_XP0BqSNvmXo6RlE&sid=bbfacb80d49c72ba&encryption=none&type=tcp#ProxyRift%201313

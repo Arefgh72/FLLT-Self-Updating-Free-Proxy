@@ -1,1 +1,0 @@
-vless://29989195-d07e-4f3f-8176-1384c54b65b1@45.153.188.166:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=B0_Is8qbXp97j15SyaSfsyUz9EOId_2UEeqkg1bycwo&security=reality&sni=u5k9r3wn8m.kaspers.icu&type=tcp#ProxyRift%201406

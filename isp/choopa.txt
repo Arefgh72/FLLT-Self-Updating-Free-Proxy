@@ -1,1 +1,0 @@
-vless://cb0d5adb-1cd5-4b02-b53c-e39feb9cf108@orai5dfe.easyiran.org:8443?security=tls&sni=orai5dfe.easyiran.org&alpn=h2,http/1.1,h3&fp=chrome&type=ws&host=orai5dfe.easyiran.org#🔥Join+Telegram:@Farah_VPN🟣

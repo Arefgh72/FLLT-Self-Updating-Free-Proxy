@@ -1,0 +1,1 @@
+vless://09f3c6b6-bf1f-4e00-9d66-f51f5f89b56d@31.59.190.31:18443?flow=xtls-rprx-vision&security=reality&sni=de.vernavpn.ru&fp=edge&pbk=CO1cX5I7eLh6PuGuQ--wx-SRgc5pEiBgBbZLiZXKyXk&encryption=none&type=tcp&allowInsecure=0#ProxyRift%201827

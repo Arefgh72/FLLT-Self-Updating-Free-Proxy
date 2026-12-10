@@ -1,0 +1,1 @@
+vless://a0cbcae7-53b0-5972-a140-c896694207c2@142.111.17.243:443?fp=firefox&pbk=QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw&security=reality&sid=85338d3f6157600a&sni=www.microsoft.com&type=tcp#US

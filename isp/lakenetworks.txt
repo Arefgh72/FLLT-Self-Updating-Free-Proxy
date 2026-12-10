@@ -1,0 +1,2 @@
+vless://106a7dd1-8701-4016-82fb-eb75226390ff@emotionalsupportbrick.space:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo&security=reality&sni=emotionalsupportbrick.space&type=tcp#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX
+vless://106a7dd1-8701-4016-82fb-eb75226390ff@5.231.80.69:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=emotionalsupportbrick.space&fp=firefox&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo#%F0%9F%87%AE%F0%9F%87%B9%20https://t.me/ConfigsDuke%20VLESS-IT

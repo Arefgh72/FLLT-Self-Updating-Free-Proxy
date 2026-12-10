@@ -1,1 +1,2 @@
 vless://06285b43-b428-4512-9e49-715154406d4a@37.49.225.71:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=nl-globalcdn.msemse.ru&pbk=uFBRHtAheJie6q5FT2yUwIPslSOBwoZb9uZzsolSKTE&sid=c68cb2aa8432aeb8&fp=firefox#ProxyRift%201466
+vless://06285b43-b428-4512-9e49-715154406d4a@nl-globalcdn.msemse.ru:443?security=reality&encryption=none&pbk=uFBRHtAheJie6q5FT2yUwIPslSOBwoZb9uZzsolSKTE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=nl-globalcdn.msemse.ru&sid=c68cb2aa8432aeb8#🔥Join+Telegram:@Farah_VPN🟣

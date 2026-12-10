@@ -1,0 +1,2 @@
+vless://06154ec0-a2bb-4b34-b32f-5c505f96a06f@201.34.129.34:443?flow=xtls-rprx-vision&security=reality&sni=qwen2.neuroblur.top&fp=firefox&pbk=qCUZTR-9DY_6no4yL7Qd7gPuzylfpOhdhf0rnwP2Igo&sid=545a1b97edba92c8&encryption=none&type=tcp#ProxyRift%201367
+vless://06154ec0-a2bb-4b34-b32f-5c505f96a06f@194.87.104.57:443?flow=xtls-rprx-vision&security=reality&sni=gpt.neuroseti.info&fp=firefox&pbk=ezLlFEi_ly7IMHsznKsOvLF0B2CpDB3mQxzfxSha50E&sid=13ec561927aa8de4&encryption=none&type=tcp#ProxyRift%201366
