@@ -1,0 +1,2 @@
+vless://06285b43-b428-4512-9e49-715154406d4a@92.119.164.171:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cdn13-nl.msemse.ru&fp=firefox&pbk=JSMr3aI3b7m9IuzHnsVIJDnW3NfLOajfCx5ja3a6ol0&sid=ff6c17de4a9b8dd9#ProxyRift%201458
+vless://06285b43-b428-4512-9e49-715154406d4a@92.119.164.64:443?flow=xtls-rprx-vision&security=reality&sni=cdn13-nl.msemse.ru&fp=firefox&pbk=JSMr3aI3b7m9IuzHnsVIJDnW3NfLOajfCx5ja3a6ol0&sid=ff6c17de4a9b8dd9&encryption=none&type=tcp#ProxyRift%201456

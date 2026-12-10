@@ -1,0 +1,1 @@
+vless://c9b14b6e-cb46-4057-a890-2f55dfbe2aae@45.142.106.188:443?encryption=none&flow=xtls-rprx-vision&fp=safari&headerType=none&pbk=e8mTL6TBRj-OETPj5gNi7onCptaIFtCn2W_KheVM8Tg&security=reality&sid=3f6b13271c7f0dba&sni=www.kernel.org&type=tcp#ProxyRift%20897

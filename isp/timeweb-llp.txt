@@ -1,4 +1,2 @@
-vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@72.56.41.134:443?security=reality&flow=xtls-rprx-vision&sni=usa3.nfnpx.online&type=tcp&fp=firefox&pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&sid=c47eebaddf019503#ProxyRift%201034
-vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=baza221.wba-pn.ru#🆔ar14n24b%20🔒%20VL-WS-N/A%20❔%20XX%20130ms
 vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@216.57.105.110:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I&security=reality&sid=76fcb5564b425e62&sni=nl2.nfnpx.online&type=tcp#🆔ar14n24b%20🔒%20VL-TCP-%20❔%20XX%2099ms
 vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xinnusvpn.duckdns.org:8443?path=%2Fwsnl&security=tls&sni=xinnusvpn.duckdns.org&type=ws#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX

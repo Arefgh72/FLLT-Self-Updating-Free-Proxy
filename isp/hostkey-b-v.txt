@@ -1,1 +1,2 @@
-vless://7ac9ebfc-2c32-4087-ab11-8728d2b004f9@109.248.59.57:9444?security=reality&flow=xtls-rprx-vision&pbk=htINA4Zb6S3P27PI8IJDwIm9FvB9ooasZY7sKLFdmRY&sid=4d5a8177213c0979&sni=www.samsung.com&fp=chrome#ProxyRift%201594
+vless://96544c2f-2199-4cf2-bffc-df7e0105051e@212.193.162.88:4053?type=grpc&security=reality&encryption=none&sni=dzen.ru&fp=firefox&pbk=n6_DOqb7eFbKW-fCiy4slU072LLdyF710Xgm2c0ioT8&sid=c9feee60&serviceName=sx2053&mode=gun#BIN%20%E2%9C%93%20verified%2009.12%2000%3A38%20UTC%20%C2%B7%20VLESS%2032
+vless://390117f1-8962-4d27-a904-a6cbfbb4b81d@5.39.223.19:443?security=reality&encryption=none&pbk=BeEUQshz_u54FTx8_szLoiIgeC8oOB2faHrE9m4_SG0&headerType=&type=tcp&sni=dl.google.com&sid=2f&insecure=0&flow=xtls-rprx-vision#🆔ar14n24b%20🔒%20VL-TCP-%20❔%20XX%20down

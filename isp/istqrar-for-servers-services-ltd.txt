@@ -1,1 +1,0 @@
-vless://cb37b50d-6568-0003-a138-793bc34e02ca@93.152.217.175:443?path=/media/ws/&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=insightfailover.ratethatrestaurant.org#DE

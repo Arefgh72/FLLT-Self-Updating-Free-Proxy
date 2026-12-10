@@ -1,0 +1,2 @@
+vless://385773c5-dcda-436f-a271-7226ec6da178@172.213.240.54:443?security=reality&pbk=NQNGpXmYPxeXuLlEQhWppsXRqCiv1MT2M5ry7gmVSAE&fp=chrome&flow=xtls-rprx-vision&sni=dl.google.com&sid=8d068b86dc62227f#VLESS-555ms-237
+vless://385773c5-dcda-436f-a271-7226ec6da178@68.210.98.140:443?path=/it2/api/stream&security=tls&encryption=none&insecure=0&host=wellness-studies-p74b.austriaeast.cloudapp.azure.com&fp=chrome&type=ws&allowInsecure=0&sni=wellness-studies-p74b.austriaeast.cloudapp.azure.com#🇦🇹

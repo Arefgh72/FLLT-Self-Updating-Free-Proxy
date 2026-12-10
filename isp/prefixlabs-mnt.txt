@@ -1,4 +1,1 @@
-vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@217.60.25.67:443?flow=xtls-rprx-vision&security=tls&sni=docs.mediadocs.online&alpn=http%2F1.1&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20https://t.me/ConfigsDuke%20VLESS-PL
-vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@news.cityguide.site:443?alpn=http%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=news.cityguide.site&type=tcp#@npv_vpn11
 vless://cc2ab5b7-aca2-42a8-a537-f74ee7cb85e0@138.124.242.39:8443?encryption=none&fp=firefox&mode=gun&pbk=9fefP1tMcKXxq7vetZ5mg0_4uxinfEKrLzg34exesWw&security=reality&serviceName=vless-grpc-reality&sid=af2b5df231c04eef&sni=pl.lolvpn.online&type=grpc#%F0%9F%87%B5%F0%9F%87%B1%20https://t.me/ConfigsDuke%20VLESS-PL
-vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@187.55.172.172:443?security=tls&flow=xtls-rprx-vision&sni=news.cityguide.site&type=tcp&fp=firefox&alpn=http%2F1.1#ProxyRift%201425

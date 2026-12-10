@@ -1,1 +1,1 @@
-vless://d061d0e9-1349-499b-99fa-6ff91d23097d@83.141.70.102:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=VpN3_lWVgQvtLOgSfnV90HJNfHuEp8-kpcLlcWfcWxA&security=reality&sid=caee11cf164c6e6a&sni=ru1.cloudgran.net&type=tcp#🇦🇪
+vless://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@188.225.38.99:443?flow=xtls-rprx-vision&security=reality&sni=arias-nobs.physics.rest&fp=firefox&pbk=MxQEgK52x95dMaa2N7itFt4IaDiQZtvuCo-Cf-wrTh4&sid=ded52daa62b6e856#%F0%9F%87%B7%F0%9F%87%BA%20https://t.me/ConfigsDuke%20VLESS-RU

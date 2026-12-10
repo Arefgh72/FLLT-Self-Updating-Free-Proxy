@@ -1,0 +1,2 @@
+vless://d4f09c83-3391-46d8-ab66-0005937cf9c7@185.5.54.202:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=wiki.mossgate-assets.com&fp=firefox&pbk=eTToSsL9lcblBhremRzECO3hxNt1Hn5NrFnWjhax520&sid=10187b196b4cc9b3#ProxyRift%201482
+vless://d4f09c83-3391-46d8-ab66-0005937cf9c7@wiki.mossgate-assets.com:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=eTToSsL9lcblBhremRzECO3hxNt1Hn5NrFnWjhax520&security=reality&sid=10187b196b4cc9b3&sni=wiki.mossgate-assets.com&type=tcp#[🇱🇹
