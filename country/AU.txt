@@ -1,2 +1,1 @@
 vless://f7fa5a16-1279-46ba-ac18-001b41884080@46.250.240.80:2053?fp=edge&pbk=nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE&security=reality&sid=3611e663b53177f2&sni=www.cloudflare.com&type=tcp#hamedp71%3A%3A%F0%9F%87%A6%F0%9F%87%BA
-vless://cb37b50d-6568-0003-a138-793bc34e02ca@93.152.217.175:443?path=/media/ws/&security=tls&encryption=none&fp=chrome&type=ws&sni=insightfailover.ratethatrestaurant.org#DE

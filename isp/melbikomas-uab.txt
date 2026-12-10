@@ -1,5 +1,5 @@
 vless://397ed0a1-5afd-472b-b3d8-3112146bceef@res.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=res.plumstatic.com#@npv_vpn11
-vless://397ed0a1-5afd-472b-b3d8-3112146bceef@upload.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=upload.plumstatic.com#@npv_vpn11
 vless://397ed0a1-5afd-472b-b3d8-3112146bceef@188.114.98.0:443?security=tls&type=ws&path=%2Fws&sni=res.plumstatic.com&fp=unsafe&host=res.plumstatic.com&cs=TLS_AES_128_GCM_SHA256%3ATLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3AECDHE-ECDSA-AES128-GCM-SHA256%3AECDHE-RSA-AES128-GCM-SHA256&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22length%22%3A%2210-20%22%2C%22delay%22%3A%2210-20%22%7D%7D%2C%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%221-1%22%2C%22length%22%3A%221-3%22%2C%22delay%22%3A%225%22%7D%7D%5D%7D#[✅
+vless://397ed0a1-5afd-472b-b3d8-3112146bceef@upload.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=upload.plumstatic.com#@npv_vpn11
 vless://397ed0a1-5afd-472b-b3d8-3112146bceef@104.21.68.62:443?path=%2Fws&security=tls&encryption=none&fp=chrome&type=ws&allowInsecure=0&sni=res.plumstatic.com#[🇺🇸
 vless://397ed0a1-5afd-472b-b3d8-3112146bceef@172.67.191.35:443?path=%2Fws&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=res.plumstatic.com#[🇺🇸

@@ -1,2 +1,0 @@
-vless://bf14dc50-e9f2-49fd-8642-620446edeafb@83.147.14.62:8443?fp=firefox&host=v3-duz.pages.dev&path=%2F&security=tls&sni=v3-duz.pages.dev&type=ws#4FreeIran-c7b989be54
-vless://7d076e9d-9486-447b-8b7c-fec9df214d51@35.206.238.68:27036?encryption=none&security=reality&sni=eu-images.shop.samsung.com&fp=chrome&pbk=AagMHaQgwa_mZnsKw1GOJhqtqY5xepqPTrJA8zzr1iQ&sid=3c5a4aecf88652&flow=xtls-rprx-vision&type=tcp#ProxyRift%201806

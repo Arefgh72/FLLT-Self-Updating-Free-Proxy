@@ -1,2 +1,0 @@
-vless://e1aebb0a-e836-4040-889b-a1fe5e394d9a@103.76.130.109:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=connect.velora-shop.org&encryption=none&type=tcp#ProxyRift%201531
-vless://2fb05676-8285-433a-be20-6be525e07306@191.101.8.15:443?type=tcp&security=tls&encryption=none&flow=xtls-rprx-vision&sni=uyut.dombyt.uk&fp=firefox&alpn=http%2F1.1#ProxyRift%201782

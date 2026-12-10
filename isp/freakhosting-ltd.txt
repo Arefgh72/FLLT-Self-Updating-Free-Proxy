@@ -1,5 +1,1 @@
-vless://ec55cce3-9349-42a5-a90e-75755f636a4a@n-eu-kdcs.cedarloopsync.com:3444?encryption=none&flow=xtls-rprx-vision&fp=&pbk=-pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc&security=reality&sid=ee51be1a0a1a8ca7&sni=cdn.jsdelivr.net&type=tcp#🔥Join+Telegram:@Farah_VPN🟣
-vless://88896e1e-f57f-4756-8b8c-03c957c52638@151.244.72.56:8443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=-pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc&sid=05f38d9594e5b99b&sni=n-eu-kdcs.cedarloopsync.com&encryption=none&type=tcp#ProxyRift%20262
-vless://ec55cce3-9349-42a5-a90e-75755f636a4a@n-eu-kdcs.cedarloopsync.com:10443?&security=tls&fp=chrome&packet-encoding=xudp&sni=n-eu-kdcs.cedarloopsync.com&type=ws&headerType=none&host=n-eu-kdcs.cedarloopsync.com&path=%2Fws-vless-free#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX
-vless://ec55cce3-9349-42a5-a90e-75755f636a4a@151.244.72.56:3444?flow=xtls-rprx-vision&pbk=-pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc&security=reality&sid=ee51be1a0a1a8ca7&sni=cdn.jsdelivr.net&type=tcp#DE
 trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?security=tls&sni=filesf1c9.static.tv-av.fun&alpn=http%2F1.1&fp=chrome#TROJAN-527ms-163

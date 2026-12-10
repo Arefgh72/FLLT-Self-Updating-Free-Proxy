@@ -1,2 +1,0 @@
-vless://845f5627-0cbb-4bd1-b1ce-f50836a18ee9@785834gd.ko.73.mo636.oo34.garluma.ir:3389?security=reality&fp=chrome&pbk=UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE&sni=www.hetzner.com&alpn=h3%2Ch2%2Chttp%2F1.1&sid=9791feaccc1ca4d8#ProxyRift%201815
-vless://845f5627-0cbb-4bd1-b1ce-f50836a18ee9@167.233.170.35:3389?security=reality&alpn=h2%2Ch3%2Chttp%2F1.1&encryption=none&pbk=UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE&headerType=none&fp=firefox&type=tcp&sni=www.hetzner.com&sid=9791feaccc1ca4d8#🔥Join+Telegram:@Farah_VPN🟣

@@ -1,2 +1,1 @@
-vless://369b346d-9e35-42c2-8b72-6399c691af98@31.76.31.88:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=filasssa2.white-aist.com&pbk=sGlaNHK8ML5XFA2XDMhnKh6fOfGQPjdP0IXQWCWKsSA&fp=firefox#ProxyRift%201394
 vless://b61a0448-98a3-4244-8aa3-d96fc6f44901@31.76.103.217:443?flow=xtls-rprx-vision&security=reality&sni=fin.srv.hiddenmedia.pw&fp=firefox&pbk=T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00&sid=e496f788cd4b7402#%F0%9F%87%AB%F0%9F%87%AE%20https://t.me/ConfigsDuke%20VLESS-FI

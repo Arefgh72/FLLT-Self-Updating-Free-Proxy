@@ -1,1 +1,0 @@
-vless://ceb0ae99-d8ac-4d93-9fb3-8aeb7770515e@2.26.133.250:443?security=tls&sni=ws-fi.myspctr.ru&fp=firefox&type=ws&host=ws-fi.myspctr.ru&path=%2Fapi%2Fv2%2Fstream&encryption=none#ProxyRift%201981

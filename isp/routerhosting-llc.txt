@@ -1,1 +1,0 @@
-vless://e51d9af1-3624-4659-8bcd-ccec5dbb9c1b@212.233.122.241:443?flow=xtls-rprx-vision&security=reality&sni=212.233.122.241.sslip.io&pbk=wFKeoKPvWFvkKLnJ2E7qcNfF2UbZdOru_MjZjRUffFA&sid=616e3630f94bab80&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20https://t.me/ConfigsDuke%20VLESS-RU
