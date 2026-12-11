@@ -189,7 +189,6 @@ https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-
 https://raw.githubusercontent.com/freeVpnMan/abc-configs-free-vpn-proxy/main/llms.txt
 https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/top.txt
 https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/verified.txt
-https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/top_ipv6.txt
 https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/everything.txt
 https://raw.githubusercontent.com/ClickDevTech/CELERITY-panel/main/probe/singbox_test.go
 https://raw.githubusercontent.com/Danialsamadi/v2go/main/Sub2.txt
@@ -209,9 +208,6 @@ https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clas
 https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/singbox.json
 https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt
 https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0001.yaml
-https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0002.yaml
-https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0003.yaml
-https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0004.yaml
 https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/top_discovery.txt
 https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/top_ipv6_discovery.txt
 https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/extra_nodes.txt
@@ -265,7 +261,6 @@ https://raw.githubusercontent.com/Idolvpn/Automate-V2ray-Config-Collector/main/c
 https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/clients/singbox.json
 https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.base64.txt
 https://raw.githubusercontent.com/Pasimand/v2ray-config-agg/main/verified.txt
-https://raw.githubusercontent.com/Idolvpn/Automate-V2ray-Config-Collector/main/configs/network_tcp.txt
 https://raw.githubusercontent.com/Idolvpn/Automate-V2ray-Config-Collector/main/configs/network_ws.txt
 https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt
 https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt
@@ -276,8 +271,6 @@ https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/mai
 https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/Surfboardv2ray/TGParse/splitted/mixed.yaml
 https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/Surfboardv2ray/TGParse/mixed.yaml
 https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/moneyfly1_merged_proxies_new.yaml
-https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/hysteria2.txt
-https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/trojan.txt
 https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/All-Configs
 https://raw.githubusercontent.com/nikita29a/FreeProxyList/main/mirror/1.txt
 https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/All-Configs-Base64
@@ -301,3 +294,7 @@ https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/3.txt
 https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/4.txt
 https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/5.txt
 https://github.com/nikita29a/FreeProxyList/raw/refs/heads/main/mirror/6.txt
+https://nodesradar.com/
+https://github.com/nodesradar/nodesradar-fa
+https://nodesradar.com/fa/
+https://github.com/nodesradar/nodesradar-ru
