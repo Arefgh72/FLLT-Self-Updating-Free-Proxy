@@ -1,1 +1,1 @@
-vless://81d586b4-d555-491d-b72b-81bbeae1258d@185.178.208.140:443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fapi%2Fv2%2Fclient%2Fsession%2Fconnect&security=tls&sni=cubeland.top&type=ws#[🇵🇱
+vless://e1aebb0a-e836-4040-889b-a1fe5e394d9a@83.168.122.242:443?flow=xtls-rprx-vision&security=tls&sni=pine-cabinet-l26.river-fishing.org&alpn=http%2F1.1&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20%D0%9F%D0%BE%D0%BB%D1%8C%D1%88%D0%B0%20%2314%20%7C%20605ms%20%7C%2059.1%20Mbps%20%7C%20%F0%9F%A4%96%20GPT

@@ -1,1 +1,2 @@
 vless://43875cea-4940-4e9c-8362-b3858171968f@ch3.skskks.top:8443?encryption=none&type=grpc&security=reality&sni=ch3.skskks.top&fp=chrome&pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&sid=81628ceb#ProxyRift%201772
+vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8443?mode=gun&security=reality&encryption=none&pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&type=grpc&sni=ch3.skskks.top&sid=81628ceb#v2go%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20RU%20%7C%20VLESS%20%7C%2036

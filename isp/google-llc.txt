@@ -1,1 +1,0 @@
-vless://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:8443?encryption=none&fp=firefox&mode=multi&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo&security=reality&serviceName=cdnsyncv2&sni=img.chesslore.wiki&type=grpc#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX
