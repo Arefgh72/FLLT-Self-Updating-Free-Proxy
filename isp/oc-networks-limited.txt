@@ -1,6 +1,4 @@
 vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?mode=gun&security=tls&encryption=none&fp=firefox&type=grpc&sni=pl2.omgcloud.ru#🇵🇱
-vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?&security=tls&fp=chrome&sni=pl2.omgcloud.ru&type=grpc&serviceName=&mode=gun#🇷🇺
 vless://aa3a0bcb-41e9-42cf-b083-b1fce7fc950f@144.31.171.1:443?security=tls&sni=pl2.omgcloud.ru&alpn=http/1.1&fp=chrome&type=grpc&serviceName=#PL
+vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?&security=tls&fp=chrome&sni=pl2.omgcloud.ru&type=grpc&serviceName=&mode=gun#🇷🇺
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@144.31.171.1:443?security=tls&sni=pl2.omgcloud.ru&alpn=http/1.1&fp=chrome&type=grpc&serviceName=#🔥Join+Telegram:@Farah_VPN🟣
-vless://e8a2d53f-82e9-4f80-ba5b-9157e2e57184@95.85.245.229:8444?encryption=none&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D&fp=firefox&mode=gun&pbk=-LZWvYUr-ooypUACWUpguwauiXF1WgyVGHzM6rgxfHc&security=reality&serviceName=k7f3qx9api&sid=1bf4bd6267db4810&sni=ya.ru&type=grpc#🆔ar14n24b%20🔒%20VL-GRPC-%20❔%20XX%20162ms
-vless://e8a2d53f-82e9-4f80-ba5b-9157e2e57184@95.85.245.229:20443?flow=xtls-rprx-vision&security=reality&sni=ee.rawivpn.com&fp=firefox&pbk=SsNQIMWI5AXVCtuvf82MZasG3GjGRCC2urtoPxw4NAc&sid=683045b97427396a#@npv_vpn11

@@ -1,1 +1,0 @@
-vless://d01b768d-3ff0-48ab-b909-f921fcf22efb@5.253.29.229:443?flow=xtls-rprx-vision&fp=firefox&pbk=rVDF5pgLmqJLIG8ZbUkTsaB28xhlsP92VeCFrMZoMxY&security=reality&sid=daa59e852a868c82&sni=www.samsung.com&type=tcp#IN

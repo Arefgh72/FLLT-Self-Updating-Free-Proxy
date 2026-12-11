@@ -1,1 +1,0 @@
-vless://b8a81f29-0a64-49b5-b2de-64499196bf0a@179.236.128.37:3043?flow=xtls-rprx-vision&security=reality&sni=de2-vk6.wcloud.su&fp=firefox&pbk=33boLe4xpTvw3AbDiGfPd9yAHmC7QGcX2PXzD389Kks&sid=eabb7cd671de9c80&encryption=none&type=tcp#ProxyRift%201579

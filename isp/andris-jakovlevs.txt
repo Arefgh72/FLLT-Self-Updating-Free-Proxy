@@ -1,1 +1,0 @@
-trojan://wmE07TDrSE4z1-c6weJurQP827HLp6wQ@31.77.138.59:443?sni=fl.global-cdn.org&fp=firefox&alpn=h2&grpc-service-name=ajv&type=grpc&serviceName=ajv#@npv_vpn11
