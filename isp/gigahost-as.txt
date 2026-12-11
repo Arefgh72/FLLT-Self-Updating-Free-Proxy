@@ -1,2 +1,0 @@
-vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@91.217.206.61:443?security=reality&encryption=none&pbk=dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=no2.starmy.store&sid=e956f10dc81ca4e0#NO
-vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@no2.starmy.store:443?security=reality&type=tcp&sni=no2.starmy.store&fp=chrome&flow=xtls-rprx-vision&sid=e956f10dc81ca4e0&pbk=dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM#NO

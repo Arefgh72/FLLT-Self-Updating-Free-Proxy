@@ -1,4 +1,1 @@
-trojan://c4XFYjYWpHR90dTH5rPzWy5EuKMPoN2U@132.243.223.7:443?security=tls&sni=fl.global-cdn.org&alpn=h2&fp=firefox&type=grpc&serviceName=ajv&grpc-service-name=ajv&mode=gun#Channel%20id%3A%20%40ShadowProxy66-148%20%F0%9F%87%B8%F0%9F%87%A8
-trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?security=tls&sni=fl.global-cdn.org&alpn=h2&fp=firefox&type=grpc&serviceName=ajv&grpc-service-name=ajv&mode=gun#Channel%20id%3A%20%40ShadowProxy66-149%20%F0%9F%87%B8%F0%9F%87%A8
-trojan://YkfEF3cDU7EWS0vgzq_j9g3DnxQeVRaF@132.243.223.7:443?security=tls&sni=fl.global-cdn.org&alpn=h2&fp=firefox&type=grpc&serviceName=ajv&grpc-service-name=ajv&mode=gun#Channel%20id%3A%20%40ShadowProxy66-150%20%F0%9F%87%B8%F0%9F%87%A8
 trojan://wmE07TDrSE4z1-c6weJurQP827HLp6wQ@31.77.138.59:443?sni=fl.global-cdn.org&fp=firefox&alpn=h2&grpc-service-name=ajv&type=grpc&serviceName=ajv#@npv_vpn11

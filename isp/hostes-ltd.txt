@@ -1,2 +1,1 @@
 vless://400a9bd2-6399-46c6-9f53-8cb8ffb2ba81@31.59.169.173:443?security=reality&sni=31-59-169-173.sslip.io&fp=firefox&pbk=QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8&sid=f3893dce87b95694&type=grpc&serviceName=grpc&mode=gun#%F0%9F%87%AE%F0%9F%87%B7%20Iran%2C%20Isfahan%20%7C%20%5BBL%5D
-vless://0d937ecd-e91e-441e-b7f1-fd42dbfb8009@de2.hys.braidx.tech:443?security=reality&encryption=none&pbk=gMkxxxFo7F0gLBe93tRyfDKFSH0YlfTFPd7X-fHfJ1s&headerType=&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=de2.hys.braidx.tech&sid=abcded1950c35dcc#@npv_vpn11

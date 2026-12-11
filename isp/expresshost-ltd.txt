@@ -2,3 +2,4 @@ vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&f
 vless://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@ogbudcl.physics.rest:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ogbudcl.physics.rest&fp=firefox&pbk=CeFYjQBVOcTpdQDQJagTY55Vdei_XP0BqSNvmXo6RlE&sid=bbfacb80d49c72ba#ProxyRift%20379
 vless://829550b4-590f-4394-a72e-18028629a1fb@135.126.12.79:443?fp=firefox&path=/ws&security=tls&sni=netherlands.please-ne-bante.site&type=ws#4Jadi-ebfe39ff10
 vless://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@135.126.12.213:443?flow=xtls-rprx-vision&security=reality&sni=ogbudcl.physics.rest&fp=firefox&pbk=CeFYjQBVOcTpdQDQJagTY55Vdei_XP0BqSNvmXo6RlE&sid=bbfacb80d49c72ba&encryption=none&type=tcp#ProxyRift%201313
+vless://7eade002-2405-43cd-8702-7c17e78ecbf7@45.198.0.244:443/?type=grpc&encryption=none&serviceName=grpc&sni=dl.google.com&fp=chrome&security=reality&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4#ProxyRift%20620
