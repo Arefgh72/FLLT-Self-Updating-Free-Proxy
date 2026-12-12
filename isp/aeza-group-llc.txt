@@ -1,1 +1,2 @@
 vless://45e66283-51ea-4184-8104-bef27b73b989@3ac64dg.msk5.hopnode.icu:443?encryption=none&fp=&pbk=4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0&security=reality&serviceName=df15f9ab7ee1&sid=36042356472229fd&sni=3ac64dg.msk5.hopnode.icu&type=grpc#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX
+vless://fab71197-5598-4a76-bbae-2fa987aee399@45.15.165.61:443?flow=xtls-rprx-vision&security=reality&sni=fi.nepulsed.org&fp=firefox&pbk=vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0&sid=2d68a3ea032368b8#🆔ar14n24b%20🔒%20VL--%20❔%20XX%20163ms

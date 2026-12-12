@@ -1,4 +1,4 @@
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@store-s73x.sagereef.org:443?type=grpc&security=tls&sni=store-s73x.sagereef.org&fp=firefox&alpn=h2&serviceName=mobile.api.Event#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?security=tls&sni=static-7wpa.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event#%F0%9F%87%B7%F0%9F%87%B8%20https://t.me/ConfigsDuke%20VLESS-RS
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@static-7wpa.sagereef.org:443?type=grpc&security=tls&sni=static-7wpa.sagereef.org&fp=firefox&alpn=h2&serviceName=mobile.api.Event#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@store-s73x.sagereef.org:443?type=grpc&security=tls&sni=store-s73x.sagereef.org&fp=firefox&alpn=h2&serviceName=mobile.api.Event#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.39:443?type=grpc&security=tls&fp=firefox&sni=store-s73x.sagereef.org&serviceName=mobile.api.Event#%F0%9F%87%B7%F0%9F%87%B8%20Serbia%2C%20Belgrade%20%28New%20Belgrade%29%20%7C%20%5BBL%5D

@@ -1,1 +1,2 @@
 trojan://4d14d439-4f2e-4b71-a0e2-b49ed44c9396@170.114.45.6:443?security=tls&type=ws&sni=support.nathaya.web.id&path=%2Ftrojan-ws&host=id2.nathaya.web.id&allowInsecure=1#ProxyRift%20314
+trojan://4d14d439-4f2e-4b71-a0e2-b49ed44c9396@170.114.46.6:443?host=id2.nathaya.web.id&insecure=1&path=%2Ftrojan-ws&security=tls&sni=support.nathaya.web.id&type=ws#ProxyRift%20152

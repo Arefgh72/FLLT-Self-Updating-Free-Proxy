@@ -1,0 +1,1 @@
+vless://b538377e-c372-414d-bd02-becfed21852f@46.8.229.148:443?security=tls&sni=shozom.wbciran.com&fp=firefox&type=ws&host=shozom.wbciran.com&path=%2FpvZHraZ&encryption=none#%5BOpenRay%5D%20%F0%9F%87%B3%F0%9F%87%B1NL-15

@@ -1,0 +1,1 @@
+vless://04bceda2-98aa-4de4-bdf5-868773e552bb@80.79.122.164:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=cdn.external.exit50.eclipsecore.is&fp=ios&pbk=0kvrURiB4LuIXe2dK-fmFEoq8Eh26ShDBW93tBCWGVI&sid=9f53cfd553a727c7#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20-%20Unknown%20%7C%2080.79.122.164%3A443

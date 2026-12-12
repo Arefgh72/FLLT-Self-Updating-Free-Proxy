@@ -1,2 +1,4 @@
 trojan://UX82473651@45.135.228.80:443?security=tls&type=raw&sni=faithful-lemming.otter826.click#ProxyRift%20771
 trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Hong%20Kong%20%7C%20%5BBL%5D
+trojan://UX82473651@precise-bream.otter826.click:443?mux=1&allowInsecure=1&sni=precise-bream.otter826.click#[🇸🇬
+trojan://UX82473651@keen-mammal.otter826.click:443?mux=1&allowInsecure=1&sni=keen-mammal.otter826.click#[🇸🇬

@@ -1,1 +1,0 @@
-vless://bae774e3-6813-41d2-8946-6e708bfa0a47@194.76.147.247:443?flow=xtls-rprx-vision&security=reality&sni=fr-ufo.maxleshax.icu&fp=firefox&pbk=bpfkkYZz8a9UYFJbn_YXgBoJL9egwyxHiqznMpXyPT8&sid=71c5a02053cc07ed&encryption=none&type=tcp#ProxyRift%201455

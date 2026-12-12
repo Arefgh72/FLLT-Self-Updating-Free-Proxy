@@ -1,2 +1,1 @@
-vless://b96460fa-b2ff-4123-a8b2-3cf941a888c9@187.55.160.245:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=sedge-lantern.cdn.cachefleet.com&fp=firefox&pbk=I_hEH6BHjo46GkEzhsRGei-uJFjI3xXyZ8ZglZWVxlY&sid=2ac86ae9bdf0329f#%F0%9F%87%BA%F0%9F%87%B8%20https://t.me/ConfigsDuke%20VLESS-US
 vless://69177c5d-f933-483e-adae-9f5b42af7e99@187.55.160.251:443?type=grpc&security=tls&fp=qq&sni=quartz-nook.cdn.cachefleet.com&mode=gun&serviceName=c8x3crmft37rre36&encryption=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Unknown%20%7C%20187.55.160.251%3A443
