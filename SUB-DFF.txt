@@ -298,3 +298,13 @@ https://nodesradar.com/
 https://github.com/nodesradar/nodesradar-fa
 https://nodesradar.com/fa/
 https://github.com/nodesradar/nodesradar-ru
+https://raw.githubusercontent.com/CNT-Cafe/Public-Configs/main/%E2%9C%A7%20Public%20Configs
+https://raw.githubusercontent.com/ArasTey/ArasClient/main/app/src/main/java/com/aras/client/AppConfig.kt
+https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-SNI-RU-all.txt
+https://raw.githubusercontent.com/splatedk-web/vless-splate-configs-country/main/subscriptions/ru.txt
+https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0002.yaml
+https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0003.yaml
+https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0004.yaml
+https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub10.txt
+https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub11.txt
+https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/top_ipv6.txt
