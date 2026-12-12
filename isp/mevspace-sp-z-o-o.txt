@@ -1,1 +1,0 @@
-vless://48289373-b721-437e-88bf-643d4ba37d5f@fenjournal.novacelestia.live:443?encryption=none&type=grpc&mode=gun&serviceName=glush.pl.wifi.v1&authority=fenjournal.novacelestia.live&security=tls&sni=fenjournal.novacelestia.live&alpn=h2&fp=firefox#@npv_vpn11

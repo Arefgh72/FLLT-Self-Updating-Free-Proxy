@@ -1,0 +1,1 @@
+vless://541b03bd-360c-4b0b-84be-0f49aa25ed4c@194.113.106.211:20115?fp=firefox&security=tls&serviceName=vosk-grpc&sni=multilocation.voskvpn.ru&type=grpc#RU
