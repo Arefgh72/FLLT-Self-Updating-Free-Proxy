@@ -1,1 +1,1 @@
-vless://740b9c33-3f1a-4269-bd09-a9fa7e4a80c1@201.24.125.191:25570?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&security=reality&sid=43dcff53849b81e6&sni=kookas.fi&type=tcp#%F0%9F%87%B7%F0%9F%87%BA%20https://t.me/ConfigsDuke%20VLESS-RU
+vless://a9326747-fcd9-466d-b451-9495457edfae@ultrakz.scalenot.com:443?type=tcp&security=reality&sni=ultrakz.scalenot.com&fp=firefox&pbk=bm_qQyv5nZCpARoXLQ8I4nrm-eP5haUmAVBn6NgPXTc&sid=8b40a0bf36ef8128&encryption=none&flow=xtls-rprx-vision#@npv_vpn11

@@ -1,1 +1,0 @@
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?type=grpc&security=tls&fp=firefox&sni=feeds-k8uw.sagereef.org&serviceName=mobile.api.Event#%F0%9F%87%B2%F0%9F%87%A9%20https://t.me/ConfigsDuke%20VLESS-MD

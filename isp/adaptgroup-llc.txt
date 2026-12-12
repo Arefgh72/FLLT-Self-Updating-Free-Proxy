@@ -1,1 +1,2 @@
 vless://2b884bbc-5674-4360-a782-62189b5ec314@130.78.23.12:443?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg&fp=firefox&type=tcp&sni=de3.global-cdn.org&sid=f7d0420b8ab26060#ProxyRift%201436
+vless://c46844ba-1ee9-4592-8a40-dd220390f597@130.78.23.2:443?security=reality&encryption=none&pbk=bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=de3.global-cdn.org&sid=f7d0420b8ab26060#filembad-396

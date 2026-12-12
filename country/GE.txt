@@ -1,1 +1,0 @@
-vless://04bceda2-98aa-4de4-bdf5-868773e552bb@ge.eclipsecore.is:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=cdn.external.exit78.eclipsecore.is&fp=firefox&pbk=7WtZjosrp6dAmqpzHkxXhFY74GyRxY83BHIKCBwh-xw&sid=f9fa6cd4cd545ba9#%F0%9F%87%AC%F0%9F%87%AA%20Georgia%20-%20Zugdidi%20%7C%20ge.eclipsecore.is%3A443

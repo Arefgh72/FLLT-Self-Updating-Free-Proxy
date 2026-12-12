@@ -1,0 +1,2 @@
+vless://1417c21b-00f4-4fa3-93f6-dc519b7179bc@45.137.203.227:443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=fajube.hagrid-connected.com#v2go%20%7C%20%F0%9F%87%B3%F0%9F%87%B1%20NL%20%7C%20VLESS%20%7C%20549
+vless://2044bc08-2138-4e3f-bf7e-a26dbc818a6a@45.137.203.227:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=fajube.hagrid-connected.com&encryption=none&type=tcp#%5BOpenRay%5D%20%F0%9F%87%B3%F0%9F%87%B1NL-174
