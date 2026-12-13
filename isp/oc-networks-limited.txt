@@ -1,4 +1,2 @@
 vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#%40v2raybaaz
-vless://aa3a0bcb-41e9-42cf-b083-b1fce7fc950f@144.31.171.1:443?encryption=none&security=tls&type=grpc&sni=pl2.omgcloud.ru#🆔ar14n24b%20🔒%20VL-GRPC-N/A%20❔%20XX%20129ms
-vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?security=tls&encryption=none&insecure=0&fp=chrome&spx=/?&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#v2go%20%7C%20%F0%9F%87%A8%F0%9F%87%BF%20CZ%20%7C%20VLESS%20%7C%20440
-vless://c23c9520-ae93-4380-8328-921fd7bedc5f@144.31.171.1:443?security=tls&sni=pl2.omgcloud.ru&alpn=http%2F1.1&fp=edge&type=grpc#🇷🇺
+vless://96178823-6630-421d-b8e5-d45f422f029f@31.58.243.37:2083?type=grpc&security=reality&encryption=none&sni=login.vk.com&fp=firefox&pbk=Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU&sid=58c5b3ee013bdc8f&serviceName=grpc-health-check&mode=gun#%F0%9F%87%A6%F0%9F%87%AA%20United%20Arab%20Emirates%20-%20Unknown%20%7C%2031.58.243.37%3A2083

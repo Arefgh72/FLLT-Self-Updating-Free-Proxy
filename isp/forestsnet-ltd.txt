@@ -1,0 +1,1 @@
+vless://28491261-b8df-4cb1-91eb-9844a66a9811@31.128.40.80:443?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=gMkxxxFo7F0gLBe93tRyfDKFSH0YlfTFPd7X-fHfJ1s&security=reality&sid=abcded1950c35dcc&sni=de5.hys.braidx.tech&type=tcp#Channel%20id%3A%20%40ShadowProxy66-659%20%F0%9F%87%B3%F0%9F%87%B1

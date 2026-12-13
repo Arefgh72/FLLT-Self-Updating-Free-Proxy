@@ -1,0 +1,1 @@
+vless://06af36e3-0d6e-48f0-b450-d1b08171f93f@103.76.130.134:443?type=tcp&security=tls&encryption=none&flow=xtls-rprx-vision&sni=s-gertea.daily-basket.net&fp=firefox&alpn=http%2F1.1#ProxyRift%201433
