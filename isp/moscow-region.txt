@@ -1,0 +1,1 @@
+vless://c12e8e70-410d-4fb5-9409-b0068b8999f4@168.113.140.19:443?alpn=h2&fp=firefox&security=tls&serviceName=grpc&sni=cdn.juk.su&type=grpc#RU

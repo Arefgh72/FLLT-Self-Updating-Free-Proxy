@@ -1,1 +1,2 @@
 vless://92af69e0-1739-4149-a175-727276186064@82.26.79.192:20115?mode=gun&security=tls&alpn=h2&encryption=none&insecure=0&fp=firefox&type=grpc&serviceName=vosk-grpc&allowInsecure=0&sni=multilocation.voskvpn.ru#🆔ar14n24b%20🔒%20VL-GRPC-N/A%20❔%20XX%20116ms
+vless://6c167efe-240a-4563-93cd-77d462ce9829@82.26.79.192:20115?fp=firefox&security=tls&serviceName=vosk-grpc&sni=multilocation.voskvpn.ru&type=grpc#JP

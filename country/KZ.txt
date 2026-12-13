@@ -1,3 +1,2 @@
 vless://9f8eb995-e392-41e8-94c4-ba8d84c96030@185.224.210.89:443?encryption=none&type=tcp&security=reality&sni=google.com&pbk=UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg&sid=31&fp=chrome#%F0%9F%87%B0%F0%9F%87%BF%20Kazakhstan%20-%20Almaty%20%7C%20185.224.210.89%3A443
 vless://991a2857-4944-42d7-b5da-cd62e102efee@176.12.79.55:443?flow=xtls-rprx-vision&security=reality&sni=kz2.s812331.shop&fp=firefox&pbk=cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As&sid=a42edba9fd083572&encryption=none&type=tcp#🇦🇪
-vless://a9326747-fcd9-466d-b451-9495457edfae@ultrakz.scalenot.com:443?type=tcp&security=reality&sni=ultrakz.scalenot.com&fp=firefox&pbk=bm_qQyv5nZCpARoXLQ8I4nrm-eP5haUmAVBn6NgPXTc&sid=8b40a0bf36ef8128&encryption=none&flow=xtls-rprx-vision#@npv_vpn11
