@@ -1,0 +1,1 @@
+vless://afa0b6da-c2a7-4938-8de4-671f16fed06e@qqg.bsbb.cc:443?host=qqg.bsbb.cc&path=%2Fvless&security=tls&sni=qqg.bsbb.cc&type=ws#🇮🇹

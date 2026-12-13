@@ -1,1 +1,0 @@
-vless://837ed6e3-e711-0001-b141-26d629470ead@185.230.53.103:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=ru1.venturavpn.club#%F0%9F%87%AA%F0%9F%87%B8%20https://t.me/ConfigsDuke%20VLESS-ES

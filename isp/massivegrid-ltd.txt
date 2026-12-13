@@ -1,1 +1,0 @@
-vless://ec7b8366-7003-4363-802a-9a08494ffc40@ddddddddd.044444444.xyz:443?encryption=none&security=tls&sni=ddddddddd.044444444.xyz&fp=chrome&alpn=h2%2Chttp%2F1.1&type=grpc&authority=ddddddddd.044444444.xyz&serviceName=V3S1qpwBNsBXYAEMf&mode=gun#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX

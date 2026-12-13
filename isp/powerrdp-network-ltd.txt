@@ -1,1 +1,0 @@
-vless://455cb695-7ba2-4e31-9b18-ab5574960110@13.143.164.164:443?flow=xtls-rprx-vision&fp=firefox&pbk=sGlaNHK8ML5XFA2XDMhnKh6fOfGQPjdP0IXQWCWKsSA&security=reality&sni=filasssa2.white-aist.com&type=tcp#FI
