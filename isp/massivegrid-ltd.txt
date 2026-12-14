@@ -1,0 +1,1 @@
+vless://e7a235f3-0255-4b62-9155-53d1fcb79e2e@t6.205550555.xyz:443?encryption=none&security=tls&sni=t6.205550555.xyz&fp=chrome&alpn=h2%2Chttp%2F1.1&type=grpc&authority=t6.205550555.xyz&serviceName=QdwJK0g1pgmIpb&mode=gun#US%E7%BE%8E%E5%9B%BD

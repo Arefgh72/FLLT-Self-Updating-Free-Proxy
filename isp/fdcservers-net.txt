@@ -7,3 +7,5 @@ vless://6b9aec02-7ea9-4760-bbfa-738341571e01@66.90.116.135:443?flow=xtls-rprx-vi
 vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?mode=auto&path=%2Flv&security=tls&alpn=h2&encryption=none&fp=firefox&type=xhttp&sni=96c7d0b7.ferrin.uk#🇬🇧
 vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.7.2:443?&security=tls&fp=chrome&alpn=h2&sni=96c7d0b7.ferrin.uk&type=xhttp#🇬🇧
 vless://e9756df6-c789-416d-b264-6d94035b9e17@196.240.6.122:443?type=xhttp&security=tls&fp=firefox&sni=e9756df6.ferrin.uk&mode=auto#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-SC
+vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.6.122:443?mode=auto&security=tls&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#filembad-309
+vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.7.3:443?type=xhttp&security=tls&fp=firefox&sni=96c7d0b7.ferrin.uk&path=/fr&mode=auto#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-SC
