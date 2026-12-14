@@ -1,0 +1,1 @@
+vless://003be168-dcbe-4039-84c3-4af09cf9935e@166.0.16.224:443?flow=xtls-rprx-vision&security=reality&sni=itunes.apple.com&fp=firefox&pbk=0tAGXaD0CulEYgNcDcytA36c__eOqJ6SMj_S4I_1Mzg&sid=05bb9363#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%2316%20%7C%201169ms%20%7C%2027.9%20Mbps%20%7C%20%F0%9F%A4%96%20Gemini%2BGPT

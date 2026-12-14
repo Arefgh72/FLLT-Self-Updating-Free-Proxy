@@ -1,2 +1,1 @@
 vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xinnusvpn.duckdns.org:8443?path=%2Fwsnl&security=tls&sni=xinnusvpn.duckdns.org&type=ws#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX
-vless://f7f9a375-c628-4cd1-9f43-c2d3309e0ff7@201.51.2.139:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ads.x5.ru&pbk=Y_8zRhUBa3u3IpIkQWE0HrT62UMSzSz4D6C20VpVgVg&sid=f8beab26&fp=qq&type=tcp#[🇳🇱

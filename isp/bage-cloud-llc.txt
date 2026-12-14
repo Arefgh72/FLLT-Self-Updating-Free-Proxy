@@ -1,0 +1,2 @@
+vless://003be168-dcbe-4039-84c3-4af09cf9935e@95.169.166.72:443?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=khEvnbR8fxZCRIQkpJr9o57-dq_ufC7ErMKFo34im10&fp=firefox&type=tcp&sni=itunes.apple.com&sid=be8dcf0d#ProxyRift%20907
+vless://003be168-dcbe-4039-84c3-4af09cf9935e@185.241.43.16:443?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=1E9yJV7AUpiOcuUCo6ewZZ9S1LNsCcdFqBjySJyvenw&fp=ios&type=tcp&sni=itunes.apple.com&sid=a14c0101#ProxyRift%20931

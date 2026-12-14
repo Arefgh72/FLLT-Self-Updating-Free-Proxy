@@ -1,0 +1,1 @@
+vless://060f8355-652d-400f-953d-b7d41abdc9fc@168.113.128.68:20107?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=giantbarrel.net&type=tcp#RU

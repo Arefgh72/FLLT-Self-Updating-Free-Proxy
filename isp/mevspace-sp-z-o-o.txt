@@ -1,0 +1,1 @@
+vless://55d94e9d-f4d7-4aa7-a5c5-3119df1f5bf8@152.234.239.150:443?type=grpc&security=tls&fp=firefox&sni=fenjournal.novacelestia.live&serviceName=glush.pl.wifi.v1#%F0%9F%87%B7%F0%9F%87%BA%20https://t.me/ConfigsDuke%20VLESS-RU
