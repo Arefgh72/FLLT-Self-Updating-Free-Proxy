@@ -1,2 +1,1 @@
-vless://77fe9ae4-4f51-407e-bfe5-26ea32988f98@103.112.70.144:35812?type=grpc&security=reality&fp=firefox&pbk=cSal9XsBbuRdzgFIfn75nnoFZJTWmzEj3mYb1E8msEk&sid=9323df4cb9e0842a&sni=jp.jetstoreapp.ru&serviceName=5eb5c18502f0#%5BOpenRay%5D%20%F0%9F%87%AD%F0%9F%87%B0HK-1
 vless://e12d6313-f094-484d-9bb7-7d232cc2eea3@103.112.70.144:38812?type=grpc&security=reality&fp=firefox&pbk=OCIcRbrJ5Gp-N_gTIwU3q6obDrp3ziA9t5KPzUsTiSk&sid=caf16a472b63e11b&sni=ae.jetstoreapp.ru&mode=gun&serviceName=8b42df25bd3a#%5BOpenRay%5D%20%F0%9F%87%AD%F0%9F%87%B0HK-63

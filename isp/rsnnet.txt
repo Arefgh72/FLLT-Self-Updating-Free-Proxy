@@ -1,1 +1,0 @@
-vless://130f6ea6-98d7-4c23-a60f-445f447f68f7@213.189.8.2:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=de2.softlightgallery.com&pbk=DPgy6aoLr31jW8K0fIOk6coV8PxoqyvTw9mXOLFbgUU&sid=021461cc1e7a419e&fp=firefox#ProxyRift%20912

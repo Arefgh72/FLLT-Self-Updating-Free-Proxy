@@ -1,1 +1,2 @@
+vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#%40v2raybaaz
 vless://aa3a0bcb-41e9-42cf-b083-b1fce7fc950f@144.31.171.1:443?encryption=none&security=tls&type=grpc&sni=pl2.omgcloud.ru#v2go%20%7C%20%F0%9F%87%A8%F0%9F%87%BF%20CZ%20%7C%20VLESS%20%7C%20441

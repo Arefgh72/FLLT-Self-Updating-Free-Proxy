@@ -1,1 +1,0 @@
-vless://130f6ea6-98d7-4c23-a60f-445f447f68f7@185.4.115.100:443?encryption=none&flow=xtls-rprx-vision&security=reality&type=tcp&sni=nl2.avxedge.com&fp=firefox&pbk=TTrqLTCVw6ycTIcLiuIMwcpInJOq670HbgsYrPoM2Ao&sid=5cd00bdee1c7ceb3#ProxyRift%20909

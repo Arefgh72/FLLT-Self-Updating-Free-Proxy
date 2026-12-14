@@ -1,2 +1,0 @@
-vless://94da63e9-27f3-4a0e-8dea-3f9dbf3a92ec@31.59.190.43:18443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=pol.vernavpn.ru&pbk=CO1cX5I7eLh6PuGuQ--wx-SRgc5pEiBgBbZLiZXKyXk&fp=firefox#@npv_vpn11
-vless://94da63e9-27f3-4a0e-8dea-3f9dbf3a92ec@pol.vernavpn.ru:18443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=pol.vernavpn.ru&pbk=CO1cX5I7eLh6PuGuQ--wx-SRgc5pEiBgBbZLiZXKyXk&fp=firefox#@npv_vpn11

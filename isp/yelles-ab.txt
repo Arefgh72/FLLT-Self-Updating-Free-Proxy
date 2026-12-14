@@ -1,2 +1,0 @@
-vless://b857f095-7825-4cb9-82e2-e1c116414166@assets.nyakawai.shop:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=assets.nyakawai.shop&pbk=Z3_tLvDtWVRRtD4BtmIoFjlKe7GhsWFx9CRcER3EmXI&sid=f8acaeba13c7b24d&fp=firefox#@npv_vpn11
-vless://b857f095-7825-4cb9-82e2-e1c116414166@192.36.176.201:443?flow=xtls-rprx-vision&security=reality&sni=assets.nyakawai.shop&fp=firefox&pbk=Z3_tLvDtWVRRtD4BtmIoFjlKe7GhsWFx9CRcER3EmXI&sid=f8acaeba13c7b24d#%F0%9F%87%B8%F0%9F%87%AA%20%D0%A8%D0%B2%D0%B5%D1%86%D0%B8%D1%8F%20%232%20%7C%20393ms%20%7C%2077.5%20Mbps
