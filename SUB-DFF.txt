@@ -282,7 +282,6 @@ https://raw.githubusercontent.com/nikita29a/FreeProxyList/main/mirror/15.txt
 https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub6.txt
 https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub7.txt
 https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/splitted/iran-verified.txt
-https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/splitted/by-country/AT.txt
 https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/splitted/by-country/AU.txt
 https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/splitted/by-country/BR.txt
 https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/splitted/by-country/CA.txt
@@ -321,3 +320,12 @@ https://raw.githubusercontent.com/Firmfox/proxify/main/v2ray_configs/subscriptio
 https://raw.githubusercontent.com/Firmfox/proxify/main/v2ray_configs/subscriptions/subscription-4.txt
 https://raw.githubusercontent.com/Firmfox/proxify/main/v2ray_configs/subscriptions/subscription-5.txt
 https://raw.githubusercontent.com/Firmfox/proxify/main/v2ray_configs/subscriptions/subscription-6.txt
+https://raw.githubusercontent.com/Mehinator/Derafsh/main/derafsh_sub.txt
+https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-SNI-RU-all.txt
+https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_SS_WEAK_DPI_RUS.txt
+https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub13.txt
+https://raw.githubusercontent.com/freenodess/freenodess/main/output/nodes.txt
+https://raw.githubusercontent.com/freenodess/freenodess/main/output/v2ray-base64.txt
+https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/vless.txt
+https://raw.githubusercontent.com/Mehinator/Derafsh/main/Derafsh.Client/Service/ConfigService.cs
+https://sub.proxygo.org/v2ray.php?key=36d3760513ce2d28f4a572e6219a6e7b
