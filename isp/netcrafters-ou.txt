@@ -1,2 +1,4 @@
 ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0@213.176.92.148:40647#v2go%20%7C%20%F0%9F%87%B8%F0%9F%87%AA%20SE%20%7C%20SS%20%7C%2048
+vless://308e77f3-497c-44e9-bdd7-fef91bde53ac@82.148.230.249:443?flow=xtls-rprx-vision&fp=random&pbk=zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8&security=reality&sid=ae003b493b7cb759&sni=www.apple.com&type=tcp#US
 vless://2c07c01b-3178-415e-9022-cfa8aa0dcf89@45.87.249.18:777?type=grpc&security=reality&encryption=none&sni=it.nvidia.com&fp=chrome&pbk=GrgSiZnnGV-xomFjLlgio4dgi830LZHXSZFNEQJzjSk&sid=532656f84f1f90ff&spx=%2F24c7430574f258c#ProxyRift%201113
+vless://70dbe40d-1974-49ab-a293-cf6063298321@80.66.79.158:443?&security=reality&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&fp=chrome&sni=90ac46t.msk1.safetunn.shop&type=tcp&headerType=none&path=/#v2go%20%7C%20%F0%9F%87%B2%F0%9F%87%A9%20MD%20%7C%20VLESS%20%7C%20386

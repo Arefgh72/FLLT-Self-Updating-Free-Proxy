@@ -1,2 +1,1 @@
-vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@modx-au.bachidze.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=modx-au.bachidze.com&pbk=EVmZyqEbtEI8d93h1MkFjNVj-DVZRATr9C1Dh1OODmE&fp=firefox#@npv_vpn11
 vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@45.131.65.250:443?flow=xtls-rprx-vision&security=reality&sni=modx-au.bachidze.com&fp=firefox&pbk=EVmZyqEbtEI8d93h1MkFjNVj-DVZRATr9C1Dh1OODmE&encryption=none&type=tcp#ProxyRift%20401
