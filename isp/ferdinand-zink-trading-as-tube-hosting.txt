@@ -1,1 +1,0 @@
-vless://2044bc08-2138-4e3f-bf7e-a26dbc818a6a@45.137.203.227:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=fajube.hagrid-connected.com&encryption=none&type=tcp#%5BOpenRay%5D%20%F0%9F%87%B3%F0%9F%87%B1NL-174

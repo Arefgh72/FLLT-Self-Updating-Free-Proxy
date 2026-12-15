@@ -1,1 +1,1 @@
-vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@130.49.189.27:443?encryption=none&type=grpc&security=reality&serviceName=grpc&sni=dji.com&fp=chrome&pbk=Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0&sid=09487e55&spx=/#v2go%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20RU%20%7C%20VLESS%20%7C%20413
+vless://e777327e-b885-4aba-9a4f-e0d0fc0986fb@153.80.254.12:443?security=reality&sni=f776ae32.al4.hopnode.icu&fp=firefox&pbk=Py-w6Mv3rwwqYnpFKkK76dKCM_3v_fZQhSF5zmRnJik&sid=dc05dd1014774457#%F0%9F%87%A6%F0%9F%87%B1%20Albania%20%5B%2ACIDR%5D
