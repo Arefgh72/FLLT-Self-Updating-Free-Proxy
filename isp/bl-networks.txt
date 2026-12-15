@@ -1,1 +1,0 @@
-vless://d8b6dc58-0be7-499f-a297-df485454ee83@192.153.57.136:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=stats.vk-portal.net&pbk=p4Uj-M6ZjmBRb3-r-jGFamSfJTcxHSSaJhwmBGI_z1c&sid=b932b20c0bfd34b5&fp=edge#%F0%9F%87%B3%F0%9F%87%B1%20https://t.me/ConfigsDuke%20VLESS-NL

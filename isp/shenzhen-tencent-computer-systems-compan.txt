@@ -1,2 +1,3 @@
 vless://21096a6d-88df-49c7-8882-d09e73b4da95@43.155.208.90:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=w.fugui.us&fp=chrome&pbk=J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4&sid=9cab9354c40d5f68&type=tcp&headerType=none#%F0%9F%92%9Et.me%2FBlueKnight_Net
 vless://21096a6d-88df-49c7-8882-d09e73b4da95@w.fugui.us:443?flow=xtls-rprx-vision&fp=random&pbk=J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4&security=reality&sid=9cab9354c40d5f68&sni=w.fugui.us&type=tcp#🇺🇸
+vless://7c179faf-f0cb-4472-b5be-7682a23707b4@43.165.5.27:443?security=reality&encryption=none&pbk=FtcYfXkdV1DuKXGGbG_UbJmyq1Pf1skJ_0g3DIOZARU&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=2f259235#🔥Join+Telegram:@Farah_VPN🟣

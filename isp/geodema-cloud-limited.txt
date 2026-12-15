@@ -1,0 +1,1 @@
+vless://a3b88469-2fb9-488d-8d52-baf6c1b0f832@179.253.99.85:443?flow=xtls-rprx-vision&security=reality&sni=pl.ultraproxy.shop&fp=firefox&pbk=zn3kb5bSq6igdrW2_vIbOnHfxsg9qDQOgQT2vIt8SnA&sid=28866de7258d1e89&encryption=none&type=tcp#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20-%20Warsaw%20%7C%20179.253.99.85%3A443
