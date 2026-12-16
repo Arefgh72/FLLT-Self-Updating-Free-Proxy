@@ -1,1 +1,1 @@
-vless://12ab0c2c-40f1-4079-9cff-f104ba157a4a@48.102.219.181:443?security=tls&type=ws&path=%2Fshop%2Fcheckout%2Fmerge&packetEncoding=xudp&sni=de132.tcpnet.fun&fp=firefox#%F0%9F%87%A9%F0%9F%87%AADE_96
+vless://a8f26491-1297-40b8-bbec-8d2213fca049@48.102.219.181:443?encryption=none&security=tls&sni=de132.tcpnet.fun&fp=chrome&type=ws&path=/shop/checkout/merge#🔥Join+Telegram:@Farah_VPN🟣

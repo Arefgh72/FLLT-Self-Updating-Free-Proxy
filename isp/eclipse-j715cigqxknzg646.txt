@@ -1,1 +1,1 @@
-vless://4c687ae5-3a56-4269-950c-ea7306db566d@195.137.226.32:443?mode=auto&security=tls&encryption=none&insecure=0&host=nevra.netvia.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=nevra.netvia.ir#%F0%9F%87%A9%F0%9F%87%AA%20https://t.me/ConfigsDuke%20VLESS-DE
+vless://4c687ae5-3a56-4269-950c-ea7306db566d@188.114.98.0:443?encryption=none&security=tls&sni=nevra.netvia.ir&alpn=h3%2Ch2%2Chttp%2F1.1&type=xhttp&path=%2F&mode=auto#v2go%20%7C%20%F0%9F%87%B7%F0%9F%87%B4%20RO%20%7C%20VLESS%20%7C%20276

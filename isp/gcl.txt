@@ -1,0 +1,2 @@
+vless://4668f672-ee57-4e03-990e-e0cafc30fdb8@luxe.warsa.site:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=luxe.warsa.site&pbk=u60VyvMtx43qZ4LXAax3MYpwCPIhmUJaCcCw4912Bk4&sid=f30326a091ba43cd&fp=firefox#ProxyRift%201906
+vless://4668f672-ee57-4e03-990e-e0cafc30fdb8@77.239.114.53:443?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=u60VyvMtx43qZ4LXAax3MYpwCPIhmUJaCcCw4912Bk4&fp=firefox&type=tcp&sni=luxe.warsa.site&sid=f30326a091ba43cd#ProxyRift%201907

@@ -1,1 +1,2 @@
 vless://db9f5fea-f089-4cba-8c14-c0ad84e12d5e@45.139.51.194:8443?type=grpc&security=reality&encryption=none&sni=lm.appstop.link&fp=firefox&pbk=zkglZ9UD3SClrGtVXP1Ie-XvA1gpFStlH_9U02FJc0k&sid=76ebb1834877415a&serviceName=stats&mode=gun#ProxyRift%20696
+vless://db9f5fea-f089-4cba-8c14-c0ad84e12d5e@lm.appstop.link:8443?type=grpc&security=reality&sni=lm.appstop.link&pbk=zkglZ9UD3SClrGtVXP1Ie-XvA1gpFStlH_9U02FJc0k&sid=76ebb1834877415a&fp=firefox&serviceName=stats#[✅

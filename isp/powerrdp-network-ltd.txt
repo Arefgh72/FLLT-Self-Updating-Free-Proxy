@@ -1,0 +1,1 @@
+vless://c69d7ecb-a6f6-4785-89a9-3198bf21f8ba@194.59.40.85:10443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=edge.bruhvpn.ru&pbk=R7JsqyhoOhCwb9tke0466sBIdpFcEU7jN6QgM3sw_ic&sid=ab5108b3bcbb4d85&fp=firefox&type=tcp#[🇪🇪

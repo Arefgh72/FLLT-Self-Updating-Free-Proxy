@@ -1,1 +1,0 @@
-vless://b4259b39-4b46-41d9-8182-f6f2af79f048@194.59.40.85:13443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=edge.bruhvpn.ru&pbk=UEWZ6lJ3HYU8LVIjgE1vxUAWLxV99efzOUKEcKSXgyQ&sid=8db69393ea85ec73&fp=firefox#ProxyRift%201344

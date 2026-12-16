@@ -1,0 +1,2 @@
+vless://638e9a1b-cdf5-4744-8489-80ab9f9284f4@216-176-237-223.sslip.io:8445?encryption=none&flow=xtls-rprx-vision&security=reality&sni=216-176-237-223.sslip.io&fp=chrome&pbk=wpxqCWjEF0eiGoMXNYPRD_nYSRwC5gDGwEPJjNsqrzs&sid=97068b675bb3c0bf&type=tcp&headerType=none#@npv_vpn11
+vless://638e9a1b-cdf5-4744-8489-80ab9f9284f4@216.176.237.223:8445?flow=xtls-rprx-vision&security=reality&sni=216-176-237-223.sslip.io&fp=firefox&pbk=wpxqCWjEF0eiGoMXNYPRD_nYSRwC5gDGwEPJjNsqrzs&sid=97068b675bb3c0bf#%F0%9F%8C%90%20XX%20%231%20%7C%20527ms%20%7C%205.2%20Mbps
