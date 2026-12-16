@@ -1,1 +1,2 @@
 vless://2db97b2a-8ce7-484c-99b2-51d96e563937@95.182.80.144:8443?security=reality&encryption=none&pbk=yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI&headerType=none&fp=chrome&type=tcp&sni=www.speedtest.net&sid=52c46bf7fdd3b5be#v2go%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20RU%20%7C%20VLESS%20%7C%20283
+vless://5fd966e9-5349-4356-bed3-0d754d3cc4c0@13.140.198.136:13661?type=tcp&security=reality&sni=youtubeeducation.com&fp=chrome&flow=xtls-rprx-vision&pbk=ua0hqL_p8USAPFZyRqG25hD1M0ANMnZQwA9RPEMU8WY&sid=3049a1#US

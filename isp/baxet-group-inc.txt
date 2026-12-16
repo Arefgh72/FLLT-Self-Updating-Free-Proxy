@@ -1,2 +1,3 @@
 vless://fbe22815-0718-4eae-816f-e91c67d15b54@194.87.227.156:2053?flow=xtls-rprx-vision&security=tls&sni=194.87.227.156&fp=safari#🆔ar14n24b%20🔒%20VL--N/A%20❔%20XX%20179ms
 vless://fbe22815-0718-4eae-816f-e91c67d15b54@194.87.227.156:2096?security=tls&sni=st274df.rumedia-cdn.com&alpn=http%2F1.1&fp=safari&type=ws&host=st274df.rumedia-cdn.com&path=%2Fcdn%2Fv3%2Flive#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://24491fcb-f180-4e9f-b091-36cfb2d918ce@194.58.68.192:443?security=reality&encryption=none&pbk=6bJTn_PjVC0zVkzv3157U0M1AbCc-W04t3Gh7mBgp3k&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.nos.nl&sid=1d8356aceee5f73a#v2go%20%7C%20%F0%9F%87%B3%F0%9F%87%B1%20NL%20%7C%20VLESS%20%7C%20359

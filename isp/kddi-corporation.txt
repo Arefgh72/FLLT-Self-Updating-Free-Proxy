@@ -1,0 +1,1 @@
+vless://1b777abb-e104-408e-b2a0-db3a38f433e4@216.144.233.50:23103?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=8DXCULqdASe-VnpQUvrlqiHUg6O272H0Xj3NUxmk1Qw&sid=68fe8b46be07cec2&sni=www.bing.com#%F0%9F%87%BA%F0%9F%87%B8%20https://t.me/ConfigsDuke%20VLESS-US
