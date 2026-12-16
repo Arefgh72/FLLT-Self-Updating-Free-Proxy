@@ -1,1 +1,0 @@
-vless://7afc6ad2-1cda-4e50-8174-1e07f85305e2@45.145.15.140:777?encryption=none&security=reality&sni=it.nvidia.com&fp=chrome&pbk=EitaAIVLgrph2O8D0FCaWun21Bj95ba1HagxFDskkHk&sid=b0&spx=%2F7d27b2556a462da&type=grpc&mode=gun#ProxyRift%201601

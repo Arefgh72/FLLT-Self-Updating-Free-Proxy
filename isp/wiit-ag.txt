@@ -1,1 +1,2 @@
 vless://02974d2b-518f-4f95-91cc-b145b6e4805e@89.163.239.238:2053?security=reality&encryption=none&pbk=vZmTxEoOhD-VAACucx2KmzWaKlYyXdkkUUv0RzlDsgo&headerType=none&fp=chrome&type=tcp&sni=www.apple.com&sid=2fa414c6dd1189db#AutoAiVPN4440547
+vless://32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac@37.143.131.86:2376?encryption=none&flow=xtls-rprx-vision&fp=&pbk=ZozQd5Nlt_cF-xYZgUmGeYR4c-NpwK4eWTjh8lNpVWs&security=reality&sid=8d71dabb94f88b30&sni=a0.awsstatic.com&type=tcp#🔥Join+Telegram:@Farah_VPN🟣

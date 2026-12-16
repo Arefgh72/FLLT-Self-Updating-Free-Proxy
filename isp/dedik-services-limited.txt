@@ -1,1 +1,0 @@
-vless://035751c7-260e-5884-aba8-9f50273e0830@93.152.211.149:443?flow=xtls-rprx-vision&fp=firefox&pbk=kgngbzTtv6RbWXRn8xlSZNkx6HUw-u1wbSXl8VF0ZyA&security=reality&sid=665d61a5&sni=www.uni-goettingen.de&type=tcp#DE
