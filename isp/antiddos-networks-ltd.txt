@@ -1,1 +1,0 @@
-vless://0ee37a27-ce91-03e9-8861-03a55aad1b40@109.248.239.170:443?flow=xtls-rprx-vision&security=reality&sni=mail.google.com&fp=firefox&pbk=gmlobgQrH81aq95COCkQwq-okFbOPxTFQkwx0_7ORVA&sid=df52bcc58115a930#ProxyRift%20955

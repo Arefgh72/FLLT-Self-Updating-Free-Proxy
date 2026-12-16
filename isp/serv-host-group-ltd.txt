@@ -1,0 +1,1 @@
+vless://3245bd1b-dad2-4148-9a23-faa461089239@walletcentral.newbuzideas.org:443?encryption=none&type=ws&security=tls&sni=walletcentral.newbuzideas.org&fp=firefox&path=%2Fmedia%2Fws%2F#ProxyRift%20610

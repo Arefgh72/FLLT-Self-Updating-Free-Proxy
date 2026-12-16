@@ -1,2 +1,1 @@
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@45.145.15.193:443?flow=xtls-rprx-vision&security=reality&sni=neae474.gangtype.com&fp=firefox&pbk=NWjKZ4WCyMLE-6qpwm4L1-kUbV0Mpx3SDmwvYrvvET4&sid=cb455a7c358b4d84&encryption=none&type=tcp#ProxyRift%20765
 vless://7afc6ad2-1cda-4e50-8174-1e07f85305e2@45.145.15.140:777?encryption=none&security=reality&sni=it.nvidia.com&fp=chrome&pbk=EitaAIVLgrph2O8D0FCaWun21Bj95ba1HagxFDskkHk&sid=b0&spx=%2F7d27b2556a462da&type=grpc&mode=gun#ProxyRift%201601

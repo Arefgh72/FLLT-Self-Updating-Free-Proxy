@@ -1,0 +1,1 @@
+vless://019c3410-5bef-4be8-997b-41a80ce2391e@201.7.22.35:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=pl-35.cdcult.ru#%F0%9F%87%B5%F0%9F%87%B1%20https://t.me/ConfigsDuke%20VLESS-PL

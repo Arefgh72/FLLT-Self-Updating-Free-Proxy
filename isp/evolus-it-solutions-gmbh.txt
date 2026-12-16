@@ -1,0 +1,1 @@
+vless://371fce94-3fa7-4a37-9521-be34634f78fc@mail.lolikop.site:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=mail.lolikop.site&pbk=9rIUi41hkGuDmbOf6el3rEPmtdmn34qgE_bFwghsX24&sid=1d1e23bd7fd6873e&fp=chrome#ProxyRift%201630

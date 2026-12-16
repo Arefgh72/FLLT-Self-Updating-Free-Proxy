@@ -1,0 +1,1 @@
+vless://647e65bc-c62d-43c3-8846-d06b8a860607@kz-1.nloc.top:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=kz-1.nloc.top&pbk=ZGC0ZfzJGjuGmZzPiajOGGXoDtyVx6f5MrjkHxexUTc&sid=463b9115bc44f080&fp=firefox#ProxyRift%201606

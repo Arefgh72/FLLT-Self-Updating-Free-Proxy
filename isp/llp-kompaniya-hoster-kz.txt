@@ -1,0 +1,1 @@
+vless://d337f290-0b61-4a1d-b312-b5c024a2d8ab@109.235.119.229:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=kz.krusofiya.fun&pbk=K8PjRybdfz5cHoLmi8pf3MRR08zJh2RYuCZyYWyhCWk&sid=241c2064cf914ad7&fp=firefox#ProxyRift%201597

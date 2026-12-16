@@ -1,1 +1,0 @@
-vless://ca6a0d30-d355-4c4b-9718-0007eb5f69ab@89.110.69.169:443?encryption=none&type=tcp&security=reality&sni=cdn.brightloom.net&pbk=04IN2DYDcfpWlYcReoK9sCvBZSLPrCqt2SnZMHkVDxs&sid=4dfce308f2074197&fp=firefox#ProxyRift%20865
