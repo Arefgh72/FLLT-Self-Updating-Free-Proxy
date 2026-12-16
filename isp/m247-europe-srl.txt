@@ -2,4 +2,3 @@ ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.181:443#%F0%9F%87%AC%F0%9F%87%A
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20-%20Manchester%20%7C%20141.98.101.179%3A443
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.182:443#🇬🇧ConfigV2RayNG(تلگرام
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#🇬🇧
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@79.110.54.6:8443?flow=xtls-rprx-vision&fp=random&host=adfstat.yandex.ru&path=%2F&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=adfstat.yandex.ru&type=tcp#US

@@ -1,2 +1,0 @@
-vless://92e64370-0e8d-4cd4-94fe-a930dbdf38b7@31.59.190.94:2053?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=de.vernavpn.ru&pbk=CO1cX5I7eLh6PuGuQ--wx-SRgc5pEiBgBbZLiZXKyXk&fp=firefox#ProxyRift%20472
-vless://92e64370-0e8d-4cd4-94fe-a930dbdf38b7@de.vernavpn.ru:2053?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=de.vernavpn.ru&pbk=CO1cX5I7eLh6PuGuQ--wx-SRgc5pEiBgBbZLiZXKyXk&fp=firefox#ProxyRift%20471

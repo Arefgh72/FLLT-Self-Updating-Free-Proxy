@@ -1,2 +1,1 @@
-vless://99172fa6-a704-4859-a939-4047238a3f5a@200.165.227.60:443?flow=xtls-rprx-vision&security=reality&sni=msk1.stonebridge-static.com&fp=firefox&pbk=s1bZ87xQB8aE_3Uli8FdjzAUxfYwZQbmacK-uefvEF0&sid=7b660cda81ad19c2&encryption=none&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Unknown%20%7C%20200.165.227.60%3A443
 vless://7eea7347-c6dc-41e0-bf10-8dd0f750984e@lt.google-service765.com:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=lt.google-service765.com#🔥Join+Telegram:@Farah_VPN🟣

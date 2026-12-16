@@ -1,1 +1,0 @@
-vless://ea6efc82-613f-4ca2-aa7e-80cd5b6c69e2@5.129.198.91:443?security=reality&sni=max.ru&fp=firefox&pbk=ObXkNEWyQSgppiNVxCKrFV6_8o08BdhA0j5lZZ2jAC4&sid=e586ab4cb26fd3ab&type=grpc&serviceName=vosk-grpc#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%D0%91%D0%A1%20%236%20%7C%20TCP%2067ms

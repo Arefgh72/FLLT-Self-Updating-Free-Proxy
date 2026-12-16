@@ -1,1 +1,0 @@
-vless://f3e57f3e-5d15-4b81-92ce-6caa011e28d8@2.27.255.205:9443?alpn=http%2F1.1&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=stonearchive.makhkets.ru&type=tcp#PL
