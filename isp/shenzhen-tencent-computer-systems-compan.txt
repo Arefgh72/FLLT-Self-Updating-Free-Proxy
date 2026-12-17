@@ -1,3 +1,4 @@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YjZiYzZjYTVhOGRjODYw@43.160.157.206:18888#SG
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YjZiYzZjYTVhOGRjODYw@43.160.158.197:18888#SG
-vless://7c179faf-f0cb-4472-b5be-7682a23707b4@leviko-de6240.shopingggg.ir:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=FtcYfXkdV1DuKXGGbG_UbJmyq1Pf1skJ_0g3DIOZARU&security=reality&sid=2f259235&sni=www.microsoft.com&spx=%2F&type=tcp#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YjZiYzZjYTVhOGRjODYw@43.160.157.206:18888#SG
+vless://745ea82b-6b0b-4e43-9647-1e395cfe7b52@43.165.5.26:8443?security=reality&encryption=none&pbk=PazJ-i3AKotXVHr9rXwoh2Yb6oBUNED5AlVJi7ZwuGA&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=3a6b5256#🆔vpnbaz%20🔒%20VL-TCP-%20🇩🇪%20DE%20119ms
+vless://8a3f7f73-1959-46ce-8f04-1b657ea56715@43.165.7.185:443?security=reality&encryption=none&pbk=5MU2xZRm3k2e1hqcTQ5PZxtf1qQSC8GA5FW-Is0cTSQ&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=ef93f16f#v2go%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20DE%20%7C%20VLESS%20%7C%20500

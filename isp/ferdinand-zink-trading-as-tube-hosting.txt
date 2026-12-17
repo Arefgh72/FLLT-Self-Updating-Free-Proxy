@@ -1,0 +1,1 @@
+vless://d6191293-d0fc-4f2b-8d89-4b94002e80e7@37.221.92.230:443?type=tcp&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=jivacu.friends-connected.com&encryption=none#%F0%9F%87%B3%F0%9F%87%B1%20https://t.me/ConfigsDuke%20VLESS-NL

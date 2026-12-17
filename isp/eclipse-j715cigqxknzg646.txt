@@ -1,1 +1,0 @@
-vless://4c687ae5-3a56-4269-950c-ea7306db566d@188.114.98.0:443?encryption=none&security=tls&sni=nevra.netvia.ir&alpn=h3%2Ch2%2Chttp%2F1.1&type=xhttp&path=%2F&mode=auto#v2go%20%7C%20%F0%9F%87%B7%F0%9F%87%B4%20RO%20%7C%20VLESS%20%7C%20276

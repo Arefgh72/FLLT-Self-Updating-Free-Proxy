@@ -1,3 +1,2 @@
 vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=firefox&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#JP
 vless://aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6@38.207.136.179:443?&security=reality&flow=xtls-rprx-vision&pbk=qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co&sid=e60808a5876b245d&fp=chrome&sni=www.apple.com&type=tcp&headerType=none&path=%2F#%F0%9F%87%AF%F0%9F%87%B5%20https://t.me/ConfigsDuke%20VLESS-JP
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3b0hzTkQ4Z1Jub25va3lydzlHME5qZk92bWQ1SVdwc0VaWldLZkhZMmpN@38.207.142.92:3443#

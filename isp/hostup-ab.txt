@@ -1,3 +1,3 @@
-vless://90b92c89-a06d-4e83-8ea9-75f95bdb3824@109.66.98.59:443?flow=xtls-rprx-vision&security=reality&sni=e9cc2et.se-p1.hopnode.icu&fp=firefox&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&sid=174f04d72624a174#v2go%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20GB%20%7C%20VLESS%20%7C%20231
 vless://e9ba22e6-6a65-404a-a117-7a512332506e@109.66.98.59:443?flow=xtls-rprx-vision&fp=firefox&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&security=reality&sid=174f04d72624a174&sni=e9cc2et.se-p1.hopnode.icu&type=tcp#IL
 vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@48.103.230.79:443?fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&security=reality&sid=5d790b096b251cd7&sni=6d0d3ct.se5.h1clayd.shop&type=tcp#NL
+vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@85.117.240.159:443?security=reality&encryption=none&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&headerType=&fp=chrome&type=tcp&sni=6d0d3ct.se5.h1clayd.shop&sid=5d790b096b251cd7#DE
