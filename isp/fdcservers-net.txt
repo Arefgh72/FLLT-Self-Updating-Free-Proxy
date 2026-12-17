@@ -3,4 +3,4 @@ vless://33f3c1ee-f026-4f3f-bed3-8c7c01de8a96@user.betust.net:443?encryption=none
 vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?flow=xtls-rprx-vision&pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&security=reality&sid=e148f71a25c7f167&sni=www.apple.com&type=tcp#SG
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp-NEhULH1iQ0BoZWlSYWk@67.159.56.5:8388#GB
 vless://6b9aec02-7ea9-4760-bbfa-738341571e01@66.90.116.135:443?flow=xtls-rprx-vision&fp=safari&pbk=lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI&security=reality&sid=3694f3a8e358a29d&sni=www.apple.com&type=tcp#SG
-vless://032263ca-0978-481b-9b44-7f108a819340@189.74.114.86:443?type=grpc&security=tls&fp=firefox&sni=poldernet.top&serviceName=3e99d50d5740985d#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20-%20Zelenograd%20%7C%20189.74.114.86%3A443%203
+vless://9b772471-d630-4660-bfa7-a72b7384aa40@196.240.4.31:443?security=tls&sni=9b772471.ferrin.uk&alpn=h2&fp=firefox&type=xhttp&path=%2F&mode=auto#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Halfweg%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D

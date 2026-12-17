@@ -1,2 +1,3 @@
-vless://0ef50eb6-5115-4809-8092-ae42e254aa83@216.167.97.183:40410?flow=xtls-rprx-vision&security=reality&sni=explore.amd.com&fp=chrome&pbk=wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw&sid=d24288ca&encryption=none&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20https://t.me/ConfigsDuke%20VLESS-US
-vless://3fa19440-0e1f-468d-ba4b-fcc5f08d4573@216.167.115.108:443?security=tls&sni=tt.hysenvedio.top&type=tcp#4Nika-b1b39f35a6
+vless://0ef50eb6-5115-4809-8092-ae42e254aa83@216.167.96.231:40410?encryption=none&flow=xtls-rprx-vision&security=reality&sni=explore.amd.com&pbk=wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw&sid=d24288ca&fp=firefox&type=tcp#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-875
+vless://3fa19440-0e1f-468d-ba4b-fcc5f08d4573@154.36.141.5:443?fp=firefox&security=tls&sni=tt.hysenvedio.top&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20https://t.me/ConfigsDuke%20VLESS-US
+vless://003be168-dcbe-4039-84c3-4af09cf9935e@107.148.153.199:443?security=reality&flow=xtls-rprx-vision&fp=edge&pbk=VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4&sid=c0056ef5&sni=v1-dy.ixigua.com#%F0%9F%87%BA%F0%9F%87%B8%20https://t.me/ConfigsDuke%20VLESS-US

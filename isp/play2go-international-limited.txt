@@ -1,2 +1,1 @@
-vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@144.31.203.145:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=nemicro543.aidating.am&pbk=MAcch2LXcj3xo0ZZQIBvxS4GptpZ9ipzFNNn2BUa6mg&sid=a54ec85c94547b17&fp=firefox&spx=%2F&encryption=none#ProxyRift%201216
 vless://9f6cb107-93db-4b1a-baf8-8b557d9f0921@48.102.167.68:443?security=reality&encryption=none&pbk=JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.asus.com&sid=b79e34c67850ba15#🇳🇱

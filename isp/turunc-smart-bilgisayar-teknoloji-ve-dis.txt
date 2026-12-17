@@ -1,1 +1,0 @@
-vless://9b772471-d630-4660-bfa7-a72b7384aa40@196.240.4.31:443?security=tls&sni=9b772471.ferrin.uk&alpn=h2&fp=firefox&type=xhttp&path=%2F&mode=auto#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Halfweg%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
