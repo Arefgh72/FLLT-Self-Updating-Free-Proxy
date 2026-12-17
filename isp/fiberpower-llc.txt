@@ -1,1 +1,0 @@
-vless://fecaa28f-119e-47de-a80d-dc7c4a0b7b82@104.18.1.1:443?security=tls&fp=chrome&sni=hzzxxy.online&type=ws&headerType=none&host=hzzxxy.online&path=/ws#v2go%20%7C%20VLESS%20%7C%20468

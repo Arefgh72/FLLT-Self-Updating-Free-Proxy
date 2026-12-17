@@ -1,1 +1,0 @@
-vless://dd003ea4-d4e9-4dd0-9b56-606cfea33d7b@185.62.58.37:8443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=cdn.bobrui.ca&fp=firefox&security=reality&pbk=XwaezAKw_APVi8TnZZK5awWzIQolSuXU_lChaXdY1yQ&sid=fa4d4384c8965775#ProxyRift%20025

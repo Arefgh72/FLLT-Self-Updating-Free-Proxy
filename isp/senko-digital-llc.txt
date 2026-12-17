@@ -1,2 +1,1 @@
 vless://f5e77f0f-619d-4c09-87a0-19bbbc93374a@bvcxzasdfg.proxyaether.online:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=05.img.avito.st&pbk=fF67iKHu3Lji8KHktHOZvd6Rr45Fl0m3vay7y8Atlxg&fp=firefox#ProxyRift%201233
-vless://5e310fae-5cf6-4643-b6a2-953717cd35e8@144.31.62.166:8444?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=anima.ragnarok-it.ru&pbk=aV7fW5RmH-i6HzOiqnFlMwV_ZgfuutMpeWWfEaJBsTM&sid=565fe1&fp=edge#ProxyRift%201263
