@@ -1,3 +1,4 @@
 vmess://eyJ2IjoiMiIsInBzIjoiR1Ig8J+HrPCfh7cgfCBAUmF5ZGlrYWx4IHwgRTQ5N0NDIiwiYWRkIjoiODIuNDcuMTc5LjI0IiwicG9ydCI6IjExMzcxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.179.25:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#GR
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.47.179.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#GR
+vless://3f053e97-3329-459c-bf20-d8c74ca7d03a@95.81.123.150:8443?encryption=none&security=reality&sni=make-academy.ru&fp=firefox&pbk=oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs&sid=11fabcaec9235f38&packetEncoding=xudp&type=tcp#🇷🇺

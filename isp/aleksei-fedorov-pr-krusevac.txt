@@ -1,0 +1,2 @@
+vless://f3fc37d0-262c-4545-bfb6-89905405ed14@193.233.23.187:8443?security=reality&sni=www.wikipedia.org&fp=firefox&pbk=dY1BlEfqsT3LNPjCkXoPL81jXjR3Pw7x0d6V4J-_bzk&sid=8c2a1950542261ee&type=grpc&serviceName=www_grpc&mode=gun#[🇫🇮
+vless://f3fc37d0-262c-4545-bfb6-89905405ed14@193.233.23.187:4443?type=xhttp&security=reality&fp=firefox&pbk=dY1BlEfqsT3LNPjCkXoPL81jXjR3Pw7x0d6V4J-_bzk&sid=8c2a1950542261ee&sni=www.wikipedia.org&mode=auto&encryption=none#ProxyRift%201202

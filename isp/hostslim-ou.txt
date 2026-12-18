@@ -1,2 +1,0 @@
-vless://63752397-93b6-4508-960e-d02af372e220@79.182.72.77:443?security=reality&fp=firefox&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&sni=4d4f0et.ee5.tidalnest.shop#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20-%20Tallinn%20%7C%2079.182.72.77%3A443
-vless://63752397-93b6-4508-960e-d02af372e220@4d4f0et.ee5.tidalnest.shop:443?type=tcp&security=reality&fp=chrome&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&sni=4d4f0et.ee5.tidalnest.shop#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX
