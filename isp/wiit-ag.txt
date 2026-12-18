@@ -1,1 +1,0 @@
-vless://32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac@212.189.23.6:2376?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=ZozQd5Nlt_cF-xYZgUmGeYR4c-NpwK4eWTjh8lNpVWs&sid=8d71dabb94f88b30&sni=a0.awsstatic.com#%F0%9F%87%BA%F0%9F%87%B8%20https://t.me/ConfigsDuke%20VLESS-US
