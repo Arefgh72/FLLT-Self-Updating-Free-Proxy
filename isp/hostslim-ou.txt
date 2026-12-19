@@ -1,0 +1,2 @@
+vless://63752397-93b6-4508-960e-d02af372e220@79.182.72.77:443/?type=tcp&encryption=none&flow=&sni=4d4f0et.ee5.tidalnest.shop&fp=chrome&security=reality&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&packetEncoding=xudp#🇪🇪17@exclavevpn
+vless://63752397-93b6-4508-960e-d02af372e220@4d4f0et.ee5.tidalnest.shop:443?security=reality&encryption=none&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&headerType=none&fp=firefox&type=tcp&sni=4d4f0et.ee5.tidalnest.shop&sid=e8295d03424ff37a#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX

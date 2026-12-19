@@ -2,3 +2,4 @@ vless://c23c9520-ae93-4380-8328-921fd7bedc5f@144.31.171.1:443?security=tls&sni=p
 vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#🆔v2ray1_ng%20🔒%20VL-GRPC-N/A%20❔%20XX%20157ms
 vless://aa3a0bcb-41e9-42cf-b083-b1fce7fc950f@144.31.171.1:443?encryption=none&security=tls&type=grpc&sni=pl2.omgcloud.ru#hamedp71%3A%3A%F0%9F%87%B5%F0%9F%87%B1
 vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#%40v2raybaaz
+vless://8f8fff16-da19-4ad6-afe9-3d762806b15d@64.188.83.213:443?flow=xtls-rprx-vision&security=reality&sni=77.88.8.1&fp=firefox&pbk=XOqEvDIezC9Jgyz19k6UKAkGTrdPZXV6RSGuFCb4lwY&sid=940f44084d52df&encryption=none&type=tcp#Channel%20id%3A%20%40ShadowProxy66-546%20%F0%9F%87%A9%F0%9F%87%AA
