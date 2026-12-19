@@ -1,5 +1,5 @@
 vless://33f3c1ee-f026-4f3f-bed3-8c7c01de8a96@50.7.169.243:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=TXP6hQVE4PdXDEdDk2k_5_f92jcOKZ15Fuw14jCJTQg&security=reality&sid=c1064ddb&sni=user.betust.net&type=tcp#🆔ar14n24b%20🔒%20VL-TCP-%20❔%20XX%20119ms
 vless://33f3c1ee-f026-4f3f-bed3-8c7c01de8a96@user.betust.net:443?encryption=none&security=reality&flow=xtls-rprx-vision&type=tcp&sni=user.betust.net&fp=chrome&pbk=TXP6hQVE4PdXDEdDk2k_5_f92jcOKZ15Fuw14jCJTQg&sid=c1064ddb#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20-%20Unknown%20%7C%20user.betust.net%3A443%202
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp-NEhULH1iQ0BoZWlSYWk@67.159.56.5:8388#GB
 vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?flow=xtls-rprx-vision&pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&security=reality&sid=e148f71a25c7f167&sni=www.apple.com&type=tcp#SG
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp-NEhULH1iQ0BoZWlSYWk@67.159.56.5:8388#GB
 vless://6b9aec02-7ea9-4760-bbfa-738341571e01@66.90.116.135:443?flow=xtls-rprx-vision&fp=safari&pbk=lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI&security=reality&sid=3694f3a8e358a29d&sni=www.apple.com&type=tcp#SG

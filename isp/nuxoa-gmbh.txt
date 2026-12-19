@@ -1,0 +1,1 @@
+vless://11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf@5.231.240.131:8444?security=reality&encryption=none&flow=xtls-rprx-vision&pbk=3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4&fp=chrome&type=tcp&sni=storage.yandex.ru&sid=9f3c71a2b8d4e5f6#ProxyRift%201314
