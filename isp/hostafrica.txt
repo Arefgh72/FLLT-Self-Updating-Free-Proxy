@@ -1,1 +1,2 @@
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@102.209.116.7:19999#%F0%9F%87%BF%F0%9F%87%A6%20South%20Africa%20-%20Unknown%20%7C%20102.209.116.7%3A19999
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@102.209.116.7:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F&encryption=none#%F0%9F%87%BF%F0%9F%87%A6%20https://t.me/ConfigsDuke%20VLESS-ZA

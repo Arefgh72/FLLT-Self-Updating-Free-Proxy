@@ -1,2 +1,2 @@
-vless://f3fc37d0-262c-4545-bfb6-89905405ed14@13.143.241.13:4443?security=reality&sni=www.wikipedia.org&fp=firefox&pbk=dY1BlEfqsT3LNPjCkXoPL81jXjR3Pw7x0d6V4J-_bzk&sid=8c2a1950542261ea&type=xhttp&path=%2F&mode=auto#ProxyRift%201375
 vless://f3fc37d0-262c-4545-bfb6-89905405ed14@13.143.241.13:443?flow=xtls-rprx-vision&security=reality&sni=www.wikipedia.org&fp=firefox&pbk=dY1BlEfqsT3LNPjCkXoPL81jXjR3Pw7x0d6V4J-_bzk&sid=8c2a1950542261ea#ProxyRift%201927
+vless://f3fc37d0-262c-4545-bfb6-89905405ed14@13.143.241.13:4443?security=reality&sni=www.wikipedia.org&fp=firefox&pbk=dY1BlEfqsT3LNPjCkXoPL81jXjR3Pw7x0d6V4J-_bzk&sid=8c2a1950542261ea&type=xhttp&path=%2F&mode=auto#ProxyRift%201375

@@ -1,8 +1,8 @@
-trojan://UX82473651@87.121.33.113:443?security=tls&sni=glad-mallard.otter826.click#ProxyRift%201496
-trojan://UX82473651@inviting-serval.otter826.click:443?mux=1&allowInsecure=1&sni=inviting-serval.otter826.click#🔥Join+Telegram:@Farah_VPN🟣
-trojan://UX82473651@87.121.33.206:443?security=tls&sni=inviting-serval.otter826.click#ProxyRift%201497
 trojan://UX82473651@glad-mallard.otter826.click:443?mux=1&allowInsecure=1&sni=glad-mallard.otter826.click#🔥Join+Telegram:@Farah_VPN🟣
 trojan://UX82473651@87.121.33.34:443?security=tls&sni=liked-doe.otter826.click#ProxyRift%201498
+trojan://UX82473651@87.121.33.206:443?security=tls&sni=inviting-serval.otter826.click#ProxyRift%201497
+trojan://UX82473651@inviting-serval.otter826.click:443?mux=1&allowInsecure=1&sni=inviting-serval.otter826.click#🔥Join+Telegram:@Farah_VPN🟣
+trojan://UX82473651@87.121.33.113:443?security=tls&sni=glad-mallard.otter826.click#ProxyRift%201496
 trojan://UX82473651@liked-doe.otter826.click:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#🔥Join+Telegram:@Farah_VPN🟣
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.18.209:19999#AU
 vmess://eyJhZGQiOiIxNTguMTczLjE4LjIwOCIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJBVSDwn4em8J+HuiB8IEBSYXlkaWthbHggfCAwNTE1NEIiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==

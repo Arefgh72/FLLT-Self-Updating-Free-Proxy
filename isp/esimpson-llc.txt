@@ -1,1 +1,0 @@
-vless://43c22601-f7e3-4b0c-bbdf-a173999bda73@31.59.190.95:2053/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=pol.vernavpn.ru&fp=firefox&security=reality&pbk=CO1cX5I7eLh6PuGuQ--wx-SRgc5pEiBgBbZLiZXKyXk#ProxyRift%201924

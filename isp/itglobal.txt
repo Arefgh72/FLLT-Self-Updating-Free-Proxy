@@ -1,0 +1,1 @@
+vless://ba2ff34a-0fab-4361-afd0-6534806b84e1@170.168.18.39:443?flow=xtls-rprx-vision&security=reality&sni=app.fluxerbit.store&fp=firefox&pbk=4wyd8GKcu-wdPcijZ-w0CW0ap2y2y6OjQszFeOOL9TM&sid=5bb48597dfe8cfc8&encryption=none&type=tcp#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%D0%91%D0%A1%20%2313%20%7C%20TCP%2076ms
