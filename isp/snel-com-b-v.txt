@@ -1,1 +1,0 @@
-vless://2749132b-3eaf-4c64-8795-44596ce73782@185.62.58.37:8443?flow=xtls-rprx-vision&security=reality&sni=cdn.bobrui.ca&fp=firefox&pbk=XwaezAKw_APVi8TnZZK5awWzIQolSuXU_lChaXdY1yQ&sid=fa4d4384c8965775&encryption=none&type=tcp#03%20%F0%9F%87%B3%F0%9F%87%B1%2006%20%E2%80%A2%20%D0%BD%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%20%231%20%7C%20mega%20vpn%20%40vpnsmegabot

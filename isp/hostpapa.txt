@@ -5,3 +5,4 @@ vless://408f08d0-898a-43ab-80b8-574c739ecfb1@198.46.187.31:52001?flow=xtls-rprx-
 vmess://eyJhZGQiOiIxMDcuMTUwLjE5LjI0IiwiYWlkIjowLCJhbHBuIjoiIiwiaG9zdCI6ImRvd24tY2RuLmRpbmd0YWxrLmNvbSIsImlkIjoiMjY1OWVmOGEtMzQ1Ni00OGY4LTk1ZmUtMDhiODJkM2Y0OTg0IiwibmV0IjoidGNwIiwicGF0aCI6Ii94IiwicG9ydCI6NTQzMjEsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgQ0FFRkQ2Iiwic2N5IjoiYXV0byIsInRscyI6IiIsInR5cGUiOiJodHRwIiwidiI6IjIiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==
 vless://052ff513-0ecd-42cd-b724-190fb42c67b4@23.238.110.6:443?flow=xtls-rprx-vision&fp=chrome&pbk=1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs&security=reality&sid=b53f8b8c&sni=apple.com&type=tcp#US
 trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?type=tcp#US
+vless://ca1c6afd-ec5c-4784-a1c8-9730b9b8d745@u7.0k0.ccwu.cc:443?encryption=none&security=tls&sni=u7.0k0.ccwu.cc&fp=chrome&alpn=h2%2Chttp%2F1.1&type=grpc&authority=u7.0k0.ccwu.cc&serviceName=6ITDJcIE4uVBKjp0J&mode=gun#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX

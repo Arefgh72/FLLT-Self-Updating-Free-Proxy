@@ -1,1 +1,2 @@
 vless://34d1d7e5-cbc2-4806-9ffb-4a31b8e2af26@103.246.248.8:443?security=tls&sni=pl.edgyeft.uk&alpn=h2%2Chttp%2F1.1&fp=unsafe#Channel%20id%3A%20%40ShadowProxy66-1129%20%F0%9F%87%B5%F0%9F%87%B1
+vless://34d1d7e5-cbc2-4806-9ffb-4a31b8e2af26@88.218.42.55:443?type=tcp&security=tls&encryption=none&sni=fr.feistyfawn.org&fp=edge&alpn=h2%2Chttp%2F1.1#Channel%20id%3A%20%40ShadowProxy66-999%20%F0%9F%87%AB%F0%9F%87%B7

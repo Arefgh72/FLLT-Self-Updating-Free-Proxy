@@ -1,0 +1,1 @@
+vless://c6324b56-c236-45d0-a213-db235491cbcc@5.180.81.183:30464?encryption=none&security=reality&sni=www.microsoft.com&fp=chrome&pbk=A6zpF8TiAA88ctrWd8m3U00FQSVUbhIWrg9Wb_Fo3F8&sid=4be4bca023c21bb4&spx=%2F3e52fa9da534683&type=tcp&headerType=none#[🇹🇷

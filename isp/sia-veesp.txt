@@ -1,0 +1,2 @@
+vless://273aa093-a49d-4d46-9a4f-4f842ee9c98a@31.76.104.253:443?security=reality&encryption=none&pbk=tmzm3LLGT2PtgDh-mUrJxVSaUKWOHsFLR66U1I8DDEM&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=mq.wetkiss.ru&sid=1cc933544e5a3344#ProxyRift%20706
+vless://273aa093-a49d-4d46-9a4f-4f842ee9c98a@31.76.104.250:443?security=reality&encryption=none&pbk=tmzm3LLGT2PtgDh-mUrJxVSaUKWOHsFLR66U1I8DDEM&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=s3.wetkiss.ru&sid=1cc933544e5a3344#ProxyRift%20708

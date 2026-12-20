@@ -1,0 +1,1 @@
+vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@31.76.19.245:8443?type=ws&security=tls&sni=zerovpnn.duckdns.org&fp=chrome&host=zerovpnn.duckdns.org&path=%2Fzero-nl-ws#Channel%20id%3A%20%40ShadowProxy66-993%20%F0%9F%87%AB%F0%9F%87%AE
