@@ -1,2 +1,4 @@
 vless://c597ad5d-e376-4681-9d5e-8210cdd0f59e@82.41.50.104:20057?type=tcp&security=reality&sni=aws.amazon.com&fp=chrome&pbk=iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4&sid=46e3b75cd192562a#hamedp71%3A%3A%F0%9F%87%AF%F0%9F%87%B5
 vless://d482e657-ef11-45d1-8fc9-1533a26ae35a@156.226.168.118:56045?security=tls&sni=156.226.168.118&type=tcp#HK
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&sni=t29.emnode.top#%5BOpenRay%5D%20%F0%9F%87%B8%F0%9F%87%A8SC-5
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:8773?security=tls&sni=t21.emnode.top&fp=firefox&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20SkyBit-778_2026-12-31_18-44-57
