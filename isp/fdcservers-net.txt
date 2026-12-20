@@ -3,3 +3,5 @@ vless://33f3c1ee-f026-4f3f-bed3-8c7c01de8a96@user.betust.net:443?encryption=none
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp-NEhULH1iQ0BoZWlSYWk@67.159.56.5:8388#GB
 vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?flow=xtls-rprx-vision&pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&security=reality&sid=e148f71a25c7f167&sni=www.apple.com&type=tcp#SG
 vless://6b9aec02-7ea9-4760-bbfa-738341571e01@66.90.116.135:443?flow=xtls-rprx-vision&fp=safari&pbk=lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI&security=reality&sid=3694f3a8e358a29d&sni=www.apple.com&type=tcp#SG
+vless://7af8ad56-33ce-4f3d-ad15-ef32a71d67f7@66.90.106.210:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=2okfB1oMV1oQX1QZLbd_gQx4ZGtIDkP8KkELglZIBys&sid=accded3297&sni=dash.syn2.online&encryption=none#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-1183
+vless://7af8ad56-33ce-4f3d-ad15-ef32a71d67f7@66.90.106.211:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=dash.syn2.online&fp=edge&pbk=2okfB1oMV1oQX1QZLbd_gQx4ZGtIDkP8KkELglZIBys&sid=accded3297&spx=%2Fv%2F7zpmbwgqop3kg&type=tcp&headerType=none#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-1193

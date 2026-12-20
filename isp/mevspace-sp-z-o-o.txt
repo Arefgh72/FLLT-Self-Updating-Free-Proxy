@@ -1,1 +1,0 @@
-vless://c0b4e3ab-ab4b-4736-898e-b04fa5e532f8@45.9.24.170:443?security=tls&sni=45.9.24.170&alpn=http%2F1.1&fp=firefox&type=ws&host=45.9.24.170&path=%2Fuseraction%2Fmetrics%2F7d59a48ab1bc%2F#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%D0%91%D0%A1%20%2382%20%7C%20TCP%20175ms

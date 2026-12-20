@@ -1,1 +1,0 @@
-vless://0ef50eb6-5115-4809-8092-ae42e254aa83@216.167.96.231:40410?encryption=none&flow=xtls-rprx-vision&security=reality&sni=explore.amd.com&pbk=wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw&sid=d24288ca&fp=firefox&type=tcp#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-1003

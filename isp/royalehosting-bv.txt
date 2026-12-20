@@ -1,0 +1,1 @@
+vless://e7d39bf9-f54a-4105-a5c1-739d67b63362@45.141.202.245:443?flow=xtls-rprx-vision&security=reality&sni=ap.appstop.link&fp=firefox&pbk=Xu2v9eYh-0BNBfI-BlcamRxbQEmu6jvFvX3uDfBVgkA&sid=c9781a9df572e036#ProxyRift%20863

@@ -1,0 +1,1 @@
+vless://75689fde-9424-4005-aece-5718bb202b8a@155.138.156.13:8443?type=ws&security=tls&encryption=none&sni=lfk45ky1.zibayeman.com&fp=firefox&alpn=http%2F1.1&path=%2F&host=lfk45ky1.zibayeman.com#Channel%20id%3A%20%40ShadowProxy66-1204%20%F0%9F%87%A8%F0%9F%87%A6
