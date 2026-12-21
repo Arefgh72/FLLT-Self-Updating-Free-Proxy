@@ -1,3 +1,2 @@
 vless://f432d382-b920-4b81-94ed-050ff19b8004@176.126.122.121:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=repost.uz#✅
-vless://382c4334-8771-4108-ad4d-a1c5e5046519@xray2-direct-mci1-fs-ce.freesocks.work:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=dl.google.com&fp=chrome&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX
 vless://6075a465-3bbf-4b05-9cbc-e5af884bc4ea@176.126.122.121:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com#4FreeIran-dab50552da
