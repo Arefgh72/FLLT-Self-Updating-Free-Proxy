@@ -7,3 +7,4 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQdjBwQ1lRcTMxazdFd2gySFlnSHJSalNEekJyQ01sK2h
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKWWV2T3JtdWp1ckpzTlAxYXRhMGtOZmpzeHdGTEFoZ0Q3M21yWlBKUDFJPQ@130.49.189.158:43558#%F0%9F%87%B7%F0%9F%87%BA%20https://t.me/ConfigsDuke%20SS-RU
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpkVENpVEZuei9QNU1kMkZTYUJCUUdoTzVCVXh6eGZFSzE1S1JyUjVkMUNrPQ@130.49.189.158:43558#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-756
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1NXViK2x5WXVxOEFrcGFYTm41N3RNdXdReVN4bFZqbjhCYjNuUVZYSnE0PQ==@130.49.189.158:43558#[🌐
+vless://9c4a26fc-cacb-4beb-a13a-9d4df0916277@3b4fabt.al1.safetunn.shop:443?&security=reality&pbk=q7ml3L9p9qjbO6j_iAne1kbGEwGUTBIjE-5PBo9gtHg&sid=72fdcea12cbe1349&fp=firefox&sni=3b4fabt.al1.safetunn.shop&type=tcp&headerType=none&host=3b4fabt.al1.safetunn.shop&path=%2F#@npv_vpn11

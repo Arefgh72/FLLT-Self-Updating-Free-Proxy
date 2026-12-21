@@ -1,0 +1,1 @@
+vless://2b7bfb8f-f337-4fe2-bbb3-fb4aa874d11c@zip.makapeace.cc:443?type=tcp&security=reality&sni=zip.makapeace.cc&fp=firefox&pbk=Cutzfv0aS7qTnJ-idUPACz4R68pc0wCZI1PN-qRxh1k&sid=91a5dcfb16e6e98b&spx=%2F&encryption=none&flow=xtls-rprx-vision#ProxyRift%201264

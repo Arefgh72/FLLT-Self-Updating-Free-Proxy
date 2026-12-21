@@ -1,0 +1,1 @@
+vless://956167ac-2605-44a7-ac26-026637e9d0c8@179.255.184.47:443?flow=xtls-rprx-vision&security=reality&sni=edge-7e4c2b.cdn-edge-cache.art&fp=firefox&pbk=GrED8Vo5CSIlLl6-QaFmLVBaBj6Jbi0wdgpD-CEA8Fg&sid=0d4d9c9f56c86573&encryption=none&type=tcp#ProxyRift%201122

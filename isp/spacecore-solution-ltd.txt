@@ -1,0 +1,2 @@
+vless://fe07a615-e73a-4543-bbe4-fc515bcbfe41@104.143.192.113:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cli3223.pl1-gkvut.vpvr4ib84nuv6hdkt.ru&pbk=Zqg1MicchommJE9akSpQCxGgRvDRLExZBODRZHHkRAs&sid=81fe0887e987b7db&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20https://t.me/ConfigsDuke%20VLESS-PL
+vless://0efe765b-a2f6-4b54-9f7e-e4814949c670@150.251.138.228:443?flow=xtls-rprx-vision&security=reality&sni=www.mozilla.org&fp=firefox&pbk=TI7CYMrSRCyRmOjtXb7Hv5eswROM4zxORtz2rDp3kUo&sid=ed654ba113685ad6&encryption=none&type=tcp#ProxyRift%201211

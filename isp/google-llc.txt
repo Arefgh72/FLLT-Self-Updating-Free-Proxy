@@ -1,1 +1,2 @@
 trojan://123456@34.142.148.208:443?type=tcp&security=tls&sni=sg.ctt25.uk&allowInsecure=1#SG-TROJAN-884ms-692
+vless://65cce62b-c419-4c6b-9471-7f909217ac49@34.31.250.243:49202?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=2oShGm2uYyfEGfUYqWTrtH8XFVga6Q5K2COdR0GyXWI&sid=404101ae&sni=apple.com#%F0%9F%87%BA%F0%9F%87%B8%20https://t.me/ConfigsDuke%20VLESS-US

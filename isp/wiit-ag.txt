@@ -1,1 +1,0 @@
-vless://d2d53e3a-706e-4a95-a4ea-007470f25c95@89.163.239.238:2053?type=tcp&security=reality&sni=www.apple.com&fp=chrome&pbk=vZmTxEoOhD-VAACucx2KmzWaKlYyXdkkUUv0RzlDsgo&sid=2fa414c6dd1189db#Channel%20id%3A%20%40ShadowProxy66-251%20%F0%9F%87%A9%F0%9F%87%AA

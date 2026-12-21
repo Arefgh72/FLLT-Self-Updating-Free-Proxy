@@ -1,2 +1,3 @@
 vless://273301ed-86aa-44b1-9a44-f534531939a1@se.altushkavpn.online:443?encryption=none&type=tcp&security=reality&sni=se.altushkacdn.online&pbk=UP0SuM0VnVW068YbJRlnhOe4Ryoo3NNEoFDrN3OYlEw&sid=8ed7&fp=firefox&spx=/e71e6a71e34746f#%F0%9F%8C%90%20https://t.me/ConfigsDuke%20VLESS-XX
 vless://59ded0dc-106a-4c00-aef8-1d7a6ffb931c@23.106.155.178:802?host=mymi.zhmajcl.dpdns.org&path=%2F%3Fmode%3Dauto%26direct%26proxyip%3Dkr.pelabetty.dpdns.org%3A50000%26s5%3DiKWYjsymBc%3AvQGCDqyuLh%40dj.757705.xyz%3A38381&security=tls&sni=mymi.zhmajcl.dpdns.org&type=ws#4Jadi-978c90e7ba
+ss://eGNoYWNoYTIwLWlldGYtcG9seTEzMDU6NTFvcnVwZXVhanIzZTdqZg@139.162.177.117:8443#filembad-149
