@@ -1,1 +1,2 @@
 vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@84.32.154.88:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=zHH1C7H5-EM31UUzYSN5DjlZb_UyZC_Q7Y8HJYaPPAA&sid=936ad79fe3e2d65a&sni=se.bvps.cloud#%F0%9F%87%B8%F0%9F%87%AA%20%D0%A8%D0%B2%D0%B5%D1%86%D0%B8%D1%8F%20%D0%91%D0%A1%20%236%20%7C%20TCP%20231ms
+vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@88.216.130.171:443?flow=xtls-rprx-vision&security=reality&sni=se.bvps.cloud&fp=firefox&pbk=zHH1C7H5-EM31UUzYSN5DjlZb_UyZC_Q7Y8HJYaPPAA&sid=936ad79fe3e2d65a#@npv_vpn11

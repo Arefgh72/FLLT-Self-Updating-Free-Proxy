@@ -1,0 +1,1 @@
+vless://f1e25731-9a46-4945-a39d-ded9089a2bdd@144.31.223.80:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=decotrend.pro&fp=firefox&pbk=pXuKNyiEKMBZp2fchWoW4aWckHbyonUa_Czk4ENvLXM&sid=c07fc4528b2ddf3c&type=tcp&headerType=none#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20-%20Frankfurt%20am%20Main%20%7C%20144.31.223.80%3A443

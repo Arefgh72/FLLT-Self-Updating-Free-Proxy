@@ -1,1 +1,0 @@
-vless://5fef2cf9-85b0-44fb-a8bb-511700b18b04@85.198.64.28:443?security=reality&sni=ee.edge.jettunnel.cc&fp=firefox&pbk=0b1H94-ijxtildqWTIpOnlNWNGAqwPFVTbAl_flHrxI&sid=809632663635bb2c&type=grpc&serviceName=npam-ee-r2-d2acef55aa5b&mode=gun&allowInsecure=0#%F0%9F%87%B7%F0%9F%87%BA%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%20%D0%91%D0%A1%20%2367%20%7C%20TCP%2085ms

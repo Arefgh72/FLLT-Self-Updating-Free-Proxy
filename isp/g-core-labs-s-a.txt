@@ -1,13 +1,12 @@
-trojan://UX82473651@45.135.228.80:443?security=tls&type=raw&sni=faithful-lemming.otter826.click#ProxyRift%20771
 trojan://UX82473651@185.14.47.138:443?security=tls&sni=peaceful-lamprey.otter826.click#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Hong%20Kong%20%7C%20%5BBL%5D
+trojan://UX82473651@45.135.228.80:443?security=tls&type=raw&sni=faithful-lemming.otter826.click#ProxyRift%20771
 trojan://UX82473651@logical-kodiak.otter826.click:443?mux=1&allowInsecure=1&sni=logical-kodiak.otter826.click#🔥Join+Telegram:@Farah_VPN🟣
 trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&type=tcp#JP
 trojan://UX82473651@glad-mallard.otter826.click:443?mux=1&allowInsecure=1&sni=glad-mallard.otter826.click#🔥Join+Telegram:@Farah_VPN🟣
 trojan://UX82473651@inviting-serval.otter826.click:443?mux=1&allowInsecure=1&sni=inviting-serval.otter826.click#🔥Join+Telegram:@Farah_VPN🟣
-trojan://UX82473651@liked-doe.otter826.click:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#🔥Join+Telegram:@Farah_VPN🟣
-trojan://UX82473651@87.121.33.34:443?security=tls&sni=liked-doe.otter826.click#ProxyRift%201498
 trojan://UX82473651@87.121.33.113:443?security=tls&sni=glad-mallard.otter826.click#ProxyRift%201496
 trojan://UX82473651@87.121.33.206:443?security=tls&sni=inviting-serval.otter826.click#ProxyRift%201497
+trojan://UX82473651@liked-doe.otter826.click:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#🔥Join+Telegram:@Farah_VPN🟣
+trojan://UX82473651@87.121.33.34:443?security=tls&sni=liked-doe.otter826.click#ProxyRift%201498
 trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&sni=peaceful-lamprey.otter826.click#v2go%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20HK%20%7C%20TROJAN%20%7C%20508
 vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@45.8.146.172:443?security=reality&encryption=none&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.logitech.com&sid=f78bf48629ccc913#v2go%20%7C%20%F0%9F%87%B1%F0%9F%87%BA%20LU%20%7C%20VLESS%20%7C%201171
-vless://86fc90d5-67de-46cb-b1b9-c98067c80df9@91.132.190.191:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.wildberries.ru&pbk=vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs&sid=793396d68d218397&fp=firefox&type=tcp#%F0%9F%87%B7%F0%9F%87%BA%20https://t.me/ConfigsDuke%20VLESS-RU

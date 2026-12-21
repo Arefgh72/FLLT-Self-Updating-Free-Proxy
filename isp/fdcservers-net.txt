@@ -3,3 +3,4 @@ vless://33f3c1ee-f026-4f3f-bed3-8c7c01de8a96@user.betust.net:443?encryption=none
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp-NEhULH1iQ0BoZWlSYWk@67.159.56.5:8388#GB
 vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?flow=xtls-rprx-vision&pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&security=reality&sid=e148f71a25c7f167&sni=www.apple.com&type=tcp#SG
 vless://6b9aec02-7ea9-4760-bbfa-738341571e01@66.90.116.135:443?flow=xtls-rprx-vision&fp=safari&pbk=lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI&security=reality&sid=3694f3a8e358a29d&sni=www.apple.com&type=tcp#SG
+vless://24956f30-28e2-4f66-8969-0dbfe2a3db6d@95.129.236.212:443?alpn=http%2F1.1&encryption=none&fp=qq&path=%2Fapi%2Fv4%2Fmedia%2Fsession&security=tls&sni=watch.vr.nehtar.ru&type=ws#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%E2%80%94%20%2326

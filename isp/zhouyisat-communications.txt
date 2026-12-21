@@ -1,1 +1,0 @@
-vless://61498972-1c95-42c8-b326-bf468f710270@grz-litnca.megam.win:443?security=reality&encryption=none&pbk=LLip-gRTTNeNSHRUp5Eb5f5iP5w7hqR56VDKZEP1L2s&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=grz-litnca.megam.win&sid=e9fdf999779885&allowInsecure=0#ProxyRift%20050

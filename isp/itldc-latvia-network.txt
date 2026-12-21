@@ -1,0 +1,1 @@
+vless://d59ebc9b-7dbb-4794-a033-c6688b986d70@195.123.213.218:443?flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=firefox&pbk=yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw&sid=3893b2c91ed5b2e3#%F0%9F%87%B1%F0%9F%87%BB%20%D0%9B%D0%B0%D1%82%D0%B2%D0%B8%D1%8F%20%231%20%7C%20156ms%20%7C%2053.2%20Mbps%20%7C%20%F0%9F%A4%96%20Gemini%2BGPT

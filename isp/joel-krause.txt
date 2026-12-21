@@ -1,0 +1,1 @@
+vless://611f7695-ade0-48e5-89ff-ba60e8c6f164@116.206.95.179:2053?encryption=none&type=grpc&security=reality&sni=archive.copperfield-notes.uk&pbk=g29-DSgzTe0f8qfOW7lD_ZD6l2eofb27PUmp_6eooQs&sid=1674f60a&fp=firefox&serviceName=cas-nl&mode=multi#%F0%9F%87%B7%F0%9F%87%BA%20https://t.me/ConfigsDuke%20VLESS-RU

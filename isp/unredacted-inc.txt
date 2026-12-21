@@ -1,2 +1,1 @@
 vless://f432d382-b920-4b81-94ed-050ff19b8004@176.126.122.121:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=repost.uz#✅
-vless://6075a465-3bbf-4b05-9cbc-e5af884bc4ea@176.126.122.121:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com#4FreeIran-dab50552da

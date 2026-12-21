@@ -1,0 +1,1 @@
+trojan://qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3@186.241.106.5:443?sni=186.241.106.5&peer=186.241.106.5&security=tls#US
