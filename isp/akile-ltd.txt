@@ -1,0 +1,1 @@
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:8773?security=tls&sni=t21.emnode.top&type=tcp&fp=firefox&allowInsecure=0#%5BOpenRay%5D%20%F0%9F%87%B8%F0%9F%87%A8SC-2

@@ -5,4 +5,3 @@ vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?flow=xtls-rprx-vis
 vless://6b9aec02-7ea9-4760-bbfa-738341571e01@66.90.116.135:443?flow=xtls-rprx-vision&fp=safari&pbk=lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI&security=reality&sid=3694f3a8e358a29d&sni=www.apple.com&type=tcp#SG
 vless://24956f30-28e2-4f66-8969-0dbfe2a3db6d@95.129.236.212:443?alpn=http%2F1.1&encryption=none&fp=qq&path=%2Fapi%2Fv4%2Fmedia%2Fsession&security=tls&sni=watch.vr.nehtar.ru&type=ws#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%E2%80%94%20%2326
 vless://7096509f-720c-481f-b3b2-07b9e0b4f8e0@95.129.232.174:443?security=tls&sni=static.media.blog.systemd.stream&alpn=http%2F1.1&fp=qq&type=ws&path=%2Fstream%2Fvideo%2Fffmpeg#@npv_vpn11
-vless://ddb84b5f-b727-4ff9-b852-801a2bf7c5a0@50.7.122.235:443?security=tls&sni=sxkngotn.qwbinhfywema.bid&alpn=h2&fp=firefox&type=grpc&serviceName=cdnsync.v2.Transfer&encryption=none#ProxyRift%201199
