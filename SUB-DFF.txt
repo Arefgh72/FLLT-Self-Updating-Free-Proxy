@@ -3,7 +3,6 @@ https://raw.githubusercontent.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProx
 https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/airport_merge_base64.txt
 https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/clash.yaml
 https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/sub.txt
-https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Best-Results/clash-provider.yaml
 https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/mix
 https://raw.githubusercontent.com/Danialsamadi/v2go/main/AllConfigsSub.txt
 https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/all_servers.txt
@@ -46,7 +45,6 @@ https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml
 https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/configs_base64.txt
 https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/base64/all_sub.txt
 https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Subscriptions/Sub10.txt
-https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Best-Results/proxies.txt
 https://raw.githubusercontent.com/penhandev/AutoAiVPN/main/iran.txt
 https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/sub2.txt
 https://raw.githubusercontent.com/ninjastrikers/nexus-nodes/main/configs/shadowsocks.txt
@@ -82,7 +80,6 @@ https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Subscriptions/Su
 https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Subscriptions/Sub14.txt
 https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Subscriptions/Sub15.txt
 https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt
-https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Best-Results/sub.txt
 https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Best-Results/stats.json
 https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Special/Telegram.txt
 https://raw.githubusercontent.com/Danialsamadi/v2go/main/Base64/Sub1_base64.txt
@@ -106,9 +103,7 @@ https://raw.githubusercontent.com/ninjastrikers/nexus-nodes/main/configs/trojan.
 https://raw.githubusercontent.com/ninjastrikers/nexus-nodes/main/configs/vless.txt
 https://raw.githubusercontent.com/ninjastrikers/nexus-nodes/main/configs/vmess.txt
 https://raw.githubusercontent.com/ninjastrikers/nexus-nodes/main/configs/countries/ad/all.txt
-https://raw.githubusercontent.com/YawStar/Proxy-Hunter/main/configs/proxy_configs.txt
 https://raw.githubusercontent.com/YawStar/Proxy-Hunter/main/configs/proxy_configs_deduplicated.txt
-https://raw.githubusercontent.com/YawStar/Proxy-Hunter/main/configs/proxy_configs_tested.txt
 https://raw.githubusercontent.com/YawStar/Proxy-Hunter/main/configs/singbox_configs_all.json
 https://raw.githubusercontent.com/YawStar/Proxy-Hunter/main/configs/singbox_configs_secure.json
 https://raw.githubusercontent.com/mahdibland/ShadowsocksAggregator/master/Eternity
@@ -124,7 +119,6 @@ https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/Proto
 https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/refs/heads/main/all_configs.txt
 https://sunmiao4458.github.io/free-proxy-airport/clash.yaml
 https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/Best-Results/clash.yaml
-https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/Best-Results/proxies.txt
 https://raw.githubusercontent.com/cybersecplayground/V2Hive/main/by-protocol/all_ss.txt
 https://raw.githubusercontent.com/cybersecplayground/V2Hive/main/by-protocol/all_trojan.txt
 https://raw.githubusercontent.com/cybersecplayground/V2Hive/main/by-protocol/all_vless.txt
@@ -132,8 +126,6 @@ https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/sub3.txt
 https://raw.githubusercontent.com/cybersecplayground/V2Hive/main/by-protocol/all_vmess.txt
 https://raw.githubusercontent.com/cybersecplayground/V2Hive/main/by-country/AE.txt
 https://raw.githubusercontent.com/cybersecplayground/V2Hive/main/by-country/AL.txt
-https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/shadowsocks.txt
-https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/vmess.txt
 https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/vless.txt
 https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/vmess.txt
 https://raw.githubusercontent.com/Danialsamadi/v2go/main/Splitted-By-Protocol/vless.txt
@@ -357,15 +349,9 @@ https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/mai
 https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/ALIILAPRO/v2rayNG-Config/sub.txt.yaml
 https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt
 https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/ru_configs.txt
-https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/extra_nodes.txt
 https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt
-https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/extra-health-report.json
-https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/data/seo-serp-insights.json
 https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/splitted/by-country/AR.txt
-https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/vless.txt
-https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/trojan.txt
 https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/hysteria_servers.txt
-https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/Surfboardv2ray/TGParse/splitted/mixed.yaml
 https://raw.githubusercontent.com/WLget/V2Ray_configs_64/master/ConfigSub_list.txt
 https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/proxies/all.txt
 https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/all.txt
@@ -374,3 +360,8 @@ https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/sub_id
 https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/status.json
 https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/vless.txt
 https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/best.txt
+https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub
+https://raw.githubusercontent.com/Danialsamadi/v2go/main/Sub4.txt
+https://raw.githubusercontent.com/YawStar/Proxy-Hunter/main/configs/singbox_configs_tested.json
+https://sub.shadowsharing.com/sub
+https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/rasool083-sub.yaml
