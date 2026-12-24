@@ -365,3 +365,7 @@ https://raw.githubusercontent.com/Danialsamadi/v2go/main/Sub4.txt
 https://raw.githubusercontent.com/YawStar/Proxy-Hunter/main/configs/singbox_configs_tested.json
 https://sub.shadowsharing.com/sub
 https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/rasool083-sub.yaml
+https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/trojan.txt
+https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/verified.txt
+https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/verified-lite.txt
+https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/verified-iran.txt
