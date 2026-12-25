@@ -308,7 +308,6 @@ https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/main/conf-
 https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/splitted/by-country/AT.txt
 https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/splitted/by-country/BE.txt
 https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/splitted/by-country/BG.txt
-https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/rasool083-sub.yaml
 https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo.txt
 https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_jo_Light.txt
 https://raw.githubusercontent.com/r3zarahimi/tg-v2ray-configs-every2h/main/Config_no_cf.txt
@@ -352,7 +351,6 @@ https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/ru_configs.
 https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt
 https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/splitted/by-country/AR.txt
 https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/hysteria_servers.txt
-https://raw.githubusercontent.com/WLget/V2Ray_configs_64/master/ConfigSub_list.txt
 https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/proxies/all.txt
 https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/all.txt
 https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/shadowsocks.txt
@@ -365,7 +363,20 @@ https://raw.githubusercontent.com/Danialsamadi/v2go/main/Sub4.txt
 https://raw.githubusercontent.com/YawStar/Proxy-Hunter/main/configs/singbox_configs_tested.json
 https://sub.shadowsharing.com/sub
 https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/rasool083-sub.yaml
-https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/trojan.txt
 https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/verified.txt
 https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/verified-lite.txt
 https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/verified-iran.txt
+https://raw.githubusercontent.com/mani-moh/pattn/master/subs/balanced-500-tested-iran.txt
+https://raw.githubusercontent.com/VPNLK-online/VPNLK.online/main/configs/vmess-sub.txt
+https://raw.githubusercontent.com/mani-moh/pattn/master/subs/balanced-500-tested-iran_base64.txt
+https://raw.githubusercontent.com/VPNLK-online/VPNLK.online/main/configs/vmess.txt
+https://raw.githubusercontent.com/SSStingg/SSSing-box/main/internal/proxy/clash_bnode_test.go
+https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/hysteria2.txt
+https://raw.githubusercontent.com/mani-moh/pattn/master/subs/balanced-500-tested.txt
+https://raw.githubusercontent.com/SSStingg/SSSing-box/main/internal/proxy/singbox.go
+https://raw.githubusercontent.com/SSStingg/SSSing-box/main/internal/proxy/snell_bnode_test.go
+https://raw.githubusercontent.com/mani-moh/pattn/master/subs/balanced-500-tested_base64.txt
+https://raw.githubusercontent.com/mani-moh/pattn/master/subs/balanced-500.txt
+https://raw.githubusercontent.com/mani-moh/pattn/master/subs/balanced-500_base64.txt
+https://raw.githubusercontent.com/mani-moh/pattn/master/subs/fastest-100-tested-iran.txt
+https://raw.githubusercontent.com/mani-moh/pattn/master/subs/fastest-100-tested-iran_base64.txt
