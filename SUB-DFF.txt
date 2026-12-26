@@ -341,7 +341,6 @@ https://cdn.jsdelivr.net/gh/LeilaoMi/AutoMergePublicNodes-Optimized@main/output/
 https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub1.txt
 https://raw.githubusercontent.com/Danialsamadi/v2go/main/Sub3.txt
 https://raw.githubusercontent.com/Danialsamadi/v2go/main/Base64/Sub3_base64.txt
-https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/hysteria2_servers.txt
 https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/vmess.txt
 https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/ALIILAPRO/v2rayNG-Config/sub.txt.yaml
 https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/ALIILAPRO/v2rayNG-Config/sub.txt.yaml
@@ -352,11 +351,7 @@ https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_co
 https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/splitted/by-country/AR.txt
 https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/hysteria_servers.txt
 https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/proxies/all.txt
-https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/all.txt
-https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/shadowsocks.txt
 https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/sub_id
-https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/status.json
-https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/vless.txt
 https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/best.txt
 https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub
 https://raw.githubusercontent.com/Danialsamadi/v2go/main/Sub4.txt
@@ -371,7 +366,6 @@ https://raw.githubusercontent.com/VPNLK-online/VPNLK.online/main/configs/vmess-s
 https://raw.githubusercontent.com/mani-moh/pattn/master/subs/balanced-500-tested-iran_base64.txt
 https://raw.githubusercontent.com/VPNLK-online/VPNLK.online/main/configs/vmess.txt
 https://raw.githubusercontent.com/SSStingg/SSSing-box/main/internal/proxy/clash_bnode_test.go
-https://raw.githubusercontent.com/BIN-Network/Free-VPN-Configs/main/catalog/hysteria2.txt
 https://raw.githubusercontent.com/mani-moh/pattn/master/subs/balanced-500-tested.txt
 https://raw.githubusercontent.com/SSStingg/SSSing-box/main/internal/proxy/singbox.go
 https://raw.githubusercontent.com/SSStingg/SSSing-box/main/internal/proxy/snell_bnode_test.go
@@ -380,3 +374,5 @@ https://raw.githubusercontent.com/mani-moh/pattn/master/subs/balanced-500.txt
 https://raw.githubusercontent.com/mani-moh/pattn/master/subs/balanced-500_base64.txt
 https://raw.githubusercontent.com/mani-moh/pattn/master/subs/fastest-100-tested-iran.txt
 https://raw.githubusercontent.com/mani-moh/pattn/master/subs/fastest-100-tested-iran_base64.txt
+https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/Surfboardv2ray/TGParse/splitted/mixed.yaml
+https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/Surfboardv2ray/TGParse/mixed.yaml
