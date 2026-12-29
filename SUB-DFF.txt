@@ -72,7 +72,6 @@ https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Subscriptions/Su
 https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Subscriptions/Sub14.txt
 https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Subscriptions/Sub15.txt
 https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt
-https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Best-Results/stats.json
 https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Special/Telegram.txt
 https://raw.githubusercontent.com/Danialsamadi/v2go/main/Base64/Sub1_base64.txt
 https://raw.githubusercontent.com/penhandev/AutoAiVPN/main/russia.txt
@@ -382,7 +381,6 @@ https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/al
 https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/archive/all_broken.txt
 https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/archive/all_broken_base64.txt
 https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/archive/heavy_broken_base64.txt
-https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/archive/light_broken_base64.txt
 https://raw.githubusercontent.com/Danialsamadi/v2go/main/Sub5.txt
 https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/ss_configs.txt
 https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/ssr_configs.txt
@@ -391,3 +389,17 @@ https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/vl
 https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/vmess_configs.txt
 https://sub.proxygo.org/v2ray.php?key=8e528cbc5bb6517ccb49e3c6316f9567
 https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/hysteria_servers.txt
+https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Best-Results/clash-provider.yaml
+https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/extra_nodes.txt
+https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Best-Results/proxies.txt
+https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/extra-health-report.json
+https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Best-Results/sub.txt
+https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/splitted-by-country/Albania.txt
+https://raw.githubusercontent.com/such757/freeip/main/output/by-country/clash-BD.yaml
+https://raw.githubusercontent.com/YawStar/Proxy-Hunter/main/configs/proxy_configs.txt
+https://raw.githubusercontent.com/YawStar/Proxy-Hunter/main/configs/proxy_configs_tested.txt
+https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/Best-Results/proxies.txt
+https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/shadowsocks.txt
+https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/vless.txt
+https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/vmess.txt
+https://cdn.jsdelivr.net/gh/Mehinator/Derafsh@main/derafsh_sub.txt
