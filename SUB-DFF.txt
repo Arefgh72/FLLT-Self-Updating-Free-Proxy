@@ -362,8 +362,6 @@ https://raw.githubusercontent.com/mani-moh/pattn/master/subs/balanced-500.txt
 https://raw.githubusercontent.com/mani-moh/pattn/master/subs/balanced-500_base64.txt
 https://raw.githubusercontent.com/mani-moh/pattn/master/subs/fastest-100-tested-iran.txt
 https://raw.githubusercontent.com/mani-moh/pattn/master/subs/fastest-100-tested-iran_base64.txt
-https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/Surfboardv2ray/TGParse/splitted/mixed.yaml
-https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/clash/Surfboardv2ray/TGParse/mixed.yaml
 https://raw.githubusercontent.com/such757/freeip/main/output/clash.yaml
 https://raw.githubusercontent.com/such757/freeip/main/output/residential-clash.yaml
 https://raw.githubusercontent.com/such757/freeip/main/output/v2ray.txt
@@ -385,7 +383,6 @@ https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/ss
 https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/trojan_configs.txt
 https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/vless_configs.txt
 https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/vmess_configs.txt
-https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/hysteria_servers.txt
 https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Best-Results/clash-provider.yaml
 https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/extra_nodes.txt
 https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Best-Results/proxies.txt
@@ -399,3 +396,7 @@ https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-
 https://cdn.jsdelivr.net/gh/Mehinator/Derafsh@main/derafsh_sub.txt
 https://raw.githubusercontent.com/Argh94/Proxy-List/main/SOCKS4.txt
 https://raw.githubusercontent.com/such757/freeip/main/output/by-country/clash-AR.yaml
+https://raw.githubusercontent.com/WLget/V2Ray_configs_64/master/ConfigSub_list.txt
+https://raw.githubusercontent.com/such757/freeip/main/output/by-country/clash-AE.yaml
+https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/mixed/moneyfly1_merged_proxies_new.yaml
+https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/refs/heads/main/output_configs/v2ray/moneyfly1_merged_proxies_new.yaml
